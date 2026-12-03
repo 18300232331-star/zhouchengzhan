@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="검색 결과가 없습니다"><input type="search" placeholder="제품·글 검색 (예: 볼 베어링)" data-root="" data-index="../en/assets/search-index-ko.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">한국어 ▾</button>
@@ -141,51 +141,68 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>베어링 케이지는 볼을 서로 떨어뜨려 놓고 하중을 받지 않는다 — 케이지가 없으면 볼이 모이고 베어링이 고장 난다. 흔히 쓰이는 케이지는 3종이다: 프레스 강철, 일반 용도의 표준 선택; 가공 황동, 고속과 진동용; 그리고 폴리아미드, 가장 조용하며 120 °C에서 멈춘다. 케이지는 치수를 바꾸지 않는다: 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm. 최소 주문 수량은 50개이다.</p>
 
-<h2>1. 케이지의 역할</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="글 목차"><p class="article-toc-title">이 페이지의 목차</p><ul><li><a href="#케이지의-역할">1. 케이지의 역할</a></li><li><a href="#3종-케이지-한눈에-보기">2. 3종 케이지 한눈에 보기</a></li><li><a href="#프레스-강철-표준-선택">3. 프레스 강철: 표준 선택</a></li><li><a href="#가공-황동과-폴리아미드">4. 가공 황동과 폴리아미드</a></li><li><a href="#케이지-선택-방법">5. 케이지 선택 방법</a></li><li><a href="#문의와-함께-보낼-것">6. 문의와 함께 보낼 것</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#베어링-케이지-한눈에-보기">베어링 케이지 한눈에 보기</a></li></ul></nav>
+<h2 id="케이지의-역할">1. 케이지의 역할</h2>
 <p>볼은 충전 간극을 통해 들어가 베어링 둘레에 고르게 퍼지고, 케이지는 그 간격을 유지한다. 케이지가 없으면 볼이 운전 중에 제자리에서 벗어나 베어링이 고장 난다 — 하중 때문이 아니라, 케이지는 하중을 전혀 받지 않기 때문이며, 볼이 몰려 서로 문지르기 때문이다. 깨진 케이지는 볼이 한쪽에 몰리게 하고, 베어링은 몇 시간 안에 거칠게 돌고 뜨거워진다.</p>
 <p>그래서 케이지 고장은 베어링 고장이다: 시끄러운 베어링을 열어 케이지가 갈라지거나 깨진 것을 발견하면 베어링을 교체하라 — 계속 돌리려 하지 말라. 케이지는 그리스에도 중요하다: 열린 케이지는 새 그리스가 볼에 닿게 하고, 조인 케이지는 오래된 그리스를 안에 가둔다. 당사의 <a href="https://huosidun.com.cn/ko/deep-groove-ball-bearings">깊은 홈 볼 베어링</a>는 내경 10~400 mm를 커버하며, 케이지 종류는 모델의 일부로 문의 시 확인한다.</p>
-<h2>2. 3종 케이지 한눈에 보기</h2>
+<h2 id="3종-케이지-한눈에-보기">2. 3종 케이지 한눈에 보기</h2>
 <p>프레스 강철이 기본이다: 스탬프하여 성형한 강판 케이지로 비용이 낮고 대부분의 작업에 충분히 강하다. 가공 황동은 단단한 황동에서 절삭한다: 더 무겁고 비싸지만 매끄럽고 강하며 속도가 높거나 진동이 심한 곳에 좋다. 폴리아미드는 성형 플라스틱 — PA66, 유리섬유 강화 — 가볍고 조용하며 미끄러워 볼이 마찰을 덜 받으며 구른다.</p>
 <p>표는 짧은 버전이다: 재료, 각 케이지가 맞는 곳, 그리고 하나의 단단한 한계 — 120 °C를 넘으면 폴리아미드는 제외되고 선택은 강철이나 황동이다. 이 한계는 공개 케이지 가이드의 일반 관행이지 어느 한 모델의 사양이 아니며, 주어진 베어링의 정확한 케이지는 문의 시 확인한다.</p>
-<table><thead><tr><th>케이지</th><th>재료</th><th>적합한 곳</th><th>120 °C 초과</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>케이지</th><th>재료</th><th>적합한 곳</th><th>120 °C 초과</th></tr></thead><tbody>
 <tr><td>프레스 강철</td><td>스탬프 강판</td><td>일반 용도, 대량</td><td>예 — 표준 선택</td></tr>
 <tr><td>가공 황동</td><td>가공 황동</td><td>고속, 진동</td><td>예 — 표준 선택</td></tr>
 <tr><td>폴리아미드</td><td>PA66 유리섬유 강화</td><td>조용한 운전, 가벼운 하중</td><td>아니요 — 강철이나 황동 사용</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-double-angular-4200-4300.webp" alt="복열 앵귤러 콘택트 볼 베어링 — 가공 황동 케이지는 고속과 진동에 적합하다"></p>
-<h2>3. 프레스 강철: 표준 선택</h2>
+<h2 id="프레스-강철-표준-선택">3. 프레스 강철: 표준 선택</h2>
 <p>대부분의 깊은 홈 볼 베어링은 프레스 강철 케이지를 달고 공장을 나서며, 대부분의 구매자에게 그것이 정답이다. 3종 중 비용이 가장 낮고 강하며 자체 온도 한계가 없다 — 베어링 그리스가 강철보다 훨씬 먼저 소진된다. 보통 소음으로 돌며 가장 조용하지는 않지만 결코 문제가 되지 않는다.</p>
 <p>프레스 강철은 일반 경우에 맞는다: 팬, 모터, 컨베이어, 농기계, 섬유 기계. 작업이 보통이고 온도가 보통인 곳에서는 황동 값을 치르거나 폴리아미드를 위험하게 쓸 이유가 없다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-deep-groove-ball-bearing-6200-series-sizes">6200 시리즈 치수표</a>는 치수를 나열하고, 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-read-a-bearing-number">베어링 번호 읽는 방법</a>는 링의 숫자를 설명한다 — 케이지 문자는 모델 코드 안에 있다.</p>
-<h2>4. 가공 황동과 폴리아미드</h2>
+<h2 id="가공-황동과-폴리아미드">4. 가공 황동과 폴리아미드</h2>
 <p>가공 황동은 강철이 부족한 곳의 선택이다: 고속, 심한 진동, 또는 케이지가 깨지면 비용이 큰 곳. 황동은 볼에 대해 매끄럽고 강철보다 진동을 더 잘 흡수하며 뜨거울 때도 강도를 유지한다. 3종 중 비용이 가장 높으므로 작업이 그만한 가치가 있는 곳에만 쓴다 — 기계의 모든 베어링에 쓰지 않는다.</p>
 <p>폴리아미드는 반대의 거래이다: 3종 중 가장 조용한 케이지이며 가볍고 그리스에 부드러워 소음이 중요한 모터와 가전제품에 흔하다. 유일한 한계는 열이다: 연속 약 120 °C이며 그 위에서는 플라스틱이 무르고 케이지가 고장 난다. 뜨겁고 먼지 많은 곳의 폴리아미드 케이지는 수명이 짧은 베어링이다 — 그곳에서는 강철이나 황동을 선택하라. 당사 <a href="https://huosidun.com.cn/ko/angular-contact-ball-bearings">앵귤러 콘택트 볼 베어링</a>는 작업에 맞는 케이지를 사용하며, 당사 가이드 <a href="https://huosidun.com.cn/ko/news-sealed-vs-shielded-bearings-2rs-vs-zz">밀폐형과 실드형 베어링 (2RS와 ZZ)</a>는 함께 가는 밀봉을 설명한다.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-four-point-contact.webp" alt="4점 접촉 볼 베어링 — 폴리아미드 케이지는 조용하게 돌지만 120 °C에서 멈춘다"></p>
-<h2>5. 케이지 선택 방법</h2>
+<h2 id="케이지-선택-방법">5. 케이지 선택 방법</h2>
 <p>3단계로 선택하라. 첫째, 온도: 베어링이 120 °C를 넘게 돌면 폴리아미드는 제외된다 — 강철이나 황동만. 둘째, 소음: 기계가 조용히 돌아야 하면 온도가 허용하는 곳에서 폴리아미드가 이긴다. 셋째, 작업: 고속이나 심한 진동은 가공 황동을 가리키고, 보통 작업은 가장 저렴한 프레스 강철을 가리킨다.</p>
 <p>가격만으로 케이지를 선택하지 말라. 130 °C에서 무르는 폴리아미드 케이지는 고장 난 베어링 하나에서 전체 주문의 황동 케이지 비용보다 더 많은 비용이 든다. 그리고 이유 없이 한 기계에 케이지를 섞지 말라: 아래 5가지 치수가 대부분의 교체를 커버하므로 선반의 예비품은 대개 그중 하나이다 — 주문하기 전에 오래된 베어링의 케이지 문자를 확인하라:</p>
-<table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. 문의와 함께 보낼 것</h2>
+</tbody></table></div>
+<h2 id="문의와-함께-보낼-것">6. 문의와 함께 보낼 것</h2>
 <p>완전한 문의는 6줄이다: 케이지 문자를 포함한 문자와 함께한 베어링 번호 — 번호만으로는 안 된다; 번호를 읽을 수 없을 때 3가지 치수(내경, 외경, 폭); 수량 — 최소 주문 50개; 용도, 평이한 말로(기계가 무엇을 하고 어디서 일하는지); 운전 온도, 평이한 말로(시원함, 따뜻함, 뜨거움, 또는 측정된 온도); 그리고 장소가 깨끗한지, 먼지가 많은지, 젖어 있는지, 그리고 소음이 중요한지.</p>
 <p>그것으로 케이지는 작업에 맞추어지고 교체품은 같은 번호로 견적을 받는다. 당사 <a href="https://huosidun.com.cn/ko/self-aligning-ball-bearings">자동 조심 볼 베어링</a>는 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm를 커버하며 253개 모델 — 129개 개방형과 124개 양면 밀봉형이 있다. 정밀도 등급은 표준 P0이며 P6와 P5는 주문 제작이고, 재료는 GCr15 고탄소 크롬강이다. 정확한 케이지와 모델은 문의 시 확인한다.</p>
-<h2>자주 묻는 질문</h2>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
 <p><strong>베어링 케이지는 무슨 일을 하는가?</strong> 케이지는 볼을 고르게 떨어뜨려 놓고 하중을 받지 않는다. 케이지가 없으면 볼이 몰리고 문지르며 베어링이 고장 난다. 갈라지거나 깨진 케이지는 베어링을 교체해야 한다는 뜻이다.</p>
 <p><strong>볼 베어링에 가장 좋은 케이지는 무엇인가?</strong> 일반 용도에는 프레스 강철 — 가장 저렴하고 강하다. 고속이나 심한 진동에는 가공 황동. 조용한 운전이 중요하고 온도가 120 °C 아래로 유지되는 곳에는 폴리아미드.</p>
 <p><strong>폴리아미드 케이지는 뜨겁게 돌 수 있는가?</strong> 아니요 — 연속 약 120 °C가 일반 관행의 한계이다. 그 위에서는 플라스틱이 무르고 케이지가 고장 난다. 뜨거운 베어링에는 강철이나 황동을 선택하라.</p>
 <p><strong>황동 케이지가 강철 케이지보다 좋은가?</strong> 더 강하고 매끄러우며 진동에 더 좋지만 3종 중 비용이 가장 높다. 작업이 그만한 가치가 있는 곳 — 고속이나 심한 진동 — 에 쓰라. 모든 베어링에 쓰지 말라.</p>
 <p><strong>내 베어링에 어떤 케이지가 있는지 어떻게 아는가?</strong> 케이지 문자는 링의 모델 코드 안에 있다. 번호를 읽을 수 없으면 베어링 사진과 3가지 치수 — 내경, 외경, 폭 — 를 보내면 케이지는 문의 시 확인된다.</p>
 <p><strong>교체용 베어링에 어떤 정보가 필요한가?</strong> 케이지 문자를 포함한 문자와 함께한 베어링 번호, 번호를 읽을 수 없을 때 3가지 치수, 수량(최소 주문 50개), 용도, 그리고 운전 온도와 소음이 중요한지.</p>
-<h2>베어링 케이지 한눈에 보기</h2>
-<table><thead><tr><th>케이지</th><th>비용</th><th>소음</th><th>내열</th></tr></thead><tbody>
+<h2 id="베어링-케이지-한눈에-보기">베어링 케이지 한눈에 보기</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>케이지</th><th>비용</th><th>소음</th><th>내열</th></tr></thead><tbody>
 <tr><td>프레스 강철</td><td>가장 낮음</td><td>보통</td><td>폴리머 한계 없음</td></tr>
 <tr><td>가공 황동</td><td>가장 높음</td><td>보통</td><td>폴리머 한계 없음</td></tr>
 <tr><td>폴리아미드</td><td>중간</td><td>가장 조용함</td><td>120 °C에서 멈춤</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>출처: 볼 베어링, 케이지와 그 기능: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -230,6 +247,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="글 탐색"><span class="pn-next"><a href="/ko/news-bearing-life-basics-l10-rating-life">다음 글: 베어링 수명 기초: L10 정격 수명이란</a> &rarr;</span><span class="pn-index"><a href="/ko/news">전체 뉴스</a> &middot; <a href="/ko/deep-groove-ball-bearings">제품 보기</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -393,5 +412,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

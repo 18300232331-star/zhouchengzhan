@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="검색 결과가 없습니다"><input type="search" placeholder="제품·글 검색 (예: 볼 베어링)" data-root="" data-index="../en/assets/search-index-ko.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">한국어 ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>볼 베어링은 고장 나기 전에 소리로 알려준다. 갈리는 소리는 먼지나 마른 그리스를 뜻한다. 24시간 안에 조치하라. 삐걱거림은 그리스 유막 없이 금속이 금속에 닿는다는 뜻이다. 역시 24시간 안에 조치하라. 딸깍거림, 두드림, 덜그럭거림은 뭔가 갈라지거나 찍혔거나 헐거워졌다는 뜻이다. 24~168시간 안에 점검하라. 가벼운 웅웅거림만이 기다릴 수 있는 소리다. 보통 초기 피로를 뜻하며 교체 계획을 세울 시간이 약 720시간 있다. 최소 주문량은 50개이다.</p>
 
-<h2>1. 먼저 듣기: 소리가 어디서 나는가</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="글 목차"><p class="article-toc-title">이 페이지의 목차</p><ul><li><a href="#먼저-듣기-소리가-어디서-나는가">1. 먼저 듣기: 소리가 어디서 나는가</a></li><li><a href="#6가지-소리와-의미">2. 6가지 소리와 의미</a></li><li><a href="#열을-느끼고-손으로-돌리기">3. 열을 느끼고 손으로 돌리기</a></li><li><a href="#진동-측정기가-없을-때-확인할-것">4. 진동: 측정기가 없을 때 확인할 것</a></li><li><a href="#시끄러운-베어링에-하지-말아야-할-일">5. 시끄러운 베어링에 하지 말아야 할 일</a></li><li><a href="#문의와-함께-보낼-것">6. 문의와 함께 보낼 것</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#베어링-소리-한눈에-보기">베어링 소리 한눈에 보기</a></li></ul></nav>
+<h2 id="먼저-듣기-소리가-어디서-나는가">1. 먼저 듣기: 소리가 어디서 나는가</h2>
 <p>기계가 돌아갈 때 옆에 서서 모터가 아니라 하우징에서 들으라. 베어링 소리는 축이 한 바퀴 돌 때마다 반복된다. 모터 소리는 모터를 따르고 벨트 소리는 벨트를 따른다. 긴 드라이버를 하우징에 대고 귀를 손잡이에 대라. 소리가 강철을 타고 올라와 어느 베어링이 말하는지 알려준다. 베어링 2개가 나란히 있으면 더 시끄러운 쪽이 용의자다.</p>
 <p>기계를 멈추기 전에 3가지를 적으라. 소리가 언제 시작했는지, 속도에 따라 커지는지, 하중에 따라 달라지는지. 속도에 따라 커지는 소리는 베어링을 따르고, 하중이 있을 때만 나타나는 소리는 끼워 맞춤이나 정렬을 가리킨다. 적어 두라. 소리를 잘못 기억하면 잘못된 베어링을 고철로 보낸다. <a href="https://huosidun.com.cn/ko/deep-groove-ball-bearings">깊은 홈 볼 베어링</a>는 내경 10~400 mm를 커버하므로 대체품은 보통 같은 번호다.</p>
-<h2>2. 6가지 소리와 의미</h2>
+<h2 id="6가지-소리와-의미">2. 6가지 소리와 의미</h2>
 <p>여섯 가지 소리가 시끄러운 베어링 거의 전부를 커버한다. 갈리는 소리는 그리스 속 먼지나 마른 그리스의 소리다. 볼이 모래 위를 굴러 궤도면이 마모된다. 딸깍거림은 한 바퀴에 한 번 반복되며 볼이 매번 부딪히는 균열이나 찍힘을 뜻한다. 삐걱거림은 금속 대 금속이다. 그리스 유막이 사라졌다. 웅웅거림은 부드럽게 높아지는 음으로 보통 초기 피로를 뜻한다. 두드림은 헐거운 끼워 맞춤이나 하중 아래 움직이는 갈라진 링이다. 덜그럭거림은 유격이다. 과도한 클리어런스나 헐거운 하우징이다.</p>
 <p>표는 가능한 원인과 조치 속도를 알려준다. 시간은 정비 실무에서 제안하는 대응 시간이지 사양이 아니다. 먼지 많은 방에서 갈리는 베어링은 깨끗한 방의 같은 소리보다 빨리 손봐야 한다. 소리가 새로 나면 먼저 그리스를 확인하라. 회색의 모래 낀 그리스는 오염을 확인해주고, 깨끗한 그리스와 웅웅거림은 피로를 가리킨다.</p>
-<table><thead><tr><th>소리</th><th>가능한 원인</th><th>조치 기한 (시간)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>소리</th><th>가능한 원인</th><th>조치 기한 (시간)</th></tr></thead><tbody>
 <tr><td>갈리는 소리</td><td>오염 또는 마른 그리스</td><td>24</td></tr>
 <tr><td>딸깍거림</td><td>갈라진 볼이나 찍힌 궤도면</td><td>168</td></tr>
 <tr><td>삐걱거림</td><td>금속 대 금속, 그리스 유막 없음</td><td>24</td></tr>
 <tr><td>웅웅거림</td><td>초기 피로 또는 마모된 궤도면</td><td>720</td></tr>
 <tr><td>두드림</td><td>헐거운 끼워 맞춤 또는 갈라진 링</td><td>24</td></tr>
 <tr><td>덜그럭거림</td><td>과도한 클리어런스 또는 헐거운 하우징</td><td>168</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-sealed.webp" alt="밀폐형 자동 조심 볼 베어링 — 웅웅거리는 밀폐형 베어링에는 구해줄 그리스 니플이 없다"></p>
-<h2>3. 열을 느끼고 손으로 돌리기</h2>
+<h2 id="열을-느끼고-손으로-돌리기">3. 열을 느끼고 손으로 돌리기</h2>
 <p>기계를 멈춘 뒤 손등으로 하우징을 만져보라. 이웃보다 뜨겁게 도는 베어링에 문제가 있다. 그리스가 너무 적거나, 너무 많거나, 한쪽 가장자리에 하중이 쏠렸다. 같은 기계의 2면을 비교하라. 느낄 수 있는 차이는 추적할 가치가 있는 차이다. 그런 다음 축을 손으로 돌려보라. 좋은 베어링은 부드럽고 조용하게 돈다. 고장 난 베어링은 거칠게 느껴지고, 한 바퀴 중 한 지점에서 걸리거나, 같은 자리에서 딸깍거림을 반복한다.</p>
 <p>매 바퀴 같은 지점에서 걸리는 베어링은 그 지점에 찍힘이나 균열이 있다. 그것이 2절의 딸깍거림이며 손으로 찾은 것이다. 한 바퀴 내내 거친 베어링은 궤도면이 마모되었거나 그리스가 더럽다. 번호를 읽을 수 없으면 <a href="https://huosidun.com.cn/ko/news-how-to-measure-a-bearing">베어링 측정 방법</a> 안내에 샘플 측정 방법이 나와 있다. 아래 5가지 치수가 대부분의 대체품을 커버한다.</p>
-<table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. 진동: 측정기가 없을 때 확인할 것</h2>
+</tbody></table></div>
+<h2 id="진동-측정기가-없을-때-확인할-것">4. 진동: 측정기가 없을 때 확인할 것</h2>
 <p>진동 측정기가 올바른 도구지만 작은 작업장 대부분은 갖고 있지 않다. 없으면 3가지 점검을 쓰라. 첫째, 기계를 보라. 나빠지는 베어링은 주변 프레임보다 하우징을 더 떨게 한다. 둘째, 하우징을 2곳에서 만져보라. 베어링 쪽 끝과 먼 쪽 끝이다. 베어링에서 강하고 멀어질수록 약해지는 진동은 베어링에서 온다. 셋째, 그리스를 넣은 뒤 들어보라. 새 그리스가 베어링을 하루 조용하게 했다가 소음이 돌아오면 그리스가 문제가 아니다. 궤도면이다.</p>
 <p>어떤 종류든 한 번의 측정값을 믿지 말라. 오늘 어제보다 더 진동하는 베어링은 악화되고 있는 것이며, 숫자 하나만으로는 아무 의미가 없어도 그렇다. 간단한 기록을 남기라. 날짜, 소리, 열, 한 일이다. 기록에서 2~3회 점검에 걸쳐 소리가 커지는 것이 보이면 대체품을 주문하라. 최소 주문량은 50개이며, 베어링이 날짜를 정하기 전에 교체를 계획하라. <a href="https://huosidun.com.cn/ko/news-how-to-install-a-ball-bearing">볼 베어링 설치 방법</a> 안내는 전동체를 통해 힘을 주지 않는 대체품 장착법을 다룬다.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="개방형 깊은 홈 볼 베어링 — 기계가 돌아갈 때 하우징에서 듣고, 멈춘 뒤 열을 느껴보라"></p>
-<h2>5. 시끄러운 베어링에 하지 말아야 할 일</h2>
+<h2 id="시끄러운-베어링에-하지-말아야-할-일">5. 시끄러운 베어링에 하지 말아야 할 일</h2>
 <p>삐걱거리는 베어링에 그리스를 넣고 그냥 가지 말라. 그리스 유막이 그리스 노화로 사라진 거라면 새 그리스가 한동안 도움이 되지만, 씰이 망가져 먼지가 들어와 사라진 거라면 새 그리스는 하루만 소리를 숨길 뿐이다. 두드림을 멈추려고 헐거운 하우징을 조이지 말라. 두드림은 증상이며, 마모된 끼워 맞춤을 조이면 링이 갈라질 수 있다. 시끄러운 베어링을 용제로 씻어 다시 끼우지 말라. 용제가 그리스를 씻어내고, 마른 상태로 도는 베어링은 몇 시간 안에 고장 난다.</p>
 <p>하중 아래에서 두드리는 베어링을 계속 돌리지 말라. 갈라진 링은 부러질 수 있고, 부러진 링은 축과 하우징을 망가뜨릴 수 있다. 50개 주문은 새 축에 비하면 싸다. 기계를 멈추고 잠그고 베어링을 교체하라. <a href="https://huosidun.com.cn/ko/news-bearing-storage-and-handling-guide">베어링 보관 및 취급 안내</a>에 보관 방법이 나와 있어 선반 위 예비품이 필요할 때 여전히 멀쩡하다.</p>
-<h2>6. 문의와 함께 보낼 것</h2>
+<h2 id="문의와-함께-보낼-것">6. 문의와 함께 보낼 것</h2>
 <p>완전한 문의는 6줄이다. 번호만이 아니라 문자까지 포함한 베어링 번호 — 개방형, 실드형, 밀폐형 —, 번호를 읽을 수 없을 때의 3가지 치수(내경, 외경, 폭), 수량 — 최소 주문량 50개 —, 간단한 말로 쓴 용도(기계가 무엇을 하고 어디서 일하는지), 간단한 말로 쓴 소리(갈리는 소리, 딸깍거림, 삐걱거림, 웅웅거림, 두드림, 덜그럭거림)와 시작한 시기, 그리고 운전 조건 — 온도, 하루 운전 시간, 장소가 깨끗한지 먼지가 많은지 습한지.</p>
 <p>이것만 있으면 원인은 보통 한눈에 분명해지고 대체품은 같은 번호로 견적이 나간다. <a href="https://huosidun.com.cn/ko/self-aligning-ball-bearings">자동 조심 볼 베어링</a>는 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm를 커버하며 253개 모델 — 개방형 129개, 양면 밀폐형 124개 — 이 있다. 정밀도 등급은 표준 P0이며, P6와 P5는 주문 제작, 재료는 GCr15 고탄소 크롬강이다. 정확한 원인과 모델은 문의 시 확인한다.</p>
-<h2>자주 묻는 질문</h2>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
 <p><strong>베어링에서 갈리는 소리가 난다는 것은 무슨 뜻인가?</strong> 갈리는 소리는 보통 그리스 속 먼지나 마른 그리스를 뜻한다. 하우징을 열고 그리스를 보라. 회색의 모래 낀 그리스는 오염을 확인해준다. 24시간 안에 조치하라. 갈리는 베어링은 궤도면을 빨리 마모시킨다.</p>
 <p><strong>베어링이 딸깍거린다는 것은 무슨 뜻인가?</strong> 한 바퀴에 한 번 반복되는 딸깍거림은 보통 볼이 매번 부딪히는 균열이나 찍힘을 뜻한다. 축을 손으로 돌려보라. 매 바퀴 같은 지점에서 걸린다면 찍힘이나 균열이 거기 있다. 168시간 안에 점검하고 교체를 계획하라.</p>
 <p><strong>시끄러운 베어링에 그리스만 넣으면 되는가?</strong> 그리스가 노화했을 때만 그렇다. 새 그리스는 마른 베어링을 한동안 조용하게 하지만, 망가진 씰로 먼지가 들어왔다면 소음은 하루 안에 돌아온다. 먼저 그리스를 확인하라. 회색의 모래 낀 그리스는 그리스 부족이 아니라 오염을 뜻한다.</p>
 <p><strong>베어링이 웅웅거린다는 것은 무슨 뜻인가?</strong> 부드럽게 높아지는 웅웅거림은 보통 초기 피로를 뜻한다. 궤도면이 박리되기 시작했다는 것이다. 기다릴 수 있는 유일한 소리다. 교체 계획을 세울 시간이 약 720시간 있지만, 계속 들어야 한다. 웅웅거림은 갈리는 소리로 커지기 때문이다.</p>
 <p><strong>어느 베어링이 시끄러운지 어떻게 찾는가?</strong> 긴 드라이버를 하우징에 대고 귀를 손잡이에 대고 들어보라. 가장 시끄러운 베어링이 용의자다. 그런 다음 열을 느껴보라. 시끄러운 베어링은 보통 이웃보다 뜨겁게 돈다.</p>
 <p><strong>시끄러운 베어링을 교체하려면 어떤 정보가 필요한가?</strong> 문자를 포함한 베어링 번호, 번호를 읽을 수 없을 때의 3가지 치수, 수량(최소 주문량 50개), 용도, 간단한 말로 쓴 소리와 시작한 시기이다. 이것만 있으면 대체품은 보통 같은 번호로 견적이 나간다.</p>
-<h2>베어링 소리 한눈에 보기</h2>
-<table><thead><tr><th>소리</th><th>가능한 원인</th><th>첫 점검</th></tr></thead><tbody>
+<h2 id="베어링-소리-한눈에-보기">베어링 소리 한눈에 보기</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>소리</th><th>가능한 원인</th><th>첫 점검</th></tr></thead><tbody>
 <tr><td>갈리는 소리</td><td>오염</td><td>그리스 색과 모래</td></tr>
 <tr><td>딸깍거림</td><td>균열 또는 찍힘</td><td>손으로 베어링 돌리기</td></tr>
 <tr><td>삐걱거림</td><td>그리스 유막 없음</td><td>그리스 양과 종류</td></tr>
 <tr><td>웅웅거림</td><td>초기 피로</td><td>운전 시간</td></tr>
 <tr><td>두드림</td><td>헐거운 끼워 맞춤</td><td>축과 하우징 끼워 맞춤</td></tr>
 <tr><td>덜그럭거림</td><td>과도한 클리어런스</td><td>하우징 볼트와 끼워 맞춤</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>출처: 볼 베어링, 피로 수명과 고장 형태: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="글 탐색"><span class="pn-prev">&larr; <a href="/ko/news-bearing-material-gcr15-steel-explained">이전 글: GCr15 베어링강 설명: 조성, 경도, 동등 강종</a></span><span class="pn-next"><a href="/ko/news-common-ball-bearing-failure-causes-and-diagnosis">다음 글: 볼 베어링 고장의 흔한 원인과 진단 방법</a> &rarr;</span><span class="pn-index"><a href="/ko/news">전체 뉴스</a> &middot; <a href="/ko/deep-groove-ball-bearings">제품 보기</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

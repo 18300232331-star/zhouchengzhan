@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="검색 결과가 없습니다"><input type="search" placeholder="제품·글 검색 (예: 볼 베어링)" data-root="" data-index="../en/assets/search-index-ko.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">한국어 ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>베어링 유지보수 일정은 시간에 맞춘 6가지 점검이다. 24시간마다 듣고, 168시간마다 열을 느끼고, 720시간마다 그리스와 씰을 보고, 2160시간마다 전면 점검을 하고, 1년에 한 번 기록을 검토한다. 24시간 연속 가동 기준 8760시간이다. 이 루틴은 몇 분이면 끝나고 베어링을 아직 살릴 수 있을 때 대부분의 고장을 잡아낸다. 최소 주문량은 50개이므로 예비품은 주문이 아니라 선반에 두라.</p>
 
-<h2>1. 24시간마다: 듣기</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="글 목차"><p class="article-toc-title">이 페이지의 목차</p><ul><li><a href="#24시간마다-듣기">1. 24시간마다: 듣기</a></li><li><a href="#168시간마다-열-느끼기">2. 168시간마다: 열 느끼기</a></li><li><a href="#720시간마다-그리스와-씰-보기">3. 720시간마다: 그리스와 씰 보기</a></li><li><a href="#2160시간마다-전면-점검">4. 2160시간마다: 전면 점검</a></li><li><a href="#열과-그리스-두-가지-조정">5. 열과 그리스: 두 가지 조정</a></li><li><a href="#문의와-함께-보낼-것">6. 문의와 함께 보낼 것</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#베어링-유지보수-한눈에-보기">베어링 유지보수 한눈에 보기</a></li></ul></nav>
+<h2 id="24시간마다-듣기">1. 24시간마다: 듣기</h2>
 <p>듣기는 가장 싼 점검이며 고장을 가장 먼저 잡아내는 점검이다. 하루에 한 번 기계 옆을 지나면서 하우징에서 새 소리가 나는지 들어보라. 갈리는 소리, 딸깍거림, 삐걱거림, 웅웅거림, 두드림, 덜그럭거림이다. 어제 없던 소리는 오늘의 작업 지시이지 다음 주 메모가 아니다. 매일 기계를 지나가는 작업자는 어떤 측정기보다 그 기계의 정상 소리를 잘 안다.</p>
 <p>소리를 간단한 말로 날짜와 함께 적으라. «갈리는 소리 12월 3일 시작»이라는 기록은 «한동안 시끄러웠다»는 기억보다 가치가 있다. 갈리는 소리나 삐걱거림이면 24시간 안에 조치하고, 가벼운 웅웅거림이면 계획을 세울 시간이 약 720시간 있다. <a href="https://huosidun.com.cn/ko/deep-groove-ball-bearings">깊은 홈 볼 베어링</a>는 내경 10~400 mm를 커버하므로 대체품은 보통 같은 번호다.</p>
-<h2>2. 168시간마다: 열 느끼기</h2>
+<h2 id="168시간마다-열-느끼기">2. 168시간마다: 열 느끼기</h2>
 <p>일주일에 한 번 손등으로 하우징을 만져보고 같은 기계의 양면을 비교하라. 이웃보다 뜨겁게 도는 베어링에 문제가 있다. 그리스가 너무 적거나, 너무 많거나, 한쪽 가장자리에 하중이 쏠렸다. 느낄 수 있는 차이는 추적할 가치가 있는 차이이며, 발견하는 데 비용이 들지 않는다.</p>
 <p>열은 그리스가 노화하고 있다는 첫 신호이기도 하다. 베어링은 유막이 끊어질 때까지 매주 조금씩 더 뜨거워진다. 연기가 날 때까지 기다리지 말라. 한 베어링이 다른 것보다 분명히 뜨겁다면 그 주에 그리스와 정렬을 점검하라. 아래 표가 전체 루틴이다. 점검 6가지, 간격 6가지, 그 외에 기억할 것은 없다.</p>
-<table><thead><tr><th>점검</th><th>마다 (시간)</th><th>확인할 것</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>점검</th><th>마다 (시간)</th><th>확인할 것</th></tr></thead><tbody>
 <tr><td>새 소음 듣기</td><td>새 소리나 변화가 있는지</td><td>24</td></tr>
 <tr><td>하우징 열 느끼기</td><td>한쪽이 다른 쪽보다 뜨거운지</td><td>168</td></tr>
 <tr><td>그리스 보기</td><td>회색, 모래 낀, 마른, 검은 그리스</td><td>720</td></tr>
 <tr><td>씰과 하우징 점검</td><td>갈라진 씰, 헐거운 볼트, 누출</td><td>720</td></tr>
 <tr><td>전면 점검, 손으로 돌리기</td><td>거친 부분, 걸림, 유격</td><td>2160</td></tr>
 <tr><td>기록 연간 검토</td><td>소리가 커지고 열이 오르는지</td><td>8760</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="밀폐형 깊은 홈 볼 베어링 — 밀폐형 베어링은 점검만 하고 그리스를 넣지 않는다"></p>
-<h2>3. 720시간마다: 그리스와 씰 보기</h2>
+<h2 id="720시간마다-그리스와-씰-보기">3. 720시간마다: 그리스와 씰 보기</h2>
 <p>한 달에 한 번 하우징을 열고 그리스와 씰을 보라. 좋은 그리스는 매끄럽고 원래 색 그대로다. 회색의 모래 낀 그리스는 오염을, 검고 마른 그리스는 유막이 오래전에 끊어졌음을 뜻한다. 씰에 균열이 있는지, 하우징 볼트가 헐거운지 확인하라. 갈라진 씰은 먼지를 들여보내고, 먼지는 피로 다음으로 가장 빠른 파멸자다.</p>
 <p>밀폐형 베어링은 보기만 하고 그리스를 넣지 않는다. 양면 밀폐형 베어링은 공장에서 수명 동안 쓸 그리스를 채워 출고되며, 씰을 통해 그리스를 억지로 넣으면 손상될 뿐이다. 개방형 베어링은 센 양의 새 그리스를 받는다. 저속에서는 하우징 빈 공간의 1/2–2/3, 고속에서는 1/3–1/2을 채우라. 그리스는 구름 베어링의 약 80%에 사용되며, 특정 베어링의 정확한 그리스와 간격은 문의 시 확인한다.</p>
-<h2>4. 2160시간마다: 전면 점검</h2>
+<h2 id="2160시간마다-전면-점검">4. 2160시간마다: 전면 점검</h2>
 <p>24시간 연속 가동 기준 3개월마다 — 2160시간 — 기계를 멈추고 제대로 점검하라. 축을 손으로 돌려보라. 좋은 베어링은 부드럽고 조용하게 돌고, 고장 난 베어링은 거칠게 느껴지거나 한 바퀴 중 한 지점에서 걸린다. 궤도면에 박리가 있는지, 그리스에 모래가 있는지 보라. 축 숄더와 하우징 보어에 마모가 있는지 확인하라. 마모된 끼워 맞춤은 대체품도 망가뜨리기 때문이다.</p>
 <p>이때 숫자도 확인할 때다. 문자를 포함한 베어링 번호와, 번호를 읽을 수 없을 때의 3가지 치수 — 내경, 외경, 폭이다. <a href="https://huosidun.com.cn/ko/news-how-to-measure-a-bearing">베어링 측정 방법</a> 안내에 샘플 측정 방법이 나와 있다. 아래 5가지 치수가 대부분의 대체품을 커버하므로 선반 위 예비품은 보통 이 중 하나다.</p>
-<table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="창고 — 원래 포장 그대로 건조하게 보관한 예비품은 필요할 때까지 멀쩡하다"></p>
-<h2>5. 열과 그리스: 두 가지 조정</h2>
+<h2 id="열과-그리스-두-가지-조정">5. 열과 그리스: 두 가지 조정</h2>
 <p>두 가지 조건이 표의 모든 간격을 움직인다. 첫째는 열이다. 70 °C를 넘으면 15 °C 오를 때마다 재급유 간격을 절반으로 줄이라. 85 °C의 베어링은 70 °C의 같은 베어링보다 두 배 자주 그리스가 필요하다. 둘째는 밀봉이다. 실드형 베어링이나 좋은 외부 씰은 간격을 기준의 0.8로 유지하고, 보통 씰의 개방형 베어링은 0.5, 나쁜 씰의 개방형 베어링은 0.3이다. 수직축은 간격을 다시 절반으로 줄인다.</p>
 <p>그리스도 온도에 맞춰라. 범용 그리스(광유 기반)는 -10~110 °C를 커버하고, 광온 그리스(합성유 기반)는 -40~130 °C를 커버한다. 그리스를 넣은 뒤 기계를 10~30분 돌려 넘치는 그리스가 빠져나가게 하고, 드레인 플러그를 다시 끼우라. <a href="https://huosidun.com.cn/ko/news-sealed-vs-shielded-bearings-2rs-vs-zz">밀폐형과 실드형 베어링 (2RS와 ZZ)</a> 안내는 어느 밀봉이 어느 장소에 맞는지 설명한다.</p>
-<h2>6. 문의와 함께 보낼 것</h2>
+<h2 id="문의와-함께-보낼-것">6. 문의와 함께 보낼 것</h2>
 <p>완전한 문의는 6줄이다. 번호만이 아니라 문자까지 포함한 베어링 번호 — 개방형, 실드형, 밀폐형 —, 번호를 읽을 수 없을 때의 3가지 치수(내경, 외경, 폭), 수량 — 최소 주문량 50개 —, 간단한 말로 쓴 용도(기계가 무엇을 하고 어디서 일하는지), 간단한 유지보수 기록(어떤 소리, 어떤 열, 그리스 상태, 언제부터), 그리고 운전 조건 — 온도, 하루 운전 시간, 장소가 깨끗한지 먼지가 많은지 습한지.</p>
 <p>이것만 있으면 원인은 보통 한눈에 분명해지고 대체품은 같은 번호로 견적이 나간다. <a href="https://huosidun.com.cn/ko/self-aligning-ball-bearings">자동 조심 볼 베어링</a>는 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm를 커버하며 253개 모델 — 개방형 129개, 양면 밀폐형 124개 — 이 있다. 정밀도 등급은 표준 P0이며, P6와 P5는 주문 제작, 재료는 GCr15 고탄소 크롬강이다. 정확한 그리스, 간격, 모델은 문의 시 확인한다.</p>
-<h2>자주 묻는 질문</h2>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
 <p><strong>볼 베어링을 얼마나 자주 점검해야 하는가?</strong> 24시간마다 듣고, 168시간마다 열을 느끼고, 720시간마다 그리스와 씰을 보고, 2160시간마다 전면 점검을 하라. 1년에 한 번 기록을 검토하라. 24시간 연속 가동 기준 8760시간이다.</p>
 <p><strong>회색 그리스는 무슨 뜻인가?</strong> 회색의 모래 낀 그리스는 오염을 뜻한다. 먼지나 물이 들어왔다는 것이다. 씰과 하우징을 점검하고, 장소가 먼지가 많거나 습하면 다음에는 밀폐형 베어링을 끼우라.</p>
 <p><strong>밀폐형 베어링에 그리스를 넣을 수 있는가?</strong> 없다. 양면 밀폐형 베어링은 공장에서 수명 동안 쓸 그리스를 채워 출고된다. 다른 베어링처럼 점검하되 씰을 통해 그리스를 억지로 넣지 말라. 수명이 다하면 교체하라.</p>
 <p><strong>개방형 베어링은 얼마나 자주 재윤활해야 하는가?</strong> 온도와 밀봉에 달려 있다. 70 °C를 넘으면 15 °C 오를 때마다 간격을 절반으로 줄이라. 실드형 베어링은 기준 간격의 0.8을 유지하고, 나쁜 씰의 개방형 베어링은 0.3만 유지한다. 특정 베어링의 정확한 간격은 문의 시 확인한다.</p>
 <p><strong>어떤 온도용 그리스가 필요한가?</strong> 범용 그리스(광유 기반)는 -10~110 °C를 커버하고, 광온 그리스(합성유 기반)는 -40~130 °C를 커버한다. 베어링이 도달하는 가장 높은 온도에 그리스를 맞추라.</p>
 <p><strong>대체품 베어링에는 어떤 정보가 필요한가?</strong> 문자를 포함한 베어링 번호, 번호를 읽을 수 없을 때의 3가지 치수, 수량(최소 주문량 50개), 용도, 간단한 유지보수 기록 — 소리, 열, 그리스, 시작한 시기이다.</p>
-<h2>베어링 유지보수 한눈에 보기</h2>
-<table><thead><tr><th>작업</th><th>마다</th><th>도구</th></tr></thead><tbody>
+<h2 id="베어링-유지보수-한눈에-보기">베어링 유지보수 한눈에 보기</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>작업</th><th>마다</th><th>도구</th></tr></thead><tbody>
 <tr><td>듣기</td><td>24시간</td><td>귀</td></tr>
 <tr><td>열 느끼기</td><td>168시간</td><td>손등</td></tr>
 <tr><td>그리스 확인</td><td>720시간</td><td>눈</td></tr>
 <tr><td>씰 점검</td><td>720시간</td><td>눈과 렌치</td></tr>
 <tr><td>전면 점검</td><td>2160시간</td><td>손과 기록</td></tr>
 <tr><td>연간 검토</td><td>8760시간</td><td>기록</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>출처: 베어링(기계), 베어링이 무엇이고 어떻게 작동하는지에 대한 일반 배경: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="글 탐색"><span class="pn-prev">&larr; <a href="/ko/news-bearing-life-basics-l10-rating-life">이전 글: 베어링 수명 기초: L10 정격 수명이란</a></span><span class="pn-next"><a href="/ko/news-bearing-material-gcr15-steel-explained">다음 글: GCr15 베어링강 설명: 조성, 경도, 동등 강종</a> &rarr;</span><span class="pn-index"><a href="/ko/news">전체 뉴스</a> &middot; <a href="/ko/deep-groove-ball-bearings">제품 보기</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

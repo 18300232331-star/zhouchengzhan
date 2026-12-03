@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="검색 결과가 없습니다"><input type="search" placeholder="제품·글 검색 (예: 볼 베어링)" data-root="" data-index="../en/assets/search-index-ko.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">한국어 ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>컨베이어는 깊은 홈 볼 베어링으로 돈다: 각 롤러에 하나씩, 대개 밀봉형이며 평생 그리스가 채워져 있고, 라인이 멈출 때까지 잊힌다. 베어링은 컨베이어에 따라 바뀌지 않는다 — 바뀌는 것은 작업, 밀봉, 점검 빈도이다. 가볍고 깨끗한 라인은 2,160시간마다 점검하고, 무겁거나 먼지 많은 라인은 168시간마다 점검한다. 최소 주문 수량은 50개이다.</p>
 
-<h2>1. 컨베이어가 베어링에 가혹한 이유</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="글 목차"><p class="article-toc-title">이 페이지의 목차</p><ul><li><a href="#컨베이어가-베어링에-가혹한-이유">1. 컨베이어가 베어링에 가혹한 이유</a></li><li><a href="#작업과-점검-주기">2. 작업과 점검 주기</a></li><li><a href="#컨베이어-베어링용-그리스">3. 컨베이어 베어링용 그리스</a></li><li><a href="#밀봉형인가-실드형인가">4. 밀봉형인가 실드형인가</a></li><li><a href="#컨베이어-베어링을-죽이는-것">5. 컨베이어 베어링을 죽이는 것</a></li><li><a href="#문의와-함께-보낼-것">6. 문의와 함께 보낼 것</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#컨베이어-베어링-한눈에-보기">컨베이어 베어링 한눈에 보기</a></li></ul></nav>
+<h2 id="컨베이어가-베어링에-가혹한-이유">1. 컨베이어가 베어링에 가혹한 이유</h2>
 <p>컨베이어 베어링은 공장에서 가장 나쁜 장소에서 일한다: 벨트 아래에 앉아 밤낮으로 돌고, 라인이 나르는 것 — 먼지, 모래, 물, 또는 3가지 모두 — 으로 덮여 있다. 하중은 가볍다 — 롤러는 무게를 거의 받지 않는다 — 그래서 베어링은 하중 정격이 아니라 밀봉과 그리스로 선택한다. 컨베이어 베어링을 죽이는 것은 거의 하중이 아니다: 그리스 속의 먼지, 하우징 속의 물, 말라버린 그리스이다.</p>
 <p>그래서 깊은 홈 볼 베어링이 표준 컨베이어 베어링이다: 싸고, 조용하고, 약간의 어긋남을 받아들이며, 컨베이어가 필요로 하는 모든 치수로 만들어진다 — 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm. 당사 <a href="https://huosidun.com.cn/ko/deep-groove-ball-bearings">깊은 홈 볼 베어링</a>는 내경 10~400 mm를 커버하며, 같은 베어링이 짧은 포장 라인과 긴 채석장 컨베이어 모두에 쓰인다 — 치수만 바뀐다.</p>
-<h2>2. 작업과 점검 주기</h2>
+<h2 id="작업과-점검-주기">2. 작업과 점검 주기</h2>
 <p>모든 컨베이어가 같은 주의를 필요로 하는 것은 아니다. 가볍고 깨끗한 라인은 2,160시간마다 점검한다 — 3개월에 한 번 정도이다. 중간 라인은 720시간마다 점검한다 — 한 달에 한 번 정도이다. 무겁거나 먼지 많거나 습한 라인은 168시간마다 점검한다 — 일주일에 한 번 정도이다. 표는 구매자가 가장 자주 만나는 5가지 작업에 대한 권장 일정을 보여준다. 주어진 컨베이어의 정확한 주기는 문의 시 확인한다.</p>
 <p>점검 자체는 짧다: 소음을 듣고, 열을 느껴보고, 밀봉에서 그리스가 새는지 보라. 윙윙거리고, 뜨겁게 돌고, 새는 롤러는 교체할 롤러이다 — 롤러가 고착될 때까지 기다리지 말라. 고착된 롤러는 전체 라인을 멈추기 때문이다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-install-a-ball-bearing">볼 베어링 설치 방법</a>는 교체품을 손상시키지 않고 끼우는 방법을 설명한다.</p>
-<table><thead><tr><th>작업</th><th>점검 주기 (시간)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>작업</th><th>점검 주기 (시간)</th></tr></thead><tbody>
 <tr><td>경부하</td><td>2,160</td></tr>
 <tr><td>중부하</td><td>720</td></tr>
 <tr><td>중하중</td><td>168</td></tr>
 <tr><td>먼지 많음</td><td>168</td></tr>
 <tr><td>습함</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/insert_a.webp" alt="인서트 베어링 유닛 — 컨베이어 롤러용 하우징 안의 같은 깊은 홈 볼 베어링"></p>
-<h2>3. 컨베이어 베어링용 그리스</h2>
+<h2 id="컨베이어-베어링용-그리스">3. 컨베이어 베어링용 그리스</h2>
 <p>그리스는 구름 베어링의 약 80%에 사용되며, 컨베이어 베어링은 전형적인 경우이다: 평생 밀봉, 다시 바를 필요 없음, 신경 쓸 필요 없음. 그리스는 열에 맞아야 한다: 범용 그리스(광유)는 -10~110 °C를 커버하며 대부분의 컨베이어에 맞는다. 광온도 그리스(합성유)는 -40~130 °C를 커버하며 뜨겁게 돌거나 추운 곳에 서 있는 라인에 맞는다. 평균이 아니라 베어링이 도달하는 가장 높은 온도로 그리스를 선택하라.</p>
 <p>밀봉형 베어링은 그리스를 안에 가두고 먼지를 밖에 가두므로 먼지 많은 라인에 맞는다. 실드형 베어링은 그리스를 조금 내보내고 공기를 조금 들여보내므로 깨끗한 라인에 맞는다. 개방형 베어링은 다시 그리스를 발라야 하며 아무도 보지 않는 롤러에는 잘못된 선택이다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-sealed-vs-shielded-bearings-2rs-vs-zz">밀폐형과 실드형 베어링 (2RS와 ZZ)</a>는 각 작업에 맞는 밀봉을 설명하고, 당사 <a href="https://huosidun.com.cn/ko/self-aligning-ball-bearings">자동 조심 볼 베어링</a>는 샤프트가 조금 휘는 치수를 커버한다.</p>
-<h2>4. 밀봉형인가 실드형인가</h2>
+<h2 id="밀봉형인가-실드형인가">4. 밀봉형인가 실드형인가</h2>
 <p>밀봉형은 베어링이 양쪽 모두 고무 밀봉으로 닫혀 있다는 뜻이다: 먼지가 들어가지 않고, 그리스가 나가지 않으며, 베어링은 그리스가 다 쓸 때까지 돈다. 실드형은 작은 틈이 있는 금속 실드를 뜻한다: 그리스가 조금 새고 먼지가 조금 들어가지만 베어링은 더 시원하고 자유롭게 돈다. 컨베이어에서는 선택이 간단하다: 먼지 많거나 습한 라인에는 밀봉형, 깨끗한 라인에는 실드형이다.</p>
 <p>밀봉형 베어링을 호스로 씻거나 그리스를 넣으려고 열지 말라 — 밀봉은 베어링의 보호이며, 일단 깨지면 베어링은 더러운 그리스를 가진 개방형 베어링이 된다. 밀봉형 베어링이 시끄러우면 교체하라: 안의 그리스가 다 되었고 보충할 수 없다. 당사 <a href="https://huosidun.com.cn/ko/angular-contact-ball-bearings">앵귤러 콘택트 볼 베어링</a>는 같은 밀봉을 사용하며, 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-read-a-bearing-number">베어링 번호 읽는 방법</a>는 베어링이 어떤 밀봉을 가졌는지 알려주는 문자를 설명한다.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="베어링 창고 — 같은 치수, 같은 강, 같은 컨베이어 작업"></p>
-<h2>5. 컨베이어 베어링을 죽이는 것</h2>
+<h2 id="컨베이어-베어링을-죽이는-것">5. 컨베이어 베어링을 죽이는 것</h2>
 <p>3가지 살인자는 먼지, 물, 열이다. 먼지는 마모된 밀봉을 통과해 궤도를 갈아내고, 물은 세척이나 지붕 누수를 통해 들어와 볼을 녹슬게 하며, 열은 그리스를 말려 베어링이 금속 대 금속으로 돌게 한다. 3가지 모두 먼저 같은 경고를 준다: 소음이다. 지난달에는 조용했고 이번 달에 윙윙거리는 롤러는 고장 나고 있다고 말하고 있다.</p>
 <p>3가지 경우 모두 수리는 같다: 베어링을 교체하고 원인을 고치라 — 먼지에는 더 나은 밀봉, 물에는 덮개, 열에는 더 시원한 그리스. 같은 베어링을 같은 조건에 끼우고 다른 결과를 기대하지 말라. 아래 5가지 치수가 대부분의 컨베이어 교체를 커버하므로 선반의 예비품은 대개 그중 하나이다 — 주문하기 전에 오래된 베어링의 번호를 확인하라:</p>
-<table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>베어링</th><th>내경 × 외경 × 폭 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. 문의와 함께 보낼 것</h2>
+</tbody></table></div>
+<h2 id="문의와-함께-보낼-것">6. 문의와 함께 보낼 것</h2>
 <p>완전한 문의는 5줄이다: 문자와 함께한 베어링 번호; 번호를 읽을 수 없을 때 3가지 치수(내경, 외경, 폭); 수량 — 최소 주문 50개; 작업, 평이한 말로(가벼움, 보통, 무거움, 먼지 많음, 또는 습함); 그리고 라인이 하루에 얼마나 오래 도는지, 평이한 말로.</p>
 <p>그것으로 밀봉과 그리스는 작업에 맞추어지고 교체품은 같은 번호로 견적을 받는다. 정밀도 등급은 표준 P0이며 P6와 P5는 주문 제작이고, 재료는 GCr15 고탄소 크롬강이다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-measure-a-bearing">베어링 측정 방법</a>는 번호를 읽을 수 없을 때 3가지 치수를 다룬다 — 구매하는 베어링의 L10은 모든 볼 베어링과 같은 규칙을 따른다.</p>
-<h2>자주 묻는 질문</h2>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
 <p><strong>컨베이어에는 어떤 베어링이 쓰이는가?</strong> 깊은 홈 볼 베어링, 대개 밀봉형이며 평생 그리스가 채워져 있다. 각 롤러에 하나씩이다. 치수는 샤프트에 따라 달라진다 — 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm.</p>
 <p><strong>컨베이어 베어링에는 밀봉형인가 실드형인가?</strong> 먼지 많거나 습한 라인에는 밀봉형, 깨끗한 라인에는 실드형이다. 밀봉형 베어링은 먼지를 밖에 가두고 그리스를 안에 가두며, 실드형 베어링은 더 시원하게 돌지만 먼지를 조금 들여보낸다. 아무도 보지 않는 롤러에는 밀봉형이 더 안전한 선택이다.</p>
 <p><strong>컨베이어 베어링은 얼마나 자주 점검해야 하는가?</strong> 권장 일정으로는 가볍고 깨끗한 라인은 2,160시간마다, 중간 라인은 720시간마다, 무겁거나 먼지 많거나 습한 라인은 168시간마다이다. 주어진 컨베이어의 정확한 주기는 문의 시 확인한다.</p>
 <p><strong>컨베이어 베어링에 어떤 그리스가 맞는가?</strong> 범용 그리스(광유)는 -10~110 °C를 커버하며 대부분의 컨베이어에 맞는다. 광온도 그리스(합성유)는 -40~130 °C를 커버하며 뜨겁게 돌거나 추운 곳에 서 있는 라인에 맞는다. 베어링이 도달하는 가장 높은 온도로 선택하라.</p>
 <p><strong>내 컨베이어 베어링이 왜 고장 났는가?</strong> 먼지, 물, 열 — 3가지 살인자이다. 먼지는 궤도를 갈아내고, 물은 볼을 녹슬게 하며, 열은 그리스를 말린다. 3가지 모두 먼저 소음으로 경고한다: 지난달에는 조용했고 이번 달에 윙윙거리는 롤러는 고장 나고 있다.</p>
 <p><strong>교체용 컨베이어 베어링에 어떤 정보가 필요한가?</strong> 문자와 함께한 베어링 번호, 번호를 읽을 수 없을 때 3가지 치수, 수량(최소 주문 50개), 평이한 말로 나타낸 작업, 그리고 라인이 하루에 얼마나 오래 도는지.</p>
-<h2>컨베이어 베어링 한눈에 보기</h2>
-<table><thead><tr><th>항목</th><th>수치</th></tr></thead><tbody>
+<h2 id="컨베이어-베어링-한눈에-보기">컨베이어 베어링 한눈에 보기</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>항목</th><th>수치</th></tr></thead><tbody>
 <tr><td>범용 그리스</td><td>-10~110 °C</td></tr>
 <tr><td>광온도 그리스</td><td>-40~130 °C</td></tr>
 <tr><td>점검 주기</td><td>168–2,160시간</td></tr>
 <tr><td>최소 주문</td><td>50개</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>출처: 볼 베어링, 수명과 고장 형태: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -233,6 +250,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="글 탐색"><span class="pn-prev">&larr; <a href="/ko/news-common-ball-bearing-failure-causes-and-diagnosis">이전 글: 볼 베어링 고장의 흔한 원인과 진단 방법</a></span><span class="pn-next"><a href="/ko/news-deep-groove-ball-bearings-for-fans-and-hvac">다음 글: 팬 및 HVAC용 깊은 홈 볼 베어링</a> &rarr;</span><span class="pn-index"><a href="/ko/news">전체 뉴스</a> &middot; <a href="/ko/deep-groove-ball-bearings">제품 보기</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -396,5 +415,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

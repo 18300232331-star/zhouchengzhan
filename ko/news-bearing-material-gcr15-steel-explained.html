@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">홈</a></li><li><a href="products">제품</a></li><li><a href="selection">모델 검색</a></li><li class="active"><a href="news">뉴스</a></li><li><a href="about">회사 소개</a></li><li><a href="factory">공장 소개</a></li><li><a href="contact">문의</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="검색 결과가 없습니다"><input type="search" placeholder="제품·글 검색 (예: 볼 베어링)" data-root="" data-index="../en/assets/search-index-ko.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">한국어 ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>GCr15는 고탄소 크롬 베어링강의 중국 강종이다: 탄소 약 1%, 크롬 약 1.5%, 열처리 후 60–65 HRC로 경화된다. 독일의 100Cr6, 일본의 SUJ2, 미국의 52100과 같은 강이다 — 강종 이름만 다르다. 당사 베어링은 GCr15으로 만들며 내경 10~400 mm, 최소 주문 수량은 50개이다.</p>
 
-<h2>1. GCr15이란</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="글 목차"><p class="article-toc-title">이 페이지의 목차</p><ul><li><a href="#gcr15이란">1. GCr15이란</a></li><li><a href="#조성-원소별로">2. 조성, 원소별로</a></li><li><a href="#경도와-열처리">3. 경도와 열처리</a></li><li><a href="#같은-강-4가지-강종-이름">4. 같은 강, 4가지 강종 이름</a></li><li><a href="#gcr15이-구매자에게-의미하는-것">5. GCr15이 구매자에게 의미하는 것</a></li><li><a href="#문의와-함께-보낼-것">6. 문의와 함께 보낼 것</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li><li><a href="#gcr15-한눈에-보기">GCr15 한눈에 보기</a></li></ul></nav>
+<h2 id="gcr15이란">1. GCr15이란</h2>
 <p>이름은 짧은 형태의 제조법이다: G는 구름 베어링강, Cr은 크롬, 15는 약 1.5%의 크롬을 뜻한다. 탄소는 약 1%로 강치고는 높으며, 그것이 핵심이다: 높은 탄소 덕분에 강은 60–65 HRC까지 경화되어 볼이 수백만 회전 동안 그 위를 굴러도 패이지 않는다. 크롬 약 1.5%는 경화능을 더해 링이 표면만이 아니라 속까지 경화된다.</p>
 <p>이 사이트의 모든 볼 베어링은 이 강으로 만든다 — 링과 볼 모두 — 베어링은 그 강만큼만 좋기 때문이다. 무른 링은 볼 아래에서 패이고, 패인 자리는 구멍으로 커지며, 베어링은 일찍 고장 난다. GCr15는 중국의 표준 베어링강이며 세계 다른 곳에서 쓰이는 베어링강과 같다. 당사 <a href="https://huosidun.com.cn/ko/deep-groove-ball-bearings">깊은 홈 볼 베어링</a>는 내경 10~400 mm를 커버하며 강종은 전 범위에서 같다.</p>
-<h2>2. 조성, 원소별로</h2>
+<h2 id="조성-원소별로">2. 조성, 원소별로</h2>
 <p>표는 GB/T 18254에 따른 GCr15의 공표 강종 조성을 보여준다. 탄소 0.95–1.05%는 경화 원소이다: 강이 60–65 HRC에 이르게 하는 것이다. 크롬 1.30–1.65%는 두 번째 주요 원소이다: 강이 단면을 통해 경화되도록 돕고 마모에 저항한다. 규소 0.15–0.35%와 망간 0.25–0.45%는 강을 깨끗하게 녹이고 고르게 경화되도록 돕는 더 작은 첨가물이다.</p>
 <p>인과 황은 낮게 유지된다 — 각각 최대 0.025% — 둘 다 강을 부서지기 쉽게 만들기 때문이다. 그래서 표는 그것들을 범위가 아니라 최대값으로 나열한다: 적을수록 좋고 표준이 그것을 제한한다. GCr15 한 배치의 밀 인증서는 이 6가지 원소를 나열하며, 인증서를 요청하는 구매자는 그 숫자를 받는다 — 문의 시 확인한다.</p>
-<table><thead><tr><th>원소</th><th>함량 (%)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>원소</th><th>함량 (%)</th></tr></thead><tbody>
 <tr><td>탄소 (C)</td><td>0.95–1.05</td></tr>
 <tr><td>규소 (Si)</td><td>0.15–0.35</td></tr>
 <tr><td>망간 (Mn)</td><td>0.25–0.45</td></tr>
 <tr><td>크롬 (Cr)</td><td>1.30–1.65</td></tr>
 <tr><td>인 (P), 최대</td><td>0.025</td></tr>
 <tr><td>황 (S), 최대</td><td>0.025</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="밀봉형 깊은 홈 볼 베어링 — GCr15 링과 볼이 하중을 받는다"></p>
-<h2>3. 경도와 열처리</h2>
+<h2 id="경도와-열처리">3. 경도와 열처리</h2>
 <p>GCr15는 공장에 도착할 때 무르며, 그것은 의도된 것이다: 무른 강은 가공하기 쉬우므로 강이 무른 동안 링을 절단하고 치수에 가깝게 연삭한다. 그런 다음 링을 가열하고 담금질하고 뜨임한다 — 열처리 — 강은 60–65 HRC로 경화된다. 이 강의 전형적인 공표 범위는 열처리 후 60–65 HRC이며, 주어진 배치의 정확한 경도는 문의 시 확인한다.</p>
 <p>경도는 베어링의 전부이다: 볼이 궤도 위를 수백만 번 구르고, 단단한 표면만이 패이지 않고 견딘다. 너무 무르면 궤도가 패이고 구멍이 생기고, 너무 단단하면 링이 부서지기 쉬워진다. 60–65 HRC 구간은 강이 오래갈 만큼 단단하고 깨지지 않을 만큼 질긴 곳이다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-install-a-ball-bearing">볼 베어링 설치 방법</a>는 그 경화된 표면을 손상시키지 않고 베어링을 끼우는 방법을 설명한다.</p>
-<h2>4. 같은 강, 4가지 강종 이름</h2>
+<h2 id="같은-강-4가지-강종-이름">4. 같은 강, 4가지 강종 이름</h2>
 <p>독일의 구매자는 100Cr6을, 일본의 구매자는 SUJ2를, 미국의 구매자는 52100을 요청한다 — 3가지 모두 GCr15과 같은 강이다. 조성은 각 표준이 허용하는 작은 공차 안에서 같고, 열처리 후 경도는 같은 60–65 HRC이다. 바뀌는 것은 종이 위의 강종 이름뿐이다.</p>
 <p>베어링을 교체할 때 이것이 중요하다: 100Cr6으로 만든 6205와 GCr15으로 만든 6205는 같은 치수 — 25 × 52 × 15 mm — 의 같은 베어링이며 같은 강이다. 베어링 번호를 보내면 인증서의 강종 이름은 요청한 표준을 따른다. 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-read-a-bearing-number">베어링 번호 읽는 방법</a>는 링의 숫자를 설명하고, 당사 가이드 <a href="https://huosidun.com.cn/ko/news-how-to-measure-a-bearing">베어링 측정 방법</a>는 번호를 읽을 수 없을 때 3가지 치수를 다룬다.</p>
-<table><thead><tr><th>국가</th><th>표준</th><th>강종</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>국가</th><th>표준</th><th>강종</th></tr></thead><tbody>
 <tr><td>중국</td><td>GB</td><td>GCr15</td></tr>
 <tr><td>독일</td><td>DIN</td><td>100Cr6</td></tr>
 <tr><td>일본</td><td>JIS</td><td>SUJ2</td></tr>
 <tr><td>미국</td><td>AISI</td><td>52100</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="개방형 깊은 홈 볼 베어링 — 링과 볼에 같은 GCr15강 사용"></p>
-<h2>5. GCr15이 구매자에게 의미하는 것</h2>
+<h2 id="gcr15이-구매자에게-의미하는-것">5. GCr15이 구매자에게 의미하는 것</h2>
 <p>첫째, 베어링이 범용강이 아니라 진짜 베어링강으로 만들어졌다는 뜻이다: 조성과 경도는 베어링을 가공된 금속 조각과 구분하는 두 가지 숫자이다. 둘째, 교체품을 세계 어디서든 쉽게 구할 수 있다는 뜻이다. 모든 시장이 자기 강종 이름으로 같은 강을 갖고 있기 때문이다. 셋째, 베어링 수명이 공표된 수명 규칙을 따른다는 뜻이다 — 수명은 하중의 세제곱에 반비례하고 중위 수명은 정격 L10의 약 5배이다 — 그 규칙이 이 강을 위해 쓰였기 때문이다.</p>
 <p>어떤 하중이든 견딜 수 있다는 뜻은 아니다: 하중 정격과 제한 속도는 설계와 정밀도 등급에 따라 달라지며 둘 다 문의 시 확인한다. 강종이 보장하는 것은 재료이다 — 나열하는 모든 치수에서 같은 GCr15, 같은 60–65 HRC이다. 당사 <a href="https://huosidun.com.cn/ko/self-aligning-ball-bearings">자동 조심 볼 베어링</a>는 내경 10–200 mm, 외경 30–420 mm, 폭 9–138 mm를 커버하며 253개 모델 — 129개 개방형과 124개 양면 밀봉형이 있다.</p>
-<h2>6. 문의와 함께 보낼 것</h2>
+<h2 id="문의와-함께-보낼-것">6. 문의와 함께 보낼 것</h2>
 <p>완전한 문의는 5줄이다: 문자와 함께한 베어링 번호; 번호를 읽을 수 없을 때 3가지 치수(내경, 외경, 폭); 수량 — 최소 주문 50개; 용도, 평이한 말로(기계가 무엇을 하고 어디서 일하는지); 그리고 강에 대한 밀 인증서가 필요한지, 어떤 강종 이름으로 — GCr15, 100Cr6, SUJ2 또는 52100.</p>
 <p>그것으로 베어링은 같은 번호와 같은 강으로 견적을 받으며 인증서는 요청한 표준을 따른다. 정밀도 등급은 표준 P0이며 P6와 P5는 주문 제작이고, 표준은 GB/T 307과 ISO 492이다. 당사 <a href="https://huosidun.com.cn/ko/angular-contact-ball-bearings">앵귤러 콘택트 볼 베어링</a>와 당사 가이드 <a href="https://huosidun.com.cn/ko/news-sealed-vs-shielded-bearings-2rs-vs-zz">밀폐형과 실드형 베어링 (2RS와 ZZ)</a>는 나머지 범위를 커버한다 — 강은 전 범위에서 같은 GCr15이다.</p>
-<h2>자주 묻는 질문</h2>
+<h2 id="자주-묻는-질문">자주 묻는 질문</h2>
 <p><strong>GCr15강이란 무엇인가?</strong> GCr15는 고탄소 크롬 베어링강의 중국 강종이다: 탄소 약 1%, 크롬 약 1.5%, 열처리 후 60–65 HRC로 경화된다. 중국의 표준 베어링강이다.</p>
 <p><strong>GCr15은 52100과 같은가?</strong> 예 — 52100은 같은 강의 미국 강종 이름이다. 독일은 100Cr6, 일본은 SUJ2라고 부른다. 조성과 열처리 후 경도는 같으며 강종 이름만 다르다.</p>
 <p><strong>열처리 후 GCr15은 얼마나 단단한가?</strong> 전형적인 공표 범위는 열처리 후 60–65 HRC이다. 그 경도 덕분에 볼이 궤도 위를 수백만 회전 동안 패이지 않고 구른다. 주어진 배치의 정확한 경도는 문의 시 확인한다.</p>
 <p><strong>GCr15의 조성은 무엇인가?</strong> 탄소 0.95–1.05%, 크롬 1.30–1.65%, 망간 0.25–0.45%, 규소 0.15–0.35%, 인과 황은 각각 최대 0.025%로 제한된다. GB/T 18254에 따른 공표 강종 수치이다.</p>
 <p><strong>GCr15은 녹이 스는가?</strong> 예 — 탄소강이지 스테인리스강이 아니므로 젖어서 젖은 채로 있으면 녹이 슨다. 베어링을 건조하게 유지하고 포장을 닫아 두며 끼울 때 그리스를 바르라. 밀봉형 베어링은 개방형보다 물을 더 잘 막는다.</p>
 <p><strong>교체용 베어링에 어떤 정보가 필요한가?</strong> 문자와 함께한 베어링 번호, 번호를 읽을 수 없을 때 3가지 치수, 수량(최소 주문 50개), 용도, 그리고 밀 인증서가 필요한지 — 어떤 강종 이름으로.</p>
-<h2>GCr15 한눈에 보기</h2>
-<table><thead><tr><th>특성</th><th>GCr15</th></tr></thead><tbody>
+<h2 id="gcr15-한눈에-보기">GCr15 한눈에 보기</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>특성</th><th>GCr15</th></tr></thead><tbody>
 <tr><td>탄소</td><td>0.95–1.05 %</td></tr>
 <tr><td>크롬</td><td>1.30–1.65 %</td></tr>
 <tr><td>열처리 후 경도</td><td>60–65 HRC</td></tr>
 <tr><td>강종 표준</td><td>GB/T 18254</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>출처: 볼 베어링, 수명과 고장 형태: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -233,6 +250,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="글 탐색"><span class="pn-prev">&larr; <a href="/ko/news-bearing-maintenance-schedule-and-inspection">이전 글: 베어링 유지보수 일정과 점검: 실용적인 루틴</a></span><span class="pn-next"><a href="/ko/news-bearing-noise-and-vibration-diagnosis">다음 글: 베어링 소음과 진동 진단: 각 소리의 의미</a> &rarr;</span><span class="pn-index"><a href="/ko/news">전체 뉴스</a> &middot; <a href="/ko/deep-groove-ball-bearings">제품 보기</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -396,5 +415,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
