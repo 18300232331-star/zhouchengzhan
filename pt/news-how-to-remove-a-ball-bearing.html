@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,53 +141,70 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Remova um rolamento de esferas puxando ou pressionando o anel que está justo — nunca através das esferas. Um extrator de 2 ou 3 garras tira os rolamentos pequenos de um eixo, uma prensa com bucha os tira retos, e o calor afrouxa um anel interno justo: aqueça o anel a cerca de 80 °C e nunca acima de 120 °C. Um rolamento removido do jeito errado é sucata, e um eixo riscado por uma má remoção precisa ser retificado. O pedido mínimo é de 50 peças.</p>
 
-<h2>1. Antes de puxar: identifique o rolamento</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#antes-de-puxar-identifique-o-rolamento">1. Antes de puxar: identifique o rolamento</a></li><li><a href="#os-3-métodos-e-quando-usar-cada-um">2. Os 3 métodos, e quando usar cada um</a></li><li><a href="#calor-o-jeito-seguro-de-afrouxar-um-ajuste-justo">3. Calor: o jeito seguro de afrouxar um ajuste justo</a></li><li><a href="#os-4-erros-que-arruínam-o-eixo">4. Os 4 erros que arruínam o eixo</a></li><li><a href="#depois-da-remoção-verifique-o-eixo-e-o-alojamento">5. Depois da remoção: verifique o eixo e o alojamento</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#remoção-de-rolamentos-num-relance">Remoção de rolamentos num relance</a></li></ul></nav>
+<h2 id="antes-de-puxar-identifique-o-rolamento">1. Antes de puxar: identifique o rolamento</h2>
 <p>Leia primeiro o número no anel — com suas letras. Aberto, blindado ou vedado não muda nada na remoção, mas o número diz as 3 medidas e a reposição a pedir antes de desmontar a máquina. Se o número não estiver legível, meça a amostra: furo, diâmetro externo, largura. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> mostra como, e o guia <a href="https://huosidun.com.cn/pt/news-how-to-read-a-bearing-number">como ler o número de um rolamento</a> explica o sistema de numeração.</p>
 <p>Depois decida qual anel está justo. Num eixo, o anel interno geralmente é o justo e o externo fica folgado no alojamento; num alojamento é o contrário. Puxe o anel justo. Puxar o anel folgado manda a força pelas esferas, marca a pista — brinelling — e transforma um bom rolamento usado em sucata. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos rígidos de esferas</a> cobrem furos de 10 a 400 mm, e as 5 medidas abaixo cobrem a maioria das remoções:</p>
-<table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>2. Os 3 métodos, e quando usar cada um</h2>
+</tbody></table></div>
+<h2 id="os-3-métodos-e-quando-usar-cada-um">2. Os 3 métodos, e quando usar cada um</h2>
 <p>Um extrator é a ferramenta de todos os dias: prenda as garras atrás do anel justo, mantenha o puxão reto e gire o parafuso devagar. Se o extrator escorregar ou o rolamento não se mover, pare — mais força entorta as garras e risca o eixo. Uma prensa é melhor para os rolamentos que devem sair retos: apoie o anel justo numa bucha e pressione o eixo para fora através dele, nunca o contrário.</p>
 <p>O calor é para os ajustes justos que não se movem. Um aquecedor por indução aquece o anel por igual; o óleo quente também funciona, mas é sujo e lento. O frio também funciona na direção contrária: resfriar o eixo o encolhe uma fração e quebra a aderência. A tabela traz os 4 métodos, incluindo o martelo — que é um último recurso, não um método de primeira escolha.</p>
-<table><thead><tr><th>Método</th><th>Melhor para</th><th>Nunca faça isto</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Melhor para</th><th>Nunca faça isto</th></tr></thead><tbody>
 <tr><td>Extrator de duas ou três garras</td><td>Rolamentos pequenos num eixo</td><td>Prender o anel folgado ou a gaiola</td></tr>
 <tr><td>Prensa com bucha</td><td>Rolamentos que devem sair retos</td><td>Pressionar através das esferas</td></tr>
 <tr><td>Aquecedor por indução ou óleo quente</td><td>Um anel interno justo num eixo</td><td>Aquecer acima de 120 °C ou aquecer as esferas</td></tr>
 <tr><td>Martelo e punção macio</td><td>Só como último recurso, com cuidado</td><td>Bater no anel, na gaiola ou nas esferas</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-angular-single-row.webp" alt="Rolamento de esferas de contato angular de uma carreira: o extrator prende só o anel justo"></p>
-<h2>3. Calor: o jeito seguro de afrouxar um ajuste justo</h2>
+<h2 id="calor-o-jeito-seguro-de-afrouxar-um-ajuste-justo">3. Calor: o jeito seguro de afrouxar um ajuste justo</h2>
 <p>Aqueça o anel a cerca de 80 °C — quente ao toque, mas sem brilhar nem fumegar. Nunca aqueça acima de 120 °C: além disso o aço pode mudar, a graxa queima e um rolamento vedado pode estourar suas vedações. Aqueça só o anel, não as esferas nem a gaiola; um aquecedor que aquece o rolamento inteiro aquece o eixo também, e então nada afrouxa.</p>
 <p>Trabalhe rápido quando o anel estiver quente: o calor se espalha para o eixo em minutos, e a janela se fecha. Deixe o extrator já montado antes de aquecer, para que o puxão comece no momento em que o anel atinge a temperatura. Depois da remoção, deixe o rolamento esfriar numa superfície limpa — nunca o tempere em água, que pode rachar o anel. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-install-a-ball-bearing">como instalar um rolamento de esferas</a> explica a montagem da reposição sem força através dos elementos rolantes.</p>
-<h2>4. Os 4 erros que arruínam o eixo</h2>
+<h2 id="os-4-erros-que-arruínam-o-eixo">4. Os 4 erros que arruínam o eixo</h2>
 <p>Primeiro, puxar através das esferas: a força que passa pelos elementos rolantes marca a pista, e as marcas ficam quer você reutilize o rolamento ou não. Segundo, bater no rolamento com um martelo: cada golpe é uma marca, e uma pista marcada é um rolamento falhado. Terceiro, aquecer com maçarico: uma chama aquece um ponto a centenas de graus em segundos, muda o aço ali e deixa o resto frio — o anel racha ou deforma.</p>
 <p>Quarto, puxar torto: um extrator que não está em esquadro inclina o rolamento no eixo, risca uma espiral no eixo e trava no meio do caminho. Um eixo riscado precisa ser retificado antes de montar o rolamento novo, e um eixo retificado menor precisa de um ajuste diferente. Verifique o eixo depois da remoção: passe um dedo por ele — um risco que se sente é um risco que deve ser consertado. Nosso <a href="https://huosidun.com.cn/pt/news-bearing-storage-and-handling-guide">guia de armazenamento e manuseio de rolamentos</a> traz a rotina de armazenamento para que a peça da prateleira ainda esteja boa quando você precisar.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Linha de retificação: um eixo riscado por uma má remoção precisa ser retificado antes de montar o rolamento novo"></p>
-<h2>5. Depois da remoção: verifique o eixo e o alojamento</h2>
+<h2 id="depois-da-remoção-verifique-o-eixo-e-o-alojamento">5. Depois da remoção: verifique o eixo e o alojamento</h2>
 <p>Um rolamento removido fez seu trabalho duas vezes: moveu a máquina, e agora mostra o estado do eixo e do alojamento. Olhe primeiro o rolamento velho — a descamação significa fadiga, a graxa cinza significa contaminação — depois olhe o eixo: riscos, desgaste ou um degrau onde o rolamento se sentava. Meça o eixo e o furo do alojamento antes de pedir, porque um ajuste gasto precisa de uma resposta diferente de um rolamento novo do mesmo número.</p>
 <p>Limpe os dois assentos antes de montar o rolamento novo: limpe o eixo, limpe o furo e procure rebarbas com um dedo. Uma rebarba deixada no eixo risca o rolamento novo na primeira volta. Se o ajuste estiver gasto, diga isso na consulta: a solução pode ser um ajuste diferente, uma bucha ou uma retificação, e é mais barato decidir antes de o rolamento novo chegar.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem 6 linhas: o número do rolamento com as letras — aberto, blindado ou vedado — não só o número; as 3 medidas se o número não estiver legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (o que a máquina faz e onde trabalha); como o rolamento velho saiu (extrator, prensa, calor, e se o eixo foi riscado); e o estado do eixo e do alojamento — as medidas tomadas, se você as tiver.</p>
 <p>Com isso, a reposição é cotada com o mesmo número, e o ajuste é confirmado ao mesmo tempo. Nossos <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> cobrem furo de 10–200 mm, diâmetro externo de 30–420 mm e largura de 9–138 mm, com 253 modelos: 129 abertos e 124 vedados dos dois lados. A classe de precisão é P0 como padrão, com P6 e P5 sob encomenda, e o material é aço GCr15 de alto carbono e cromo. O método exato e o modelo são confirmados na consulta.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>Posso reutilizar um rolamento depois de removê-lo?</strong> Só se ele saiu limpo, sem força através das esferas e sem marteladas. Gire-o à mão: se parecer áspero ou travar, é sucata. Um rolamento removido com força através dos elementos rolantes é sempre sucata.</p>
 <p><strong>Até que temperatura posso aquecer um rolamento para removê-lo?</strong> Aqueça o anel a cerca de 80 °C e nunca acima de 120 °C. Além disso o aço pode mudar, a graxa queima e um rolamento vedado pode estourar suas vedações. Aqueça só o anel, não as esferas nem a gaiola.</p>
 <p><strong>Qual é a melhor ferramenta para remover um rolamento de esferas pequeno?</strong> Um extrator de 2 ou 3 garras, preso atrás do anel justo, com um puxão reto. Se não se mover, adicione calor ao anel — cerca de 80 °C — em vez de mais força.</p>
 <p><strong>Por que nunca devo puxar através das esferas?</strong> Porque a força marca a pista — brinelling — e as marcas são permanentes. O rolamento gira áspero desde a primeira volta, e o eixo também pode ser riscado.</p>
 <p><strong>Posso usar um martelo para remover um rolamento?</strong> Só como último recurso, com um punção macio, e nunca no anel, na gaiola ou nas esferas. Um golpe de martelo é uma marca na pista. Um extrator ou uma prensa sai mais barato que um eixo novo.</p>
 <p><strong>Que informações vocês precisam para um rolamento de reposição?</strong> O número do rolamento com suas letras, as 3 medidas se o número não estiver legível, a quantidade (pedido mínimo de 50 peças), a aplicação, e como o rolamento velho saiu mais o estado do eixo e do alojamento.</p>
-<h2>Remoção de rolamentos num relance</h2>
-<table><thead><tr><th>Método</th><th>Primeiro passo</th><th>Verifique depois</th></tr></thead><tbody>
+<h2 id="remoção-de-rolamentos-num-relance">Remoção de rolamentos num relance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Primeiro passo</th><th>Verifique depois</th></tr></thead><tbody>
 <tr><td>Extrator</td><td>Prenda o anel justo</td><td>O eixo por riscos</td></tr>
 <tr><td>Prensa</td><td>Apoie o anel justo</td><td>O furo do alojamento por desgaste</td></tr>
 <tr><td>Calor</td><td>Aqueça o anel a cerca de 80 °C</td><td>O anel por descoloração</td></tr>
 <tr><td>Martelo e punção</td><td>Só se nada mais funcionar</td><td>A pista por marcas</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fontes: Rolamento (mecânica), informações gerais sobre o que é um rolamento e como funciona: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -232,6 +249,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-how-to-lubricate-a-ball-bearing">Artigo anterior: Como Lubrificar um Rolamento de Esferas: Graxa, Óleo e…</a></span><span class="pn-next"><a href="/pt/news-how-to-install-a-ball-bearing">Próximo artigo: Como Instalar um Rolamento de Esferas: Métodos de Montagem,…</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -395,5 +414,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
