@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">الرئيسية</a></li><li><a href="products">المنتجات</a></li><li><a href="selection">البحث عن الموديل</a></li><li class="active"><a href="news">الأخبار</a></li><li><a href="about">من نحن</a></li><li><a href="factory">مصنعنا</a></li><li><a href="contact">اتصل بنا</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">الرئيسية</a></li><li><a href="products">المنتجات</a></li><li><a href="selection">البحث عن الموديل</a></li><li class="active"><a href="news">الأخبار</a></li><li><a href="about">من نحن</a></li><li><a href="factory">مصنعنا</a></li><li><a href="contact">اتصل بنا</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="لا توجد نتائج"><input type="search" placeholder="ابحث عن المنتجات والأدلة، مثال: محامل كروية" data-root="" data-index="../en/assets/search-index-ar.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">العربية ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>L10 هو العمر المقدر لمحمل كروي: عدد الدورات الذي عنده ما زال 90 من كل 100 محمل متماثل يعمل، و10 فشلت من الكلال. المعادلة هي L10 = (C/P) مكعب × 1,000,000 دورة، حيث C هو تصنيف الحمل الديناميكي الأساسي وP هو الحمل على المحمل. عند C/P = 1، يكون L10 مليون دورة؛ وعند C/P = 2، يكون 8 ملايين؛ وعند نصف الحمل، يدوم المحمل 8 أضعاف. العمر الوسيط — العمر الذي يتجاوزه نصف المحامل — نحو 5 أضعاف L10.</p>
 
-<h2>1. ماذا يعني L10</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="محتويات المقال"><p class="article-toc-title">في هذه الصفحة</p><ul><li><a href="#ماذا-يعني-l10">1. ماذا يعني L10</a></li><li><a href="#المعادلة-محلولة-خطوة-بخطوة">2. المعادلة، محلولة خطوة بخطوة</a></li><li><a href="#l10-بالساعات">3. L10 بالساعات</a></li><li><a href="#ما-الذي-لا-يعنيه-l10">4. ما الذي لا يعنيه L10</a></li><li><a href="#كيف-تستخدم-l10-عند-الشراء">5. كيف تستخدم L10 عند الشراء</a></li><li><a href="#ماذا-ترسل-مع-استفسارك">6. ماذا ترسل مع استفسارك</a></li><li><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a></li><li><a href="#l10-بنظرة-سريعة">L10 بنظرة سريعة</a></li></ul></nav>
+<h2 id="ماذا-يعني-l10">1. ماذا يعني L10</h2>
 <p>L10 وعد عن مجموعة وليس عن محمل واحد. خذ 100 محمل متماثل، وشغلها تحت نفس الحمل، وL10 هو النقطة التي عندها فشل 10 منها من الكلال وما زال 90 يعمل. إنه عمر مقدر وليس ضمانًا: محملك قد يفشل قبل L10، وقد يعمل بعده بكثير. ما يعطيك إياه L10 هو طريقة عادلة لمقارنة محملين تحت نفس الحمل.</p>
 <p>الرقم يأتي من الكلال: الكرات تتدحرج على نفس المجري ملايين المرات، وكل مرور يجهد الفولاذ قليلًا. بعد مرورات كافية، يبدأ شرخ تحت السطح، وينمو إلى السطح، وتنفصل قشرة من الفولاذ — التقشر. هذا هو الفشل الذي يقيسه L10. وهو لا يغطي الأوساخ أو التركيب السيئ أو انعدام الشحم أو الماء: تلك تقتل المحمل قبل L10 بوقت طويل. محاملنا ذات الأخدود العميق <a href="https://huosidun.com.cn/ar/deep-groove-ball-bearings">محامل كروية ذات أخدود عميق</a> تغطي ثقوبًا من 10 إلى 400 مم، ونفس قاعدة L10 تنطبق على كل منها.</p>
-<h2>2. المعادلة، محلولة خطوة بخطوة</h2>
+<h2 id="المعادلة-محلولة-خطوة-بخطوة">2. المعادلة، محلولة خطوة بخطوة</h2>
 <p>المعادلة هي L10 = (C/P) مكعب × 1,000,000 دورة. C هو تصنيف الحمل الديناميكي الأساسي للمحمل — رقم يأتي مع الموديل — وP هو الحمل الذي يحمله المحمل فعلًا. اقسم C على P، وكعب الناتج، واضرب في 1,000,000: ذلك هو L10 بالدورات. المكعب هو ما يجعل الجدول حادًا هكذا: ضاعف النسبة ويصبح العمر 8 أضعاف، لأن 2 مكعب تساوي 8.</p>
 <p>الجدول يعرض النسب الأربع التي يقابلها المشتري أكثر: C/P يساوي 2 يعطي 8 ملايين دورة، و3 يعطي 27 مليونًا، و4 يعطي 64 مليونًا، و5 يعطي 125 مليونًا. اقرأه بالعكس والدرس واضح: محمل يحمل نصف حمل محمل آخر يدوم 8 أضعاف. لهذا فإن أرخص طريق إلى عمر محمل أطول هو غالبًا محمل أكبر، وليس محملًا أفضل — ويؤكد عند الاستفسار.</p>
-<table><thead><tr><th>نسبة الحمل C/P</th><th>L10 (مليون دورة)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>نسبة الحمل C/P</th><th>L10 (مليون دورة)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="محمل كروي مفتوح ذاتي المحاذاة — نفس قاعدة L10 تنطبق على كل محمل كروي"></p>
-<h2>3. L10 بالساعات</h2>
+<h2 id="l10-بالساعات">3. L10 بالساعات</h2>
 <p>الدورات صعبة التصور، فحولها إلى ساعات: اقسم على السرعة. عند 1,500 دورة/دقيقة، يدور المحمل 90,000 مرة في الساعة، فيكون L10 بالساعات هو L10 بالملايين × 1,000,000 / 90,000. الجدول يحسبها: عند C/P = 2، يكون L10h هو 89 ساعة؛ وعند 3، يكون 300 ساعة؛ وعند 4، يكون 711 ساعة؛ وعند 5، يكون 1,389 ساعة. هذه أمثلة محلولة عند 1,500 دورة/دقيقة، وليست مواصفات لأي موديل.</p>
 <p>عند 3,000 دورة/دقيقة تنتصف الساعات: نحو 44 و150 و356 و694 ساعة لنفس النسب الأربع. هذه هي النقطة التي يغفلها معظم المشترين — العمر بالساعات يعتمد على السرعة بقدر اعتماده على الحمل، ومحمل يدوم سنوات عند 1,500 دورة/دقيقة قد يدوم أشهرًا عند 3,000 دورة/دقيقة. اطلب L10h للمحمل الذي تشتريه، عند سرعتك وحملك، والجواب يؤكد عند الاستفسار. دليلنا <a href="https://huosidun.com.cn/ar/news-how-to-install-a-ball-bearing">كيفية تركيب محمل كروي</a> يشرح كيفية تركيب محمل ليصل إلى عمره المقدر بدلًا من أن يفشل مبكرًا.</p>
-<table><thead><tr><th>نسبة الحمل C/P</th><th>L10h عند 1,500 دورة/دقيقة (ساعات)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>نسبة الحمل C/P</th><th>L10h عند 1,500 دورة/دقيقة (ساعات)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. ما الذي لا يعنيه L10</h2>
+</tbody></table></div>
+<h2 id="ما-الذي-لا-يعنيه-l10">4. ما الذي لا يعنيه L10</h2>
 <p>L10 لا يعني أن محملك سيدوم تلك المدة. إنه رقم بقاء بنسبة 90٪: 10 من كل 100 يفشل قبله، والمحمل الوسيط — الذي في المنتصف — يدوم نحو 5 أضعاف L10. فمحمل عمره L10 هو 300 ساعة سيدوم، في المتوسط، أطول بكثير من 300 ساعة — إذا رُكب صحيحًا وشُحم صحيحًا وبقي نظيفًا. وإذا رُكب خطأ أو اتسخ أو جف، فقد يفشل في أيام.</p>
 <p>L10 لا يقول شيئًا عن الضجيج أو الاهتزاز أو الحرارة أيضًا: محمل قد يكون ضمن عمره L10 وما زال يعمل ساخنًا وصاخبًا لأن التركيب خطأ أو الشحم خطأ. لهذا تغطي أدلتنا أسباب الفشل وتشخيص الضجيج والصيانة والإزالة إلى جانب العمر: L10 هو نقطة البداية وليس القصة كلها. دليلنا <a href="https://huosidun.com.cn/ar/news-how-to-read-a-bearing-number">كيفية قراءة رقم المحمل</a> يشرح الرقم على الحلقة، ودليلنا <a href="https://huosidun.com.cn/ar/news-how-to-measure-a-bearing">كيفية قياس المحمل</a> يغطي المقاسات الثلاثة إذا كان الرقم غير مقروء.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="مستودع المحامل — نفس المقاس ونفس الفولاذ ونفس قاعدة L10"></p>
-<h2>5. كيف تستخدم L10 عند الشراء</h2>
+<h2 id="كيف-تستخدم-l10-عند-الشراء">5. كيف تستخدم L10 عند الشراء</h2>
 <p>استخدم L10 للمقارنة لا للتنبؤ. إذا كان محملان يناسبان نفس العمود ونفس المبيت، فالذي له C أعلى — تصنيف الحمل الديناميكي الأساسي الأعلى — له L10 أطول عند نفس الحمل، لأن النسبة C/P أعلى. المحمل الأكبر في نفس السلسلة عادة له C أعلى، ولهذا فإن الانتقال لمقاس أكبر هو أرخص ترقية للعمر.</p>
 <p>لا تشترِ بناءً على L10 وحده. تحقق من التركيب والختم والشحم والقفص — الأشياء التي تقرر ما إذا كان المحمل سيصل إلى عمره L10 أصلًا. محمل بعمر L10 طويل رُكب خطأ يفشل قبل محمل بعمر L10 قصير رُكب صحيحًا. محاملنا ذاتية المحاذاة <a href="https://huosidun.com.cn/ar/self-aligning-ball-bearings">محامل كروية ذاتية المحاذاة</a> تغطي ثقبًا 10–200 مم، وقطرًا خارجيًا 30–420 مم وعرضًا 9–138 مم، مع 253 موديلًا — 129 مفتوحًا و124 مختومًا من الجانبين.</p>
-<h2>6. ماذا ترسل مع استفسارك</h2>
+<h2 id="ماذا-ترسل-مع-استفسارك">6. ماذا ترسل مع استفسارك</h2>
 <p>الاستفسار الكامل يتكون من 5 أسطر: رقم المحمل مع حروفه؛ والمقاسات الثلاثة إذا كان الرقم غير مقروء (الثقب والقطر الخارجي والعرض)؛ والكمية — الحد الأدنى للطلب 50 قطعة؛ والتطبيق، بكلمات بسيطة (ماذا تفعل الآلة وأين تعمل وكم تدور سرعة العمود)؛ والحمل، بكلمات بسيطة (خفيف أو متوسط أو ثقيل أو الحمل المقاس إذا كان لديك).</p>
 <p>وبهذا يُحسب L10 للمحمل الذي تشتريه عند سرعتك وحملك، ويُقتبس البديل من الرقم نفسه. فئة الدقة P0 كمعيار، مع P6 وP5 عند الطلب، والمادة فولاذ GCr15 عالي الكربون والكروم. محاملنا ذات التلامس الزاوي <a href="https://huosidun.com.cn/ar/angular-contact-ball-bearings">محامل كروية ذات تلامس زاوي</a> ودليلنا <a href="https://huosidun.com.cn/ar/news-sealed-vs-shielded-bearings-2rs-vs-zz">المحامل المختومة مقابل المحمية (2RS مقابل ZZ)</a> يغطيان بقية النطاق — وقاعدة L10 هي نفسها في كل مكان.</p>
-<h2>الأسئلة الشائعة</h2>
+<h2 id="الأسئلة-الشائعة">الأسئلة الشائعة</h2>
 <p><strong>ما هو عمر المحمل L10؟</strong> L10 هو العمر المقدر: عدد الدورات الذي عنده ما زال 90 من كل 100 محمل متماثل يعمل و10 فشلت من الكلال. إنه تصنيف لمجموعة وليس ضمانًا لمحمل واحد.</p>
 <p><strong>ما هي معادلة L10؟</strong> L10 = (C/P) مكعب × 1,000,000 دورة، حيث C هو تصنيف الحمل الديناميكي الأساسي وP هو الحمل على المحمل. عند C/P = 2، يكون L10 هو 8 ملايين دورة؛ وعند C/P = 5، يكون 125 مليونًا.</p>
 <p><strong>لماذا يجعل تخفيض الحمل إلى النصف المحمل يدوم 8 أضعاف؟</strong> لأن العمر يتبع مكعب نسبة الحمل: نصف الحمل يعني أن النسبة C/P تتضاعف، و2 مكعب تساوي 8. لهذا فإن المحمل الأكبر هو غالبًا أرخص طريق إلى عمر أطول.</p>
 <p><strong>ما هو العمر الوسيط للمحمل؟</strong> نحو 5 أضعاف L10. نصف المحامل في مجموعة يدوم أطول من ذلك، ونصفها يفشل قبله. L10 هو نقطة البقاء بنسبة 90٪؛ والوسيط هو نقطة 50٪.</p>
 <p><strong>هل يخبرني L10 بعدد الساعات التي سيدومها محملي؟</strong> فقط إذا عرفت السرعة: اقسم L10 بالدورات على الدورات في الساعة. عند 1,500 دورة/دقيقة، يعطي C/P = 3 مدة 300 ساعة؛ وعند 3,000 دورة/دقيقة يعطي نفس المحمل نحو 150 ساعة. اطلب L10h عند سرعتك وحملك — ويؤكد عند الاستفسار.</p>
 <p><strong>ما المعلومات التي تحتاجونها لمحمل بديل؟</strong> رقم المحمل مع حروفه، والمقاسات الثلاثة إذا كان الرقم غير مقروء، والكمية (الحد الأدنى للطلب 50 قطعة)، والتطبيق والسرعة، والحمل بكلمات بسيطة.</p>
-<h2>L10 بنظرة سريعة</h2>
-<table><thead><tr><th>ماذا</th><th>الرقم</th></tr></thead><tbody>
+<h2 id="l10-بنظرة-سريعة">L10 بنظرة سريعة</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>ماذا</th><th>الرقم</th></tr></thead><tbody>
 <tr><td>العمر المقدر L10</td><td>1 مليون دورة عند C/P = 1</td></tr>
 <tr><td>العمر الوسيط</td><td>نحو 5 أضعاف L10</td></tr>
 <tr><td>قاعدة العمر</td><td>تتناسب عكسيًا مع مكعب الحمل</td></tr>
 <tr><td>نُشرت أول مرة</td><td>1947 (لوندبرغ–بالمغرين)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>المصادر: محمل كروي، العمر وأنماط الفشل: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="التنقل بين المقالات"><span class="pn-prev">&larr; <a href="/ar/news-bearing-cage-types-steel-brass-and-polyamide">المقال السابق: أنواع أقفاص المحامل: الفولاذ المكبوس والنحاس والبولي أميد…</a></span><span class="pn-next"><a href="/ar/news-bearing-maintenance-schedule-and-inspection">المقال التالي: جدول صيانة المحامل والفحص: روتين عملي</a> &rarr;</span><span class="pn-index"><a href="/ar/news">كل الأخبار</a> &middot; <a href="/ar/deep-groove-ball-bearings">تصفح المنتجات</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

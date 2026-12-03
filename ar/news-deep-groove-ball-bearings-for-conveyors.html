@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">الرئيسية</a></li><li><a href="products">المنتجات</a></li><li><a href="selection">البحث عن الموديل</a></li><li class="active"><a href="news">الأخبار</a></li><li><a href="about">من نحن</a></li><li><a href="factory">مصنعنا</a></li><li><a href="contact">اتصل بنا</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">الرئيسية</a></li><li><a href="products">المنتجات</a></li><li><a href="selection">البحث عن الموديل</a></li><li class="active"><a href="news">الأخبار</a></li><li><a href="about">من نحن</a></li><li><a href="factory">مصنعنا</a></li><li><a href="contact">اتصل بنا</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="لا توجد نتائج"><input type="search" placeholder="ابحث عن المنتجات والأدلة، مثال: محامل كروية" data-root="" data-index="../en/assets/search-index-ar.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">العربية ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>الناقل يعمل على محامل كروية ذات أخدود عميق: محمل واحد في كل بكرة، عادة مختوم، ومشحم مدى الحياة، ويُنسى حتى يتوقف الخط. المحمل لا يتغير مع الناقل — ما يتغير هو الواجب والختم وكم مرة تفحصه. خط خفيف ونظيف يُفحص كل 2,160 ساعة؛ وخط ثقيل أو مغبر كل 168 ساعة. الحد الأدنى للطلب 50 قطعة.</p>
 
-<h2>1. لماذا الناقلات قاسية على المحامل</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="محتويات المقال"><p class="article-toc-title">في هذه الصفحة</p><ul><li><a href="#لماذا-الناقلات-قاسية-على-المحامل">1. لماذا الناقلات قاسية على المحامل</a></li><li><a href="#الواجب-وفترة-الفحص">2. الواجب وفترة الفحص</a></li><li><a href="#شحم-محامل-الناقلات">3. شحم محامل الناقلات</a></li><li><a href="#مختوم-أم-محمي">4. مختوم أم محمي</a></li><li><a href="#ما-الذي-يقتل-محمل-الناقل">5. ما الذي يقتل محمل الناقل</a></li><li><a href="#ماذا-ترسل-مع-استفسارك">6. ماذا ترسل مع استفسارك</a></li><li><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a></li><li><a href="#محامل-الناقلات-بنظرة-سريعة">محامل الناقلات بنظرة سريعة</a></li></ul></nav>
+<h2 id="لماذا-الناقلات-قاسية-على-المحامل">1. لماذا الناقلات قاسية على المحامل</h2>
 <p>محمل الناقل يعمل في أسوأ مكان في المصنع: يجلس تحت الحزام، ويعمل طوال النهار والليل، ومغطى بما يحمله الخط — غبار أو حصى أو ماء أو الثلاثة معًا. الحمل خفيف — البكرة تحمل وزنًا قليلًا — فيُختار المحمل لختمه وشحمه، لا لتصنيف حمله. ما يقتل محمل الناقل ليس الحمل أبدًا تقريبًا: إنه الأوساخ في الشحم أو الماء في المبيت أو الشحم الذي جف.</p>
 <p>لهذا فإن المحمل الكروي ذا الأخدود العميق هو محمل الناقل القياسي: رخيص وهادئ ويتحمل القليل من عدم المحاذاة، ويُصنع بكل مقاس يحتاجه الناقل — ثقب 10–200 مم، وقطر خارجي 30–420 مم، وعرض 9–138 مم. محاملنا ذات الأخدود العميق <a href="https://huosidun.com.cn/ar/deep-groove-ball-bearings">محامل كروية ذات أخدود عميق</a> تغطي ثقوبًا من 10 إلى 400 مم، ونفس المحمل يخدم خط تعبئة قصيرًا وناقل محجر طويلًا — فقط المقاس يتغير.</p>
-<h2>2. الواجب وفترة الفحص</h2>
+<h2 id="الواجب-وفترة-الفحص">2. الواجب وفترة الفحص</h2>
 <p>ليست كل ناقلة تحتاج نفس الاهتمام. خط خفيف ونظيف يُفحص كل 2,160 ساعة — نحو مرة كل 3 أشهر. خط متوسط يُفحص كل 720 ساعة — نحو مرة في الشهر. خط ثقيل أو مغبر أو رطب يُفحص كل 168 ساعة — نحو مرة في الأسبوع. الجدول يعطي الروتين المقترح للواجبات الخمسة التي يقابلها المشتري أكثر؛ والفترة الدقيقة لناقلة معينة تؤكد عند الاستفسار.</p>
 <p>الفحص نفسه قصير: استمع للضجيج، وتحسس الحرارة، وانظر إلى الشحم المتسرب من الختم. بكرة تطن أو تعمل ساخنة أو تتسرب هي بكرة يجب استبدالها — لا تنتظر حتى تتجمد، لأن بكرة متجمدة توقف الخط كله. دليلنا <a href="https://huosidun.com.cn/ar/news-how-to-install-a-ball-bearing">كيفية تركيب محمل كروي</a> يشرح كيفية تركيب بديل دون إتلافه.</p>
-<table><thead><tr><th>الواجب</th><th>افحص كل (ساعات)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>الواجب</th><th>افحص كل (ساعات)</th></tr></thead><tbody>
 <tr><td>خفيف</td><td>2,160</td></tr>
 <tr><td>متوسط</td><td>720</td></tr>
 <tr><td>ثقيل</td><td>168</td></tr>
 <tr><td>مغبر</td><td>168</td></tr>
 <tr><td>رطب</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/insert_a.webp" alt="وحدة محمل إدخال — نفس المحمل الكروي ذي الأخدود العميق داخل مبيت لبكرات الناقلات"></p>
-<h2>3. شحم محامل الناقلات</h2>
+<h2 id="شحم-محامل-الناقلات">3. شحم محامل الناقلات</h2>
 <p>الشحم يُستخدم في نحو 80٪ من محامل الدحرجة، ومحمل الناقل هو الحالة الكلاسيكية: مختوم مدى الحياة، بلا إعادة تشحيم، بلا اهتمام. يجب أن يطابق الشحم الحرارة: الشحم العام، زيت معدني، يغطي -10 إلى 110 °م، ويناسب معظم الناقلات؛ والشحم واسع الحرارة، زيت اصطناعي، يغطي -40 إلى 130 °م، ويناسب خطًا يعمل ساخنًا أو يقف في البرد. اختر الشحم حسب أحر ما يصل إليه المحمل، لا حسب المتوسط.</p>
 <p>المحمل المختوم يبقي شحمه في الداخل والأوساخ في الخارج، فيناسب خطًا مغبرًا؛ والمحمل المحمي يتيح لقليل من الشحم الخروج وقليل من الهواء الدخول، فيناسب خطًا نظيفًا. المحمل المفتوح يحتاج إعادة تشحيم وهو الخيار الخاطئ لبكرة لا ينظر إليها أحد. دليلنا <a href="https://huosidun.com.cn/ar/news-sealed-vs-shielded-bearings-2rs-vs-zz">المحامل المختومة مقابل المحمية (2RS مقابل ZZ)</a> يشرح الختم الذي يرافق كل واجب، ومحاملنا ذاتية المحاذاة <a href="https://huosidun.com.cn/ar/self-aligning-ball-bearings">محامل كروية ذاتية المحاذاة</a> تغطي المقاسات التي ينحني فيها العمود قليلًا.</p>
-<h2>4. مختوم أم محمي</h2>
+<h2 id="مختوم-أم-محمي">4. مختوم أم محمي</h2>
 <p>مختوم يعني أن المحمل مغلق من الجانبين بأختام مطاطية: لا أوساخ تدخل ولا شحم يخرج، ويعمل المحمل حتى ينفد شحمه. محمي يعني دروعًا معدنية بفجوة صغيرة: قليل من الشحم يتسرب وقليل من الأوساخ يدخل، لكن المحمل يعمل أبرد وأحر. بالنسبة للناقل، الخيار بسيط: خط مغبر أو رطب، مختوم؛ وخط نظيف، محمي.</p>
 <p>لا تغسل محملًا مختومًا بخرطوم ولا تفتحه لإضافة شحم — الختم هو حماية المحمل، وبمجرد كسره يصبح المحمل محملًا مفتوحًا بشحم متسخ. إذا كان المحمل المختوم صاخبًا، استبدله: الشحم في الداخل انتهى ولا يمكن تعبئته. محاملنا ذات التلامس الزاوي <a href="https://huosidun.com.cn/ar/angular-contact-ball-bearings">محامل كروية ذات تلامس زاوي</a> تستخدم نفس الختم، ودليلنا <a href="https://huosidun.com.cn/ar/news-how-to-read-a-bearing-number">كيفية قراءة رقم المحمل</a> يشرح الحروف التي تخبرك بأي ختم يحمله المحمل.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="مستودع المحامل — نفس المقاس ونفس الفولاذ ونفس واجب الناقل"></p>
-<h2>5. ما الذي يقتل محمل الناقل</h2>
+<h2 id="ما-الذي-يقتل-محمل-الناقل">5. ما الذي يقتل محمل الناقل</h2>
 <p>القتلة الثلاثة هم الأوساخ والماء والحرارة. الأوساخ تمر من ختم بالٍ وتطحن المجاري؛ والماء يدخل عبر غسيل أو تسرب سقف ويصدئ الكرات؛ والحرارة تجفف الشحم حتى يعمل المحمل معدنًا على معدن. الثلاثة يعطون نفس التحذير أولًا: الضجيج. بكرة كانت هادئة الشهر الماضي وتطن هذا الشهر تخبرك أنها تفشل.</p>
 <p>الإصلاح واحد في الحالات الثلاث: استبدل المحمل، وأصلح السبب — ختم أفضل للأوساخ، وغطاء للماء، وشحم أبرد للحرارة. لا تركب نفس المحمل في نفس الظروف وتتوقع نتيجة مختلفة. المقاسات الخمسة أدناه تغطي معظم بدائل الناقلات، فالقطعة الاحتياطية على الرف عادة واحدة منها — تحقق من الرقم على المحمل القديم قبل أن تطلب:</p>
-<table><thead><tr><th>المحمل</th><th>الثقب × القطر الخارجي × العرض (مم)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>المحمل</th><th>الثقب × القطر الخارجي × العرض (مم)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. ماذا ترسل مع استفسارك</h2>
+</tbody></table></div>
+<h2 id="ماذا-ترسل-مع-استفسارك">6. ماذا ترسل مع استفسارك</h2>
 <p>الاستفسار الكامل يتكون من 5 أسطر: رقم المحمل مع حروفه؛ والمقاسات الثلاثة إذا كان الرقم غير مقروء (الثقب والقطر الخارجي والعرض)؛ والكمية — الحد الأدنى للطلب 50 قطعة؛ والواجب، بكلمات بسيطة (خفيف أو متوسط أو ثقيل أو مغبر أو رطب)؛ وكم يعمل الخط كل يوم، بكلمات بسيطة.</p>
 <p>وبهذا يُطابق الختم والشحم مع الواجب، ويُقتبس البديل من الرقم نفسه. فئة الدقة P0 كمعيار، مع P6 وP5 عند الطلب، والمادة فولاذ GCr15 عالي الكربون والكروم. دليلنا <a href="https://huosidun.com.cn/ar/news-how-to-measure-a-bearing">كيفية قياس المحمل</a> يغطي المقاسات الثلاثة إذا كان الرقم غير مقروء — وعمر L10 للمحمل الذي تشتريه يتبع نفس قاعدة كل محمل كروي.</p>
-<h2>الأسئلة الشائعة</h2>
+<h2 id="الأسئلة-الشائعة">الأسئلة الشائعة</h2>
 <p><strong>أي محمل يُستخدم في ناقل؟</strong> محمل كروي ذو أخدود عميق، عادة مختوم، ومشحم مدى الحياة. محمل واحد في كل بكرة. المقاس يعتمد على العمود — ثقب 10–200 مم، وقطر خارجي 30–420 مم، وعرض 9–138 مم.</p>
 <p><strong>مختوم أم محمي لمحمل ناقل؟</strong> مختوم لخط مغبر أو رطب، ومحمي لخط نظيف. المحمل المختوم يبقي الأوساخ خارجًا والشحم داخلًا؛ والمحمل المحمي يعمل أبرد لكنه يتيح لقليل من الأوساخ الدخول. لبكرة لا ينظر إليها أحد، المختوم هو الخيار الأسلم.</p>
 <p><strong>كم مرة يجب فحص محمل الناقل؟</strong> كروتين مقترح: خط خفيف ونظيف كل 2,160 ساعة، وخط متوسط كل 720 ساعة، وخط ثقيل أو مغبر أو رطب كل 168 ساعة. الفترة الدقيقة لناقلة معينة تؤكد عند الاستفسار.</p>
 <p><strong>أي شحم يناسب محمل ناقل؟</strong> الشحم العام، زيت معدني، يغطي -10 إلى 110 °م ويناسب معظم الناقلات. الشحم واسع الحرارة، زيت اصطناعي، يغطي -40 إلى 130 °م ويناسب خطًا يعمل ساخنًا أو يقف في البرد. اختر حسب أحر ما يصل إليه المحمل.</p>
 <p><strong>لماذا فشل محمل ناقلي؟</strong> الأوساخ أو الماء أو الحرارة — القتلة الثلاثة. الأوساخ تطحن المجاري، والماء يصدئ الكرات، والحرارة تجفف الشحم. الثلاثة يحذرون أولًا بالضجيج: بكرة كانت هادئة الشهر الماضي وتطن هذا الشهر تفشل.</p>
 <p><strong>ما المعلومات التي تحتاجونها لمحمل ناقل بديل؟</strong> رقم المحمل مع حروفه، والمقاسات الثلاثة إذا كان الرقم غير مقروء، والكمية (الحد الأدنى للطلب 50 قطعة)، والواجب بكلمات بسيطة، وكم يعمل الخط كل يوم.</p>
-<h2>محامل الناقلات بنظرة سريعة</h2>
-<table><thead><tr><th>ماذا</th><th>الرقم</th></tr></thead><tbody>
+<h2 id="محامل-الناقلات-بنظرة-سريعة">محامل الناقلات بنظرة سريعة</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>ماذا</th><th>الرقم</th></tr></thead><tbody>
 <tr><td>شحم للأغراض العامة</td><td>-10 إلى 110 °م</td></tr>
 <tr><td>شحم واسع الحرارة</td><td>-40 إلى 130 °م</td></tr>
 <tr><td>فترة الفحص</td><td>168–2,160 ساعة</td></tr>
 <tr><td>الحد الأدنى للطلب</td><td>50 قطعة</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>المصادر: محمل كروي، العمر وأنماط الفشل: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -233,6 +250,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="التنقل بين المقالات"><span class="pn-prev">&larr; <a href="/ar/news-common-ball-bearing-failure-causes-and-diagnosis">المقال السابق: أسباب تلف المحامل الكروية الشائعة وكيفية تشخيصها</a></span><span class="pn-next"><a href="/ar/news-deep-groove-ball-bearings-for-fans-and-hvac">المقال التالي: محامل كروية ذات أخدود عميق للمراوح وأنظمة التكييف</a> &rarr;</span><span class="pn-index"><a href="/ar/news">كل الأخبار</a> &middot; <a href="/ar/deep-groove-ball-bearings">تصفح المنتجات</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -396,5 +415,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
