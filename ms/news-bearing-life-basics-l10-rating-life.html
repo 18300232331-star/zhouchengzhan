@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Tiada hasil"><input type="search" placeholder="Cari produk &amp; panduan, cth: galas bebola" data-root="" data-index="../en/assets/search-index-ms.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Bahasa Melayu ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>L10 ialah hayat berkadar galas bebola: bilangan pusingan di mana 90 daripada 100 galas yang sama masih berjalan, dan 10 telah gagal kerana keletihan. Formulanya ialah L10 = (C/P) kuasa tiga × 1,000,000 pusingan, di mana C ialah penarafan beban dinamik asas dan P ialah beban pada galas. Pada C/P = 1, L10 ialah 1 juta pusingan; pada C/P = 2, ialah 8 juta; dan pada separuh beban, galas bertahan 8 kali lebih lama. Hayat median — hayat yang dilampaui separuh galas — kira-kira 5 kali L10.</p>
 
-<h2>1. Apa maksud L10</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Kandungan artikel"><p class="article-toc-title">Di halaman ini</p><ul><li><a href="#apa-maksud-l10">1. Apa maksud L10</a></li><li><a href="#formula-dikira-langkah-demi-langkah">2. Formula, dikira langkah demi langkah</a></li><li><a href="#l10-dalam-jam">3. L10 dalam jam</a></li><li><a href="#apa-yang-tidak-dimaksudkan-l10">4. Apa yang tidak dimaksudkan L10</a></li><li><a href="#cara-menggunakan-l10-apabila-membeli">5. Cara menggunakan L10 apabila membeli</a></li><li><a href="#apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</a></li><li><a href="#soalan-lazim">Soalan lazim</a></li><li><a href="#l10-sepintas-lalu">L10 sepintas lalu</a></li></ul></nav>
+<h2 id="apa-maksud-l10">1. Apa maksud L10</h2>
 <p>L10 ialah janji tentang kumpulan, bukan tentang satu galas. Ambil 100 galas yang sama, jalankannya di bawah beban yang sama, dan L10 ialah titik di mana 10 daripadanya telah gagal kerana keletihan dan 90 masih berjalan. Ia ialah hayat berkadar, bukan jaminan: galas anda boleh gagal sebelum L10, dan boleh berjalan jauh melebihinya. Apa yang diberikan L10 ialah cara yang adil untuk membandingkan dua galas di bawah beban yang sama.</p>
 <p>Angka itu datang daripada keletihan: bebola bergolek di laluan yang sama berjuta-juta kali, dan setiap laluan menegangkan keluli sedikit. Selepas cukup laluan, retakan bermula di bawah permukaan, tumbuh ke permukaan, dan serpihan keluli tertanggal — pengelupasan. Itulah kegagalan yang diukur L10. Ia tidak meliputi kotoran, pemasangan yang buruk, tiada gris, atau air: itu membunuh galas jauh sebelum L10. <a href="https://huosidun.com.cn/ms/deep-groove-ball-bearings">galas bebola alur dalam</a> kami meliputi lubang 10 hingga 400 mm, dan peraturan L10 yang sama terpakai untuk setiap satunya.</p>
-<h2>2. Formula, dikira langkah demi langkah</h2>
+<h2 id="formula-dikira-langkah-demi-langkah">2. Formula, dikira langkah demi langkah</h2>
 <p>Formulanya ialah L10 = (C/P) kuasa tiga × 1,000,000 pusingan. C ialah penarafan beban dinamik asas galas — angka yang datang bersama model — dan P ialah beban yang benar-benar ditanggung galas. Bahagikan C dengan P, kuasakan tiga hasilnya, dan darabkan dengan 1,000,000: itulah L10 dalam pusingan. Kuasa tiga inilah yang membuat jadual begitu curam: gandakan nisbah dan hayat naik 8 kali, kerana 2 kuasa tiga ialah 8.</p>
 <p>Jadual menunjukkan 4 nisbah yang paling sering ditemui pembeli: C/P 2 memberikan 8 juta pusingan, 3 memberikan 27 juta, 4 memberikan 64 juta, dan 5 memberikan 125 juta. Baca sebaliknya dan pelajarannya jelas: galas yang menanggung separuh beban galas lain bertahan 8 kali lebih lama. Itulah sebabnya cara termurah menuju hayat galas yang lebih panjang selalunya ialah galas yang lebih besar, bukan yang lebih baik — disahkan semasa pertanyaan.</p>
-<table><thead><tr><th>Nisbah beban C/P</th><th>L10 (juta pusingan)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Nisbah beban C/P</th><th>L10 (juta pusingan)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Galas bebola menjajar sendiri terbuka — peraturan L10 yang sama terpakai untuk setiap galas bebola"></p>
-<h2>3. L10 dalam jam</h2>
+<h2 id="l10-dalam-jam">3. L10 dalam jam</h2>
 <p>Pusingan sukar dibayangkan, jadi tukarkan kepada jam: bahagikan dengan kelajuan. Pada 1,500 rpm, galas berputar 90,000 kali sejam, jadi L10 dalam jam ialah L10 dalam jutaan × 1,000,000 / 90,000. Jadual mengiranya: pada C/P = 2, L10h ialah 89 jam; pada 3, ialah 300 jam; pada 4, 711 jam; dan pada 5, 1,389 jam. Ini ialah contoh yang dikira pada 1,500 rpm, bukan spesifikasi untuk mana-mana model.</p>
 <p>Pada 3,000 rpm jamnya menjadi separuh: kira-kira 44, 150, 356 dan 694 jam untuk 4 nisbah yang sama. Itulah perkara yang paling sering terlepas oleh pembeli — hayat dalam jam bergantung pada kelajuan sama besarnya dengan pada beban, dan galas yang bertahan bertahun-tahun pada 1,500 rpm boleh bertahan berbulan-bulan pada 3,000 rpm. Mintalah L10h bagi galas yang anda beli, pada kelajuan dan beban anda, dan jawapannya disahkan semasa pertanyaan. Panduan kami <a href="https://huosidun.com.cn/ms/news-how-to-install-a-ball-bearing">cara memasang galas bebola</a> menjelaskan cara memasang galas supaya ia mencapai hayat berkadarnya dan bukannya gagal lebih awal.</p>
-<table><thead><tr><th>Nisbah beban C/P</th><th>L10h pada 1,500 rpm (jam)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Nisbah beban C/P</th><th>L10h pada 1,500 rpm (jam)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. Apa yang tidak dimaksudkan L10</h2>
+</tbody></table></div>
+<h2 id="apa-yang-tidak-dimaksudkan-l10">4. Apa yang tidak dimaksudkan L10</h2>
 <p>L10 tidak bermakna galas anda akan bertahan selama itu. Ia ialah angka kemandirian 90%: 10 daripada 100 gagal sebelum itu, dan galas median — yang di tengah — bertahan kira-kira 5 kali L10. Jadi galas dengan L10 300 jam akan, secara purata, berjalan jauh lebih lama daripada 300 jam — jika dipasang dengan betul, digris dengan betul, dan dijaga tetap bersih. Dan jika dipasang salah, kotor, atau kering, ia boleh gagal dalam beberapa hari.</p>
 <p>L10 juga tidak mengatakan apa-apa tentang bunyi, getaran, atau haba: galas boleh berada dalam L10-nya dan tetap berjalan panas dan bising kerana pemasangannya salah atau grisnya salah. Itulah sebabnya panduan kami meliputi punca kegagalan, diagnosis bunyi, penyelenggaraan dan penanggalan di samping hayat: L10 ialah titik permulaan, bukan keseluruhan cerita. Panduan kami <a href="https://huosidun.com.cn/ms/news-how-to-read-a-bearing-number">cara membaca nombor galas</a> menjelaskan nombor pada gelang, dan panduan kami <a href="https://huosidun.com.cn/ms/news-how-to-measure-a-bearing">cara mengukur galas</a> meliputi 3 saiz jika nombor tidak boleh dibaca.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Gudang galas — saiz yang sama, keluli yang sama, peraturan L10 yang sama"></p>
-<h2>5. Cara menggunakan L10 apabila membeli</h2>
+<h2 id="cara-menggunakan-l10-apabila-membeli">5. Cara menggunakan L10 apabila membeli</h2>
 <p>Gunakan L10 untuk membandingkan, bukan untuk meramal. Jika dua galas sesuai pada aci dan perumah yang sama, yang mempunyai C lebih tinggi — penarafan beban dinamik asas yang lebih tinggi — mempunyai L10 lebih panjang pada beban yang sama, kerana nisbah C/P lebih tinggi. Galas yang lebih besar dalam siri yang sama biasanya mempunyai C lebih tinggi, itulah sebabnya naik satu saiz ialah peningkatan hayat termurah yang ada.</p>
 <p>Jangan membeli berdasarkan L10 sahaja. Semak pemasangan, pengedap, gris, dan sangkar — perkara yang menentukan sama ada galas mencapai L10-nya. Galas dengan L10 panjang yang dipasang salah gagal sebelum galas dengan L10 pendek yang dipasang betul. <a href="https://huosidun.com.cn/ms/self-aligning-ball-bearings">galas bebola menjajarkan sendiri</a> kami meliputi lubang 10–200 mm, diameter luar 30–420 mm dan lebar 9–138 mm, dengan 253 model — 129 terbuka dan 124 dimeterai di kedua-dua belah.</p>
-<h2>6. Apa yang dihantar bersama pertanyaan anda</h2>
+<h2 id="apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</h2>
 <p>Pertanyaan lengkap mempunyai 5 baris: nombor galas beserta hurufnya; 3 saiz jika nombor tidak boleh dibaca (lubang, diameter luar, lebar); kuantiti — pesanan minimum 50 keping; aplikasi, dalam perkataan mudah (apa yang dilakukan mesin, di mana ia berfungsi, dan seberapa laju aci berputar); dan beban, dalam perkataan mudah (ringan, sederhana, berat, atau beban yang diukur jika anda mempunyainya).</p>
 <p>Dengan itu, L10 bagi galas yang anda beli dikira pada kelajuan dan beban anda, dan penggantian disebut harga daripada nombor yang sama. Kelas ketepatan ialah P0 sebagai piawai, dengan P6 dan P5 mengikut pesanan, dan bahannya ialah keluli GCr15 karbon tinggi kromium. <a href="https://huosidun.com.cn/ms/angular-contact-ball-bearings">galas bebola sentuhan sudut</a> kami dan panduan kami <a href="https://huosidun.com.cn/ms/news-sealed-vs-shielded-bearings-2rs-vs-zz">galas tertutup vs berperisai (2RS vs ZZ)</a> meliputi seluruh julat yang lain — peraturan L10 sama di seluruhnya.</p>
-<h2>Soalan lazim</h2>
+<h2 id="soalan-lazim">Soalan lazim</h2>
 <p><strong>Apakah hayat galas L10?</strong> L10 ialah hayat berkadar: bilangan pusingan di mana 90 daripada 100 galas yang sama masih berjalan dan 10 telah gagal kerana keletihan. Ia ialah penarafan untuk kumpulan, bukan jaminan untuk satu galas.</p>
 <p><strong>Apakah formula L10?</strong> L10 = (C/P) kuasa tiga × 1,000,000 pusingan, di mana C ialah penarafan beban dinamik asas dan P ialah beban pada galas. Pada C/P = 2, L10 ialah 8 juta pusingan; pada C/P = 5, ialah 125 juta.</p>
 <p><strong>Mengapa mengurangkan beban kepada separuh membuat galas bertahan 8 kali lebih lama?</strong> Kerana hayat mengikut kuasa tiga nisbah beban: separuh beban bermakna nisbah C/P berganda, dan 2 kuasa tiga ialah 8. Itulah sebabnya galas yang lebih besar selalunya ialah cara termurah menuju hayat yang lebih panjang.</p>
 <p><strong>Berapakah hayat median galas?</strong> Kira-kira 5 kali L10. Separuh galas dalam kumpulan bertahan lebih lama daripada itu, dan separuh gagal sebelumnya. L10 ialah titik kemandirian 90%; median ialah titik 50%.</p>
 <p><strong>Adakah L10 memberitahu saya berapa jam galas saya akan bertahan?</strong> Hanya jika anda tahu kelajuannya: bahagikan L10 dalam pusingan dengan pusingan sejam. Pada 1,500 rpm, C/P = 3 memberikan 300 jam; pada 3,000 rpm galas yang sama memberikan kira-kira 150 jam. Mintalah L10h pada kelajuan dan beban anda — disahkan semasa pertanyaan.</p>
 <p><strong>Maklumat apa yang anda perlukan untuk galas gantian?</strong> Nombor galas beserta hurufnya, 3 saiz jika nombor tidak boleh dibaca, kuantiti (pesanan minimum 50 keping), aplikasi dan kelajuan, dan beban dalam perkataan mudah.</p>
-<h2>L10 sepintas lalu</h2>
-<table><thead><tr><th>Apa</th><th>Angka</th></tr></thead><tbody>
+<h2 id="l10-sepintas-lalu">L10 sepintas lalu</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Apa</th><th>Angka</th></tr></thead><tbody>
 <tr><td>Hayat berkadar L10</td><td>1 juta pusingan pada C/P = 1</td></tr>
 <tr><td>Hayat median</td><td>Kira-kira 5 kali L10</td></tr>
 <tr><td>Peraturan hayat</td><td>Berkadar songsang dengan kiub beban</td></tr>
 <tr><td>Pertama diterbitkan</td><td>1947 (Lundberg–Palmgren)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sumber: Galas bebola, hayat dan mod kegagalan: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navigasi artikel"><span class="pn-prev">&larr; <a href="/ms/news-bearing-cage-types-steel-brass-and-polyamide">Artikel sebelumnya: Jenis Sangkar Galas: Keluli Tekan, Loyang dan Poliamida…</a></span><span class="pn-next"><a href="/ms/news-bearing-maintenance-schedule-and-inspection">Artikel seterusnya: Jadual Penyelenggaraan dan Pemeriksaan Galas: Rutin…</a> &rarr;</span><span class="pn-index"><a href="/ms/news">Semua berita</a> &middot; <a href="/ms/deep-groove-ball-bearings">Lihat produk</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

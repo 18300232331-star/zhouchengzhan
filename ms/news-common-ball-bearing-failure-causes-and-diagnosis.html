@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Tiada hasil"><input type="search" placeholder="Cari produk &amp; panduan, cth: galas bebola" data-root="" data-index="../en/assets/search-index-ms.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Bahasa Melayu ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Kebanyakan galas bebola rosak kerana 1 daripada 6 sebab: keletihan pada akhir hayat yang dikira, pencemaran, pelinciran buruk, ketidaksejajaran, kerosakan semasa pemasangan, atau kakisan. Langkah pertama sentiasa sama — lihat galas yang rosak sebelum anda membuangnya: pengelupasan pada landasan menunjukkan keletihan, gris kelabu berpasir menunjukkan pencemaran, dan lekuk berpola tetap menunjukkan pemasangan yang buruk. Pesanan minimum ialah 50 keping, dan foto galas yang rosak beserta nombor dan 3 ukurannya biasanya cukup untuk meminta sebut harga pengganti.</p>
 
-<h2>1. Keletihan: galas mencapai akhir hayatnya</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Kandungan artikel"><p class="article-toc-title">Di halaman ini</p><ul><li><a href="#keletihan-galas-mencapai-akhir-hayatnya">1. Keletihan: galas mencapai akhir hayatnya</a></li><li><a href="#pencemaran-habuk-dan-air-masuk">2. Pencemaran: habuk dan air masuk</a></li><li><a href="#pelinciran-buruk-terlalu-sedikit-terlalu-banyak-atau-gris-yang-salah">3. Pelinciran buruk: terlalu sedikit, terlalu banyak, atau gris yang salah</a></li><li><a href="#ketidaksejajaran-dan-pemasangan-yang-buruk">4. Ketidaksejajaran dan pemasangan yang buruk</a></li><li><a href="#kakisan-kelembapan-dan-masa-terbiar">5. Kakisan: kelembapan dan masa terbiar</a></li><li><a href="#apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</a></li><li><a href="#soalan-lazim">Soalan lazim</a></li><li><a href="#kegagalan-galas-biasa-sepintas-lalu">Kegagalan galas biasa sepintas lalu</a></li></ul></nav>
+<h2 id="keletihan-galas-mencapai-akhir-hayatnya">1. Keletihan: galas mencapai akhir hayatnya</h2>
 <p>Setiap galas bebola mempunyai hayat yang dikira. Beban maksimum nominal ditetapkan untuk jangka hayat 1,000,000 putaran, dan hayat guna jatuh mengikut kuasa tiga beban — gandakan beban maka hayat jatuh kepada kira-kira satu perlapan, kerana 2 kuasa 3 ialah 8. Hayat nominal, L10, ialah titik apabila 10% telah rosak; galas purata bertahan kira-kira 5 kali lebih lama, jadi kebanyakannya melepasi nilai nominal dan hanya sedikit yang rosak awal.</p>
 <p>Keletihan kelihatan sebagai pengelupasan: serpihan kecil keluli tertanggal daripada landasan atau bebola, permukaan menjadi kasar, dan bunyi bertambah selama berhari-hari atau berminggu-minggu. Ini ialah pengakhiran biasa bagi galas yang bekerja lama dan berat, bukan kecacatan. Apabila galas rosak begini selepas lama berkhidmat, gantikannya dengan nombor yang sama — <a href="https://huosidun.com.cn/ms/news-deep-groove-ball-bearing-6200-series-sizes">carta saiz siri 6200</a> kami menyenaraikan ukuran — dan periksa beban, kerana galas yang terlebih beban rosak dengan cara yang sama, cuma lebih cepat.</p>
-<h2>2. Pencemaran: habuk dan air masuk</h2>
+<h2 id="pencemaran-habuk-dan-air-masuk">2. Pencemaran: habuk dan air masuk</h2>
 <p>Habuk ialah pembunuh terpantas selepas keletihan. Zarah keras dalam gris melukakan landasan setiap kali bebola melaluinya, dan luka itu membesar menjadi pengelupasan. Air lebih buruk dengan cara berbeza: ia mencuci gris, memulakan karat, dan menjadikan gris kelabu berpasir. Galas yang bekerja di bilik berhabuk, berhampiran pengisar, atau dengan pengedap rosak ialah suspek pencemaran dahulu, barulah yang lain.</p>
 <p>Semakannya mudah dan murah: buka perumah, lihat grisnya, dan usap landasan dengan jari. Gris kelabu berpasir, landasan kasar, dan bunyi geseran bermakna pencemaran, bukan galas yang buruk. Lain kali pasang galas tertutup, atau baiki pengedap perumah — galas baharu dalam perumah kotor yang sama akan rosak dengan cara yang sama. <a href="https://huosidun.com.cn/ms/self-aligning-ball-bearings">galas bebola menjajarkan sendiri</a> kami menyenaraikan 124 model yang tertutup di kedua-dua belah.</p>
-<table><thead><tr><th>Mod kerosakan</th><th>Tanda pertama</th><th>Periksa dalam (jam)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Mod kerosakan</th><th>Tanda pertama</th><th>Periksa dalam (jam)</th></tr></thead><tbody>
 <tr><td>Keletihan</td><td>Pengelupasan pada landasan</td><td>720</td></tr>
 <tr><td>Pencemaran</td><td>Bunyi geseran, gris kelabu atau berpasir</td><td>24</td></tr>
 <tr><td>Pelinciran buruk</td><td>Galas panas, gris kering atau hitam</td><td>168</td></tr>
 <tr><td>Ketidaksejajaran</td><td>Bunyi satu sisi, haus satu tepi</td><td>168</td></tr>
 <tr><td>Kerosakan pemasangan</td><td>Lekuk berpola tetap, putaran kasar</td><td>24</td></tr>
 <tr><td>Kakisan</td><td>Kesan karat, titik kasar pada gelang</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Galas bebola menjajarkan sendiri terbuka — periksa gris sebelum menentukan punca"></p>
-<h2>3. Pelinciran buruk: terlalu sedikit, terlalu banyak, atau gris yang salah</h2>
+<h2 id="pelinciran-buruk-terlalu-sedikit-terlalu-banyak-atau-gris-yang-salah">3. Pelinciran buruk: terlalu sedikit, terlalu banyak, atau gris yang salah</h2>
 <p>Gris digunakan dalam kira-kira 80% galas gelinding, dan kebanyakan kegagalan pelinciran ialah kegagalan jumlah, bukan kegagalan gris. Gris terlalu sedikit memecahkan filem — logam menyentuh logam, galas menjadi panas, dan gris menghitam dan mengering. Gris terlalu banyak ialah kesalahan sebaliknya: gris berlebihan terkocak, suhu naik, dan gris menua lebih cepat. Isi 1/2–2/3 ruang bebas perumah pada kelajuan rendah dan 1/3–1/2 pada kelajuan tinggi, dan tambah jumlah yang dikira pada setiap pelinciran semula.</p>
 <p>Gris yang salah lebih jarang tetapi sama merosakkan: gris dengan pemekat berbeza boleh memusnahkan sifat satu sama lain, jadi jangan sekali-kali campur dua gris. Jika nombor pada galas tidak dapat dibaca, panduan <a href="https://huosidun.com.cn/ms/news-how-to-measure-a-bearing">cara mengukur galas</a> kami menunjukkan cara mengukur sampel. 5 ukuran di bawah meliputi kebanyakan pengganti — bandingkan dengan galas yang rosak sebelum memesan.</p>
-<table><thead><tr><th>Galas</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Galas</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. Ketidaksejajaran dan pemasangan yang buruk</h2>
+</tbody></table></div>
+<h2 id="ketidaksejajaran-dan-pemasangan-yang-buruk">4. Ketidaksejajaran dan pemasangan yang buruk</h2>
 <p>Aci yang tidak bersegi dengan perumah membebankan satu tepi galas, dan kehausan muncul di tepi itu dahulu. Galas berbunyi, panas di satu sisi, dan rosak awal — dan penggantinya rosak dengan cara yang sama sehingga penjajaran dibetulkan. Periksa bahu aci, lubang perumah, dan kesesuaiannya sebelum menyalahkan galas.</p>
 <p>Kerosakan pemasangan dibuat pada hari pertama dan dibayar berbulan-bulan kemudian. Memukul galas dengan tukul, atau menekannya melalui gelang yang salah sehingga daya melalui bebola, meninggalkan lekuk pada landasan — itulah brinelling. Galas yang hanya bergoyang pada busur pendek semasa mesin diam boleh mengalami false brinelling, apabila getaran menolak gris menjauh dan meninggalkan kesan yang sepadan. Panduan <a href="https://huosidun.com.cn/ms/news-how-to-install-a-ball-bearing">cara memasang galas bebola</a> kami menerangkan pemasangan tanpa daya melalui elemen gelinding, dan panduan <a href="https://huosidun.com.cn/ms/news-how-to-read-a-bearing-number">cara membaca nombor galas</a> menerangkan nombor pada gelang.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Barisan pengisaran — landasan dikisar mengikut kelas ketepatan yang diterbitkan sebelum pemasangan"></p>
-<h2>5. Kakisan: kelembapan dan masa terbiar</h2>
+<h2 id="kakisan-kelembapan-dan-masa-terbiar">5. Kakisan: kelembapan dan masa terbiar</h2>
 <p>Karat hanya memerlukan kelembapan dan masa. Galas yang disimpan di stor lembap, atau mesin yang terbiar berbulan-bulan di tempat basah, berkarat di tempat bebola menyentuh landasan — dan putaran pertama selepas itu mengisar karat ke dalam. Kesannya mudah dilihat: tompok coklat pada gelang, titik kasar apabila disentuh, dan galas yang terasa berpasir apabila diputar dengan tangan.</p>
 <p>Pencegahannya ialah penyimpanan, bukan pembaikan: simpan galas dalam pembungkusan asal, di tempat kering, dan putar mesin yang terbiar dengan tangan setiap beberapa minggu supaya bebola berehat pada titik baharu. <a href="https://huosidun.com.cn/ms/news-bearing-storage-and-handling-guide">panduan penyimpanan dan pengendalian galas</a> kami memberikan rutin penyimpanan. Galas berkarat ialah galas yang rosak — membersihkan karat tidak memulihkan landasan, jadi gantikannya.</p>
-<h2>6. Apa yang dihantar bersama pertanyaan anda</h2>
+<h2 id="apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</h2>
 <p>Pertanyaan yang lengkap mempunyai 6 baris: nombor galas beserta hurufnya — terbuka, berperisai, atau tertutup — bukan nombor sahaja; 3 ukuran jika nombornya tidak dapat dibaca (lubang, diameter luar, lebar); kuantiti — pesanan minimum 50 keping; aplikasi, dengan kata-kata mudah (apa yang dilakukan mesin dan di mana ia bekerja); foto galas yang rosak, terutamanya landasan dan grisnya; dan keadaan kerja — suhu, jam sehari, dan sama ada tempatnya bersih, berhabuk atau basah.</p>
 <p>Dengan itu, puncanya biasanya jelas dalam sekali pandang, dan penggantinya disebut harga dengan nombor yang sama. <a href="https://huosidun.com.cn/ms/deep-groove-ball-bearings">galas bebola alur dalam</a> kami meliputi lubang 10 hingga 400 mm, dan <a href="https://huosidun.com.cn/ms/self-aligning-ball-bearings">galas bebola menjajarkan sendiri</a> meliputi lubang 10–200 mm, diameter luar 30–420 mm dan lebar 9–138 mm. Kelas ketepatan ialah P0 sebagai piawai, dengan P6 dan P5 atas tempahan, dan bahannya keluli GCr15 karbon tinggi dan kromium. Punca tepat dan model disahkan semasa pertanyaan.</p>
-<h2>Soalan lazim</h2>
+<h2 id="soalan-lazim">Soalan lazim</h2>
 <p><strong>Apakah punca paling biasa kegagalan galas bebola?</strong> Keletihan, pencemaran dan masalah pelinciran menyebabkan kebanyakan kegagalan yang dilihat dalam perkhidmatan. Keletihan ialah pengakhiran biasa bagi hayat yang panjang; kegagalan pencemaran dan pelinciran biasanya bermakna perumah, pengedap, atau rutin pelinciran perlu dibaiki, bukan hanya galasnya.</p>
 <p><strong>Bagaimana saya tahu galas rosak kerana pencemaran?</strong> Buka perumahnya dan lihat grisnya: gris kelabu berpasir, landasan kasar, dan bunyi geseran menunjukkan pencemaran. Jika grisnya bersih dan landasannya mengelupas, puncanya ialah keletihan.</p>
 <p><strong>Bolehkah galas yang berbunyi terus digunakan?</strong> Galas yang baru mula berbunyi boleh digunakan sekejap sementara penggantinya dipesan, tetapi rancang pertukaran dalam masa beberapa hari, bukan bulan — periksa dalam 24 jam jika bunyinya bergeseran, dalam 168 jam jika hanya dengungan ringan. Galas yang panas atau kasar harus dihentikan, bukan terus digunakan.</p>
 <p><strong>Bagaimanakah rupa pengelupasan?</strong> Pengelupasan kelihatan seperti serpihan kecil keluli yang hilang daripada landasan, meninggalkan lubang kasar yang terasa dengan jari. Ia bermula kecil dan membesar: bunyinya bertambah selama berhari-hari atau berminggu-minggu apabila semakin banyak serpihan tertanggal.</p>
 <p><strong>Berapa lama galas bebola sepatutnya bertahan?</strong> Hayat nominal ditetapkan terhadap beban nominal untuk 1,000,000 putaran, dan galas purata bertahan kira-kira 5 kali hayat nominal. Hayat sebenar bergantung pada beban — gandakan beban maka hayat jatuh kepada kira-kira satu perlapan — serta pencemaran dan pelinciran. Hayat tepat untuk galas tertentu disahkan semasa pertanyaan.</p>
 <p><strong>Maklumat apa yang anda perlukan untuk mengganti galas yang rosak?</strong> Nombor galas beserta hurufnya, 3 ukuran jika nombornya tidak dapat dibaca, kuantiti (pesanan minimum 50 keping), aplikasi, dan foto galas yang rosak yang menunjukkan landasan dan grisnya. Dengan itu, penggantinya biasanya disebut harga dengan nombor yang sama.</p>
-<h2>Kegagalan galas biasa sepintas lalu</h2>
-<table><thead><tr><th>Mod kerosakan</th><th>Tanda pertama</th><th>Semakan pertama</th></tr></thead><tbody>
+<h2 id="kegagalan-galas-biasa-sepintas-lalu">Kegagalan galas biasa sepintas lalu</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Mod kerosakan</th><th>Tanda pertama</th><th>Semakan pertama</th></tr></thead><tbody>
 <tr><td>Keletihan</td><td>Pengelupasan pada landasan</td><td>Jam jalan berbanding jangka hayat nominal</td></tr>
 <tr><td>Pencemaran</td><td>Gris kelabu berpasir</td><td>Pengedap dan perumah</td></tr>
 <tr><td>Pelinciran buruk</td><td>Panas, gris kering</td><td>Jenis dan jumlah gris</td></tr>
 <tr><td>Ketidaksejajaran</td><td>Haus satu tepi</td><td>Penjajaran aci dan perumah</td></tr>
 <tr><td>Kerosakan pemasangan</td><td>Lekuk tetap</td><td>Cara galas dipasang</td></tr>
 <tr><td>Kakisan</td><td>Kesan karat</td><td>Penyimpanan dan kelembapan</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sumber: Galas bebola, hayat keletihan dan mod kegagalan: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navigasi artikel"><span class="pn-prev">&larr; <a href="/ms/news-bearing-noise-and-vibration-diagnosis">Artikel sebelumnya: Diagnosis Bunyi dan Getaran Galas: Maksud Setiap Bunyi</a></span><span class="pn-next"><a href="/ms/news-deep-groove-ball-bearings-for-conveyors">Artikel seterusnya: Galas Bebola Alur Dalam untuk Penghantar</a> &rarr;</span><span class="pn-index"><a href="/ms/news">Semua berita</a> &middot; <a href="/ms/deep-groove-ball-bearings">Lihat produk</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
