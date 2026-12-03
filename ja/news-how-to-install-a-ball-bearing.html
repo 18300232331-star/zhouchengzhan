@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="該当する結果がありません"><input type="search" placeholder="製品・記事を検索（例：ボールベアリング）" data-root="" data-index="../en/assets/search-index-ja.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">日本語 ▾</button>
@@ -141,44 +141,61 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>ボールベアリングは内輪を軸に圧入または加熱して取り付けます — 外輪を叩いたり、ボールを介して叩いたりしてはいけません。穴径約60 mmまでの小さい軸受は通常、取り付け工具で冷間装着し、大きい軸受は誘導加熱器で熱間装着します。作業温度は90–110 °Cで、上限は120 °Cです。最小注文数量は50個です。</p>
 
-<h2>1. 始める前に：軸、ハウジング、軸受を準備する</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="記事の目次"><p class="article-toc-title">このページの目次</p><ul><li><a href="#始める前に-軸-ハウジング-軸受を準備する">1. 始める前に：軸、ハウジング、軸受を準備する</a></li><li><a href="#穴径別の装着方法">2. 穴径別の装着方法</a></li><li><a href="#軸受を正しく加熱する方法">3. 軸受を正しく加熱する方法</a></li><li><a href="#アダプタスリーブによるテーパ穴の装着">4. アダプタスリーブによるテーパ穴の装着</a></li><li><a href="#新しい軸受を損傷するミス">5. 新しい軸受を損傷するミス</a></li><li><a href="#お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</a></li><li><a href="#よくある質問">よくある質問</a></li><li><a href="#冷間圧入-誘導加熱器-油浴をひと目で">冷間圧入、誘導加熱器、油浴をひと目で</a></li></ul></nav>
+<h2 id="始める前に-軸-ハウジング-軸受を準備する">1. 始める前に：軸、ハウジング、軸受を準備する</h2>
 <p>新しい軸受は、ゴミやバリ、損傷した軸が下に入ると早期に故障するため、準備が先です。軸とハウジングを清掃し、バリと古いグリースを取り除き、軸受が当たる軸の肩を確認してください — 損傷した肩はリングを傾け、軸受が不均一に回転します。軸受は取り付ける瞬間まで包装に入れたままにし、清潔で乾いた手で扱ってください。指紋ひとつで、むき出しの鋼面に錆が発生し始めます。</p>
 <p>取り付ける前に軸受の番号を確認してください。<a href="https://huosidun.com.cn/ja/news-how-to-read-a-bearing-number">軸受番号の読み方</a>ガイドでは番号体系を説明し、<a href="https://huosidun.com.cn/ja/news-how-to-measure-a-bearing">軸受の測り方</a>ガイドでは番号が摩耗した場合のサンプル測定方法を示しています。3つの寸法 — 穴径、外径、幅 — が装着方法を決めます。1205は25 × 52 × 15 mmで冷間装着し、穴径120 mmを超える軸受は熱間装着します。穴径が軸に合わなければ止めてください — 間違ったサイズを無理に押し込むことは、新しい軸受が機械の稼働前に壊れる最も一般的な原因です。</p>
-<h2>2. 穴径別の装着方法</h2>
+<h2 id="穴径別の装着方法">2. 穴径別の装着方法</h2>
 <p>ルールは単純です。力は取り付けているリングを通して、そのリングだけに伝えなければなりません。軸受が軸に滑り込むときは内輪を押し、ハウジングに圧入するときは外輪を押します。ボールを介して伝わる力は軌道面にへこみを残します — この損傷をブリネリングといいます — 軸受は最初の回転から粗く回ります。下の表は穴径別の一般的な方法を示しています。</p>
-<table><thead><tr><th>穴径 d</th><th>装着方法</th><th>加熱目標温度</th><th>超えてはいけない温度</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>穴径 d</th><th>装着方法</th><th>加熱目標温度</th><th>超えてはいけない温度</th></tr></thead><tbody>
 <tr><td>10–60 mm</td><td>取り付け工具で冷間圧入</td><td>加熱なし</td><td>—</td></tr>
 <tr><td>60–120 mm</td><td>誘導加熱器または油浴</td><td>90–100 °C</td><td>120 °C</td></tr>
 <tr><td>120 mm超</td><td>誘導加熱器</td><td>100–110 °C</td><td>120 °C</td></tr>
 <tr><td>密封またはグリース封入、すべての穴径</td><td>冷間圧入、または軽い加熱のみ</td><td>80 °C</td><td>80 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>穴径約60 mmまでの小さい軸受は冷間装着します。内輪にだけ接触するスリーブ付きの取り付け工具をプレスで押すか、柔らかいハンマーで工具を均等に軽く叩きます。軸受そのものを叩いてはいけません。穴径約60 mmからは加熱が通常の方法です — 内輪が膨張して力なしで軸に滑り込み、冷えると軸を締め付けます。約20 °Cの作業場で90–100 °Cまで加熱した軸受は、軸より約70–80 °C熱くなり、この膨張量でほとんどの嵌め合いに十分です。密封またはグリース封入の軸受は例外です。熱がグリースとシールを劣化させるため、最大80 °Cまでとし、冷間装着がより安全な選択です。<a href="https://huosidun.com.cn/ja/deep-groove-ball-bearings">深溝玉軸受</a>は穴径10–400 mmをカバーし、<a href="https://huosidun.com.cn/ja/news-deep-groove-ball-bearing-6200-series-sizes">6200シリーズ寸法表</a>と<a href="https://huosidun.com.cn/ja/news-deep-groove-ball-bearing-6000-series-sizes">6000シリーズ寸法表</a>に寸法が掲載されているので、ご自身の軸受がどの範囲に入るか確認できます。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="シールド付き深溝玉軸受 — 小さいサイズは取り付け工具で冷間装着し、大きいサイズは熱間装着する"></p>
-<h2>3. 軸受を正しく加熱する方法</h2>
+<h2 id="軸受を正しく加熱する方法">3. 軸受を正しく加熱する方法</h2>
 <p>誘導加熱器は熱間装着に最適な工具です。リングを均等に加熱し、内輪のプローブで設定温度を保ち、目標に達すると自動で停止します。プローブを内輪に置き、上の表の目標温度を設定して、熱いうちにすぐに軸受を取り付けます — 取り付ける前に作業台で冷えた軸受は、2回加熱しなければならない軸受です。加熱器が求める場合は、加熱後に軸受を脱磁してください。</p>
 <p>油浴とオーブンも使えますが、遅くなります — 油浴は20–40分、オーブンは30–60分かかります — 油は清潔でなければならず、そうでないと汚れが軸受に直接入ります。密封またはグリース封入の軸受を油浴で加熱してはいけません。裸火を決して使わないでください。裸火は1か所を120 °Cをはるかに超えて加熱する一方で、他の部分は冷たいままで、リングが変形します。どの軸受も120 °Cを超えて加熱してはいけません — その上限を超えると鋼が寸法変化を起こす恐れがあり、充填済み軸受のグリースはそれよりはるか前に劣化します。取り付けた軸受は自然に冷ましてください。水や冷気で急冷しないでください。</p>
-<h2>4. アダプタスリーブによるテーパ穴の装着</h2>
+<h2 id="アダプタスリーブによるテーパ穴の装着">4. アダプタスリーブによるテーパ穴の装着</h2>
 <p>一部の軸受はテーパ穴 — Kタイプ、テーパ1:12 — を持ち、段付き軸に直接滑り込ませるのではなく、アダプタスリーブで平軸に装着します。まずスリーブを軸に取り付け、軸受をスリーブに滑り込ませ、ロックナットで軸受をテーパに沿って押し上げ、穴がスリーブを締め付けるまで進めます。<a href="https://huosidun.com.cn/ja/self-aligning-ball-bearings">自動調心玉軸受</a>カテゴリには253モデル — 開放形129、両面密封124 — があり、穴径10–200 mm、外径30–420 mm、幅9–138 mmで、テーパ穴のKタイプを含みます。Kタイプは段付き軸の製作が難しい長い軸に適し、同じサイズは直穴でも存在します — 1205Kは25 × 52 × 15 mmで1205と同じです — そのため注文時は番号と一緒に文字もお送りください。両者は別の部品です。精度等級は標準P0で、P6とP5は受注生産、材質はGCr15高炭素クロム鋼です。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="開放形自動調心玉軸受 — テーパ穴タイプはアダプタスリーブで平軸に装着する"></p>
-<h2>5. 新しい軸受を損傷するミス</h2>
+<h2 id="新しい軸受を損傷するミス">5. 新しい軸受を損傷するミス</h2>
 <p>最初の数週間で故障する軸受のほとんどは、使用中ではなく取り付け時に損傷しています。避けるべき5つのミス：</p>
 <ul><li><strong>軸受を直接ハンマーで叩くこと。</strong> 外輪やボールへのハンマーの打撃は軌道面にへこみを残します。取り付け工具を使い、取り付けているリングだけを押してください。</li><li><strong>ボールを介して押すこと。</strong> 内輪を取り付けるために外輪を押す — またはその逆 — は力をすべてボールに伝えます。取り付けているリングを支え、そのリングだけを押してください。</li><li><strong>裸火で加熱すること、または120 °Cを超えること。</strong> 裸火は1か所を過熱します。120 °Cを超えると鋼が寸法変化を起こす恐れがあります。プローブ付き誘導加熱器を使い、120 °Cを上限としてください。</li><li><strong>汚れた軸受や損傷した軸受を取り付けること。</strong> ゴミ、軸のバリ、損傷した肩がリングを傾けます。まずすべてを清掃し、肩を確認してください。</li><li><strong>密封軸受を開放形と同じように加熱すること。</strong> 密封およびグリース封入の軸受は最大80 °Cまでです。開放形のように加熱すると、機械が稼働する前にグリースとシールが損傷します。</li></ul>
 <p>誤って取り付けられた軸受は一見問題なく見え、機械がすでに稼働している数週間後に故障します。軸受が軽く均等な力で滑り込まなければ、止めて寸法を確認してください — 無理に押し込むと本当の問題が隠れてしまいます。</p>
-<h2>6. お問い合わせと一緒に送るもの</h2>
+<h2 id="お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</h2>
 <p>完全なお問い合わせは5行で構成されます。軸受番号と文字 — 開放形、K、または密封 — を番号だけでなく一緒に。番号が読めない場合は3つの寸法（穴径、外径、幅）。数量 — 最小注文50個。用途を平易な言葉で（繊維機械、コンベヤ、ファン、農業機械、機械が何をするか、どこで働くか）。そして交換用かどうか — その場合、古い軸受のサンプルまたは番号の写真で文字を含めて特定が確定します。装着方法、加熱上限、荷重、速度、すきま、公差はこの記事にはありません — 設計と精度等級によって異なり、モデルごとに確認します。再販用に注文する<a href="https://huosidun.com.cn/ja/distributor">販売代理店</a>は、現地市場が求める寸法とお客様がすでに使用している取り付け工具を列挙してください。正しい仕様が注文と一緒に出荷されます。</p>
-<h2>よくある質問</h2>
+<h2 id="よくある質問">よくある質問</h2>
 <p><strong>ボールベアリングをハンマーで軸に叩き込んでもよいですか？</strong> いいえ。軸受へのハンマーの打撃は軌道面にへこみを残します。内輪だけを押す取り付け工具を使うか、軸受を加熱して力なしで滑り込ませてください。叩く必要がある場合は、取り付け工具を均等に叩き、軸受そのものを叩かないでください。</p>
 <p><strong>取り付けるために軸受を何度まで加熱すればよいですか？</strong> 作業温度は90–110 °Cで、穴径によって異なります — 穴径60–120 mmは90–100 °C、穴径120 mm超は100–110 °Cです。120 °Cを超えて加熱しないでください。密封またはグリース封入の軸受は最大80 °Cです。</p>
 <p><strong>密封軸受を加熱できますか？</strong> 軽く、最大80 °Cまでだけです — 熱がグリースとシールを劣化させます。密封軸受には取り付け工具による冷間装着がより安全な選択であり、油浴で加熱してはいけません。</p>
 <p><strong>ボールベアリングの取り付けに必要な工具は何ですか？</strong> 取り付けているリングにだけ接触するスリーブ付きの取り付け工具と、小さい軸受用のプレスまたは柔らかいハンマーです。大きい軸受には、内輪に温度プローブ付きの誘導加熱器が必要です。清潔な布、バリ取り工具、温度計があれば一式そろいます。</p>
 <p><strong>テーパ穴の軸受はどのように取り付けますか？</strong> テーパ穴のKタイプ、テーパ1:12は、アダプタスリーブで平軸に装着します。まずスリーブを軸に取り付け、軸受をスリーブに滑り込ませ、ロックナットでテーパに沿って押し上げ、穴が締め付けるまで進めます。注文時はKの文字を番号と一緒に送ってください。</p>
 <p><strong>最小注文数量はいくつですか？</strong> 50個です。サンプル注文は50個から始まり、非標準軸受は図面またはサンプルで製造され、価格、納期、支払条件は先に書面で確認します。</p>
-<h2>冷間圧入、誘導加熱器、油浴をひと目で</h2>
-<table><thead><tr><th>方法</th><th>最適な場合</th><th>加熱</th><th>主なリスク</th></tr></thead><tbody>
+<h2 id="冷間圧入-誘導加熱器-油浴をひと目で">冷間圧入、誘導加熱器、油浴をひと目で</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>最適な場合</th><th>加熱</th><th>主なリスク</th></tr></thead><tbody>
 <tr><td>冷間圧入</td><td>穴径60 mmまで</td><td>なし</td><td>ボールを介した力が軌道面にへこみを残す</td></tr>
 <tr><td>誘導加熱器</td><td>穴径60–120 mmおよび120 mm超</td><td>90–110 °C</td><td>120 °Cを超える過熱</td></tr>
 <tr><td>油浴</td><td>穴径60–120 mm</td><td>90–100 °C</td><td>油の汚染と火災のリスク</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -223,6 +240,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="記事ナビゲーション"><span class="pn-prev">&larr; <a href="/ja/news-how-to-remove-a-ball-bearing">前の記事: 軸やハウジングを傷つけずに玉軸受を取り外す方法</a></span><span class="pn-next"><a href="/ja/news-self-aligning-ball-bearing-sizes">次の記事: 自動調心玉軸受のサイズ：軸径20〜50mm用1200系列サイズ表</a> &rarr;</span><span class="pn-index"><a href="/ja/news">すべてのニュース</a> &middot; <a href="/ja/deep-groove-ball-bearings">製品を見る</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -386,5 +405,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="該当する結果がありません"><input type="search" placeholder="製品・記事を検索（例：ボールベアリング）" data-root="" data-index="../en/assets/search-index-ja.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">日本語 ▾</button>
@@ -141,31 +141,48 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>ほとんどの場合、ボールベアリングはグリースで潤滑してください — グリースは転がり軸受の約 80% に使われています — オイルは熱を逃がす必要がある場合や、継続的な供給が必要な場合にのみ使います。低速ではハウジングの自由空間の 1/2–2/3 まで、高速では 1/3–1/2 まで充填し、再潤滑のたびに 0.005 × 外径 × 幅 グラムを追加し、70 °C を超えたら 15 °C ごとに間隔を半分にしてください。工場で寿命分のグリースを封入された密封ベアリングは、再潤滑が一切不要です。最小注文数量は 50 個です。</p>
 
-<h2>1. グリースかオイルか — あなたのベアリングに合うのはどちらか</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="記事の目次"><p class="article-toc-title">このページの目次</p><ul><li><a href="#グリースかオイルか-あなたのベアリングに合うのはどちらか">1. グリースかオイルか — あなたのベアリングに合うのはどちらか</a></li><li><a href="#グリースの量-ベアリングではなくハウジングを満たす">2. グリースの量：ベアリングではなくハウジングを満たす</a></li><li><a href="#再潤滑のたびにどれだけ追加するか">3. 再潤滑のたびにどれだけ追加するか</a></li><li><a href="#どのくらいの頻度で-再潤滑の間隔">4. どのくらいの頻度で：再潤滑の間隔</a></li><li><a href="#密封-シールド-開放形-再潤滑できるものとできないもの">5. 密封、シールド、開放形：再潤滑できるものとできないもの</a></li><li><a href="#問い合わせと一緒に送るもの">6. 問い合わせと一緒に送るもの</a></li><li><a href="#よくある質問">よくある質問</a></li><li><a href="#グリースとオイルをひと目で">グリースとオイルをひと目で</a></li></ul></nav>
+<h2 id="グリースかオイルか-あなたのベアリングに合うのはどちらか">1. グリースかオイルか — あなたのベアリングに合うのはどちらか</h2>
 <p>グリースは増ちょう剤に保持されたオイルです。オイルはゆっくりとにじみ出て、ボールと軌道面の間に油膜を保ち、時間と熱とともにグリースは老化して機能しなくなります — 再潤滑はそうなる前に新しいグリースを入れることです。グリースが標準の選択肢である理由は、ポンプも冷却器も循環装置も不要で、入れた場所にとどまり、簡単なシールで使えるからです。だからこそ、繊維機械、ファン、農業機械、食品・包装ライン、パルプ・製紙機械、建設機械のほとんどのボールベアリングはグリースで動いています。</p>
 <p>オイルはグリースではカバーできない場合に合います。ベアリングから熱を逃がさなければならない場合、または継続的な供給が求められる場合です。オイルはより厳密な密封と供給装置 — オイルバス、滴下給油、循環システム — を必要とするため、設置と清浄の維持にコストがかかります。したがって選択は、どちらが「優れているか」ではなく実用の問題です。一般的な場合はグリース、放熱や継続供給が要件の場合はオイルです。当社の<a href="https://huosidun.com.cn/ja/deep-groove-ball-bearings">深溝玉軸受</a>は内径 10 から 400 mm をカバーし、グリースとオイルの選択はカタログからの推測ではなく、ベアリングとともに確認します。</p>
-<h2>2. グリースの量：ベアリングではなくハウジングを満たす</h2>
+<h2 id="グリースの量-ベアリングではなくハウジングを満たす">2. グリースの量：ベアリングではなくハウジングを満たす</h2>
 <p>最初の間違いは、ベアリングを満杯に詰めることです。満杯のベアリングは熱くなります。余分なグリースがかき回され、温度が上がり、グリースがより早く老化します。少なすぎるのは逆の欠陥です — 油膜が切れ、金属同士が接触し、ベアリングが摩耗します。正しい量は充填レベルであり、速度によって決まります。まずベアリング内部を満たし、次にハウジングの自由空間 — 軸とベアリングを除いた空間 — を表の水準まで満たしてください。</p>
-<table><thead><tr><th>速度範囲</th><th>ハウジング自由空間の充填量</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>速度範囲</th><th>ハウジング自由空間の充填量</th></tr></thead><tbody>
 <tr><td>限界速度の 50% まで</td><td>1/2–2/3</td></tr>
 <tr><td>限界速度の 50% 超</td><td>1/3–1/2</td></tr>
 <tr><td>極低速、防塵保護が最優先</td><td>70–100%</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>速度が高いほどハウジングに必要なグリースは少なくなります。ボールがグリースを跳ね飛ばし、かき回しが熱を生むからです。極低速では逆になります。ベアリングはほとんど動かず、ほこりと水が危険であり、より満たされたハウジングがそれらを締め出します。当社の <a href="https://huosidun.com.cn/ja/news-deep-groove-ball-bearing-6200-series-sizes">6200シリーズ寸法表</a>と <a href="https://huosidun.com.cn/ja/news-deep-groove-ball-bearing-6000-series-sizes">6000シリーズ寸法表</a>に寸法が載っているので、充填量を決める前にハウジングがどのサイズを受け入れるか確認できます。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="シールド付き深溝玉軸受 — 表の水準までハウジングに充填し、満杯にしないこと"></p>
-<h2>3. 再潤滑のたびにどれだけ追加するか</h2>
+<h2 id="再潤滑のたびにどれだけ追加するか">3. 再潤滑のたびにどれだけ追加するか</h2>
 <p>再潤滑のたびに、計算済みの少量を追加してください — 「数回ポンプする」ではありません。ベアリングの側面から適用する一般的な実務の式は次のとおりです。</p>
 <p>Gp = 0.005 × D × B</p>
 <p>Gp は追加するグリース量（グラム）、D は外径（ミリメートル）、B は幅（ミリメートル）です。外輪または内輪の中央の穴を通す場合、係数は 0.005 ではなく 0.002 です。すでに公開されている当社シリーズの寸法を使った計算例 3 件です。</p>
-<table><thead><tr><th>ベアリング</th><th>寸法（内径 × 外径 × 幅）</th><th>追加するグリース</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>ベアリング</th><th>寸法（内径 × 外径 × 幅）</th><th>追加するグリース</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15 mm</td><td>3.9 g</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17 mm</td><td>6.1 g</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25 mm</td><td>12.5 g</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>グラム数はグリースガンの先では意味がなく、グリースガンは一丁ごとに異なるため、ガンを一度はかってください。はかりの上で 10 回ポンプし、10 で割り、ベアリングごとのポンプ回数を表と給脂口のそばのタグに書いてください。12.5 g が必要な 6309 は、1 回あたり約 1.4 g を出すガンで 9 回です — 数えてください、推測しないでください。ベアリングに刻まれた番号がわからない場合、当社の<a href="https://huosidun.com.cn/ja/news-how-to-measure-a-bearing">ベアリングの測り方</a>ガイドでサンプルの測定方法を、<a href="https://huosidun.com.cn/ja/news-how-to-read-a-bearing-number">ベアリング番号の読み方</a>ガイドで番号体系を説明しています。</p>
-<h2>4. どのくらいの頻度で：再潤滑の間隔</h2>
+<h2 id="どのくらいの頻度で-再潤滑の間隔">4. どのくらいの頻度で：再潤滑の間隔</h2>
 <p>すべての作業に合う単一の間隔はありません。基本間隔はベアリングの速度とサイズから決まり、条件がそれを調整します。以下の調整は公開潤滑ガイドの一般的な実務です — それぞれが基本間隔に掛けられます。</p>
-<table><thead><tr><th>条件</th><th>基本間隔の調整</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>条件</th><th>基本間隔の調整</th></tr></thead><tbody>
 <tr><td>15 °C ごと（70 °C 超過）</td><td>× 0.5</td></tr>
 <tr><td>15 °C 低い（70 °C より）</td><td>× 2（一度のみ）</td></tr>
 <tr><td>垂直軸</td><td>× 0.5</td></tr>
@@ -174,29 +191,29 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <tr><td>開放形ベアリング、劣悪なシール</td><td>× 0.3</td></tr>
 <tr><td>開放形ベアリング、非常に汚れた場所</td><td>連続潤滑</td></tr>
 <tr><td>30,000 時間を超える間隔</td><td>信頼できない — グリースが先に老化する</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>計算された予定表は、間隔がどれほど速く変わるかを示します。6309 を例にとると、24 時間稼働、水平、清浄な空気、ベアリング温度約 70 °C では、間隔は約 12,000 時間 — 約 16 か月 — と読め、予定表はそれを年 1 回に切り下げます。同じベアリングを 85 °C のほこりっぽい部屋で垂直軸に取り付けると、3 回の半減で 1,875 時間 — 8 週間ごと — まで短縮されます。同じベアリング、同じ速度で、間隔は約 6 分の 1 です。すべての間隔は、作業班が守れるカレンダーの日付に切り下げてください。少し早めに行うルートのコストは、グリース数回のポンプ分にすぎません。給脂の後、機械を 10 から 30 分間運転して余分なグリースを排出し、ドレンプラグを戻してください。その後も熱いままのベアリングには、グリースをもう 1 回ポンプするのではなく作業指示書が必要です。当社の<a href="https://huosidun.com.cn/ja/news-how-to-install-a-ball-bearing">ボールベアリングの取付方法</a>ガイドは、最初の潤滑の前に行う取付けを扱っています。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="開放形自動調心玉軸受 — 開放形ベアリングは計画に従って新しいグリースを受ける"></p>
-<h2>5. 密封、シールド、開放形：再潤滑できるものとできないもの</h2>
+<h2 id="密封-シールド-開放形-再潤滑できるものとできないもの">5. 密封、シールド、開放形：再潤滑できるものとできないもの</h2>
 <p>密封方式が、再潤滑が可能かどうかさえ決めます。両面密封のベアリングは工場で寿命分のグリースが封入されています。グリースニップルがなければ、そのままにして寿命の終わりにベアリングを交換してください。潤滑表にはグリースなしと記録し、誰もシールを通してグリースを無理に押し込まないようにしてください。シールド付きベアリングはグリース寿命が長く、メーカーが指示する場合にのみハウジングの給脂口から再潤滑します。開放形ベアリングは第 4 節の計画に従って新しいグリースを受け、ハウジングにドレンがある場合は開けて、古いグリースの出口を作ります。</p>
 <p>当社の<a href="https://huosidun.com.cn/ja/self-aligning-ball-bearings">自動調心玉軸受</a>カテゴリには 253 モデル — 開放形 129、両面密封 124 — があり、内径 10 から 200 mm、外径 30 から 420 mm、幅 9 から 138 mm です。精度等級は標準 P0 で、P6 と P5 は受注生産、材質は GCr15 高炭素クロム鋼です。さらに 2 つの規則があります。増ちょう剤の異なるグリースを絶対に混ぜないでください — 互いの特性を破壊するおそれがあり、同じ増ちょう剤のグリースでも添加剤によって衝突することがあります。グリースを変更しなければならない場合は、まず古いグリースを排出してください。そしてグリースを温度に合わせてください。汎用グリースは鉱油ベースで -10 から 110 °C をカバーし、広温度範囲グリースは合成油ベースで -40 から 130 °C をカバーします。</p>
-<h2>6. 問い合わせと一緒に送るもの</h2>
+<h2 id="問い合わせと一緒に送るもの">6. 問い合わせと一緒に送るもの</h2>
 <p>完全な問い合わせは 6 行で構成されます。文字付きのベアリング番号 — 開放形、K、または密封 — 番号だけではいけません。番号が読めない場合は 3 つの寸法（内径、外径、幅）、数量 — 最小注文 50 個、平易な言葉での用途（繊維機械、コンベヤ、ファン、農業機械、機械が何をしてどこで働くか）、ベアリングが密封、シールド、開放形のいずれであるかと、ハウジングにグリースニップルがあるかどうか、そして間隔を決める運転条件 — ベアリング温度、軸が水平か垂直か、場所が清潔か、ほこりっぽいか、湿っているかです。この記事の潤滑数値は公開ガイドの一般的な実務であり、特定のベアリングの正確なグリースと間隔は問い合わせ時に確認します。公差、すきま、荷重、速度、価格はこの記事にはありません — 設計と精度等級によって異なり、モデルから確認します。</p>
-<h2>よくある質問</h2>
+<h2 id="よくある質問">よくある質問</h2>
 <p><strong>ボールベアリングにはどれだけのグリースを入れるべきですか？</strong> ベアリング内部を満たし、次に限界速度の 50% まではハウジングの自由空間の 1/2–2/3 まで、それを超えれば 1/3–1/2 まで満たしてください。再潤滑のたびに 0.005 × 外径 × 幅 グラムを追加します — 6205 は 3.9 g、6207 は 6.1 g、6309 は 12.5 g です。ハウジングを満杯にしないでください。満杯のベアリングは熱くなります。</p>
 <p><strong>ボールベアリングはどのくらいの頻度で再潤滑すべきですか？</strong> 温度、密封方式、軸の位置によって決まります。70 °C を超えたら 15 °C ごとに間隔を半分にし、垂直軸も同様にし、シールの劣悪な開放形ベアリングではさらに短くしてください。計算例として、24 時間稼働、清浄で水平な 70 °C の 6309 は約 12,000 時間 — 年 1 回の予定 — ですが、同じベアリングを垂直でほこりっぽい 85 °C に置くと 1,875 時間、8 週間ごとになります。</p>
 <p><strong>密封ベアリングを再潤滑できますか？</strong> いいえ。両面密封のベアリングは工場で寿命分のグリースが封入されています。グリースニップルがなければ、そのままにして寿命の終わりにベアリングを交換してください。潤滑表にはグリースなしと記録し、誰もシールを通してグリースを無理に押し込まないようにしてください。</p>
 <p><strong>グリースを入れすぎるとどうなりますか？</strong> ベアリングが熱くなります。余分なグリースがかき回され、温度が上がります。給脂の後、機械を 10 から 30 分間運転して余分なグリースを排出し、ドレンプラグを戻してください。その後も熱いままのベアリングには、グリースをもう 1 回ポンプするのではなく作業指示書が必要です。</p>
 <p><strong>2 種類の異なるグリースを混ぜてもよいですか？</strong> いいえ。増ちょう剤の異なるグリースは互いの特性を破壊するおそれがあり、同じ増ちょう剤のグリースでも添加剤によって衝突することがあります。毎回同じグリースを使ってください。変更しなければならない場合は、まず古いグリースを排出してください。</p>
 <p><strong>最小注文数量はいくつですか？</strong> 50 個です。サンプル注文は 50 個から始まり、非標準ベアリングは図面またはサンプルで製造し、価格、納期、支払条件をまず書面で確認します。</p>
-<h2>グリースとオイルをひと目で</h2>
-<table><thead><tr><th></th><th>グリース</th><th>オイル</th></tr></thead><tbody>
+<h2 id="グリースとオイルをひと目で">グリースとオイルをひと目で</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th></th><th>グリース</th><th>オイル</th></tr></thead><tbody>
 <tr><td>最適な用途</td><td>汎用、ほとんどのボールベアリング</td><td>放熱、継続供給</td></tr>
 <tr><td>必要な設備</td><td>なし — ポンプも冷却器も不要</td><td>バス、滴下給油または循環システム</td></tr>
 <tr><td>密封</td><td>簡単なシール</td><td>より厳密な密封が必要</td></tr>
 <tr><td>再潤滑</td><td>間隔を置いて、計算したグラム数で</td><td>補充または循環</td></tr>
 <tr><td>寿命密封ベアリング</td><td>工場で充填済み、再潤滑なし</td><td>該当なし</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -241,6 +258,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="記事ナビゲーション"><span class="pn-prev">&larr; <a href="/ja/news-deep-groove-ball-bearings-for-fans-and-hvac">前の記事: ファン・空調用深溝玉軸受</a></span><span class="pn-next"><a href="/ja/news-how-to-remove-a-ball-bearing">次の記事: 軸やハウジングを傷つけずに玉軸受を取り外す方法</a> &rarr;</span><span class="pn-index"><a href="/ja/news">すべてのニュース</a> &middot; <a href="/ja/deep-groove-ball-bearings">製品を見る</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -404,5 +423,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

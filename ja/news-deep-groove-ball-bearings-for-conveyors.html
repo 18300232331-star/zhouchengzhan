@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="該当する結果がありません"><input type="search" placeholder="製品・記事を検索（例：ボールベアリング）" data-root="" data-index="../en/assets/search-index-ja.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">日本語 ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>コンベヤは深溝玉軸受で回る：各ローラに1個、通常は密封型で、生涯グリースが入っており、ラインが止まるまで忘れられる。軸受はコンベヤによって変わらない — 変わるのは作業、シール、点検の頻度である。軽く清浄なラインは2,160時間ごとに点検し、重いまたはほこりの多いラインは168時間ごとに点検する。最小注文は50個である。</p>
 
-<h2>1. コンベヤが軸受に厳しい理由</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="記事の目次"><p class="article-toc-title">このページの目次</p><ul><li><a href="#コンベヤが軸受に厳しい理由">1. コンベヤが軸受に厳しい理由</a></li><li><a href="#作業と点検間隔">2. 作業と点検間隔</a></li><li><a href="#コンベヤ軸受用グリース">3. コンベヤ軸受用グリース</a></li><li><a href="#密封型かシールド型か">4. 密封型かシールド型か</a></li><li><a href="#コンベヤ軸受を殺すもの">5. コンベヤ軸受を殺すもの</a></li><li><a href="#問い合わせに添えるもの">6. 問い合わせに添えるもの</a></li><li><a href="#よくある質問">よくある質問</a></li><li><a href="#コンベヤ軸受をひと目で">コンベヤ軸受をひと目で</a></li></ul></nav>
+<h2 id="コンベヤが軸受に厳しい理由">1. コンベヤが軸受に厳しい理由</h2>
 <p>コンベヤ軸受は工場の中で最も悪い場所で働く：ベルトの下にあり、昼も夜も回り続け、ラインが運ぶもの — ほこり、砂、水、またはその3つ — に覆われている。荷重は軽い — ローラはほとんど重さを支えない — だから軸受は定格荷重ではなく、シールとグリースで選ばれる。コンベヤ軸受を殺すのはほとんど荷重ではない：グリースの中の汚れ、ハウジングの中の水、または乾いたグリースである。</p>
 <p>だから深溝玉軸受が標準的なコンベヤ軸受である：安く、静かで、少しのミスアライメントを受け入れ、コンベヤが必要とするすべての寸法で作られる — 内径10–200 mm、外径30–420 mm、幅9–138 mm。当社の<a href="https://huosidun.com.cn/ja/deep-groove-ball-bearings">深溝玉軸受</a>は内径10から400 mmをカバーし、同じ軸受が短い包装ラインにも長い採石場コンベヤにも使える — 変わるのは寸法だけである。</p>
-<h2>2. 作業と点検間隔</h2>
+<h2 id="作業と点検間隔">2. 作業と点検間隔</h2>
 <p>すべてのコンベヤが同じ注意を必要とするわけではない。軽く清浄なラインは2,160時間ごとに点検される — 約3か月に1回である。中程度のラインは720時間ごとに点検される — 約月に1回である。重い、ほこりの多い、または湿ったラインは168時間ごとに点検される — 約週に1回である。表は買い手が最もよく出会う5つの作業に対する推奨ルーチンを示す。特定のコンベヤの正確な間隔は問い合わせ時に確認する。</p>
 <p>点検自体は短い：騒音を聞き、熱を感じ、シールからグリースが漏れていないか見る。うなり、熱く回り、漏れるローラは交換すべきローラである — 固着するまで待ってはいけない。固着したローラはライン全体を止めるからである。当社のガイド<a href="https://huosidun.com.cn/ja/news-how-to-install-a-ball-bearing">玉軸受の取付方法</a>は、交換品を傷つけずに取り付ける方法を説明する。</p>
-<table><thead><tr><th>作業</th><th>点検間隔（時間）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>作業</th><th>点検間隔（時間）</th></tr></thead><tbody>
 <tr><td>軽荷重</td><td>2,160</td></tr>
 <tr><td>中荷重</td><td>720</td></tr>
 <tr><td>重荷重</td><td>168</td></tr>
 <tr><td>ほこり多</td><td>168</td></tr>
 <tr><td>湿気</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/insert_a.webp" alt="インサート軸受ユニット — コンベヤローラ用ハウジング内の同じ深溝玉軸受"></p>
-<h2>3. コンベヤ軸受用グリース</h2>
+<h2 id="コンベヤ軸受用グリース">3. コンベヤ軸受用グリース</h2>
 <p>グリースは転がり軸受の約80％に使われ、コンベヤ軸受は典型的な例である：生涯密封、再給脂なし、注意なし。グリースは熱に合わなければならない：汎用グリース（鉱油）は-10〜110 °Cをカバーし、ほとんどのコンベヤに合う。広温度範囲グリース（合成油）は-40〜130 °Cをカバーし、熱く回るラインや寒い場所に立つラインに合う。平均ではなく、軸受が到達する最も高い温度でグリースを選ぶこと。</p>
 <p>密封軸受はグリースを中に保ち、汚れを外に保つので、ほこりの多いラインに適する。シールド軸受はグリースを少し出し、空気を少し入れるので、清浄なラインに適する。開放軸受は再給脂が必要であり、誰も見ないローラには誤った選択である。当社のガイド<a href="https://huosidun.com.cn/ja/news-sealed-vs-shielded-bearings-2rs-vs-zz">密封軸受とシールド軸受（2RSとZZ）</a>は各作業に合うシールを説明し、当社の<a href="https://huosidun.com.cn/ja/self-aligning-ball-bearings">自動調心玉軸受</a>はシャフトが少し曲がる寸法をカバーする。</p>
-<h2>4. 密封型かシールド型か</h2>
+<h2 id="密封型かシールド型か">4. 密封型かシールド型か</h2>
 <p>密封型とは、軸受が両側をゴムシールで閉じられていることである：汚れは入らず、グリースは出ず、軸受はグリースが尽きるまで回る。シールド型とは、小さなすき間のある金属シールドであることである：グリースが少し出て、汚れが少し入るが、軸受はより涼しく自由に回る。コンベヤでは選択は簡単である：ほこりの多いラインや湿ったラインには密封型、清浄なラインにはシールド型である。</p>
 <p>密封軸受をホースで洗ったり、グリースを足すために開けたりしてはいけない — シールは軸受の保護であり、一度壊れると軸受は汚れたグリースを持つ開放軸受になる。密封軸受が騒々しい場合は交換すること：中のグリースは終わっており、補充できない。当社の<a href="https://huosidun.com.cn/ja/angular-contact-ball-bearings">アンギュラ玉軸受</a>は同じシールを使い、当社のガイド<a href="https://huosidun.com.cn/ja/news-how-to-read-a-bearing-number">軸受番号の読み方</a>は、軸受がどのシールを持つかを示す文字を説明する。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="軸受倉庫 — 同じ寸法、同じ鋼、同じコンベヤ作業"></p>
-<h2>5. コンベヤ軸受を殺すもの</h2>
+<h2 id="コンベヤ軸受を殺すもの">5. コンベヤ軸受を殺すもの</h2>
 <p>3つの殺し手は汚れ、水、熱である。汚れは摩耗したシールを通り、軌道を研削する。水は洗浄や屋根の漏れから入り、玉をさびさせる。熱はグリースを乾かし、軸受が金属同士で回るまでになる。3つとも最初に同じ警告を出す：騒音である。先月は静かで今月はうなるローラは、故障していると告げている。</p>
 <p>3つの場合の修理は同じである：軸受を交換し、原因を直す — 汚れにはより良いシール、水にはカバー、熱にはより涼しいグリース。同じ軸受を同じ条件に取り付けて、違う結果を期待してはいけない。下の5つの寸法がほとんどのコンベヤ交換をカバーするので、棚の予備品は通常そのうちの1つである — 注文する前に古い軸受の番号を確認すること:</p>
-<table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. 問い合わせに添えるもの</h2>
+</tbody></table></div>
+<h2 id="問い合わせに添えるもの">6. 問い合わせに添えるもの</h2>
 <p>完全な問い合わせは5行である：文字付きの軸受番号。番号が読めない場合の3つの寸法（内径、外径、幅）。数量 — 最小注文50個。作業、平易な言葉で（軽い、中程度、重い、ほこり多、または湿気）。そしてラインが1日にどれくらい長く回るか、平易な言葉で。</p>
 <p>それがあれば、シールとグリースは作業に合わせられ、交換品は同じ番号で見積もられる。精度等級は標準P0で、P6とP5は受注生産、材料はGCr15高炭素クロム鋼である。当社のガイド<a href="https://huosidun.com.cn/ja/news-how-to-measure-a-bearing">軸受の測定方法</a>は番号が読めない場合の3つの寸法を扱う — 購入する軸受のL10はすべての玉軸受と同じ則に従う。</p>
-<h2>よくある質問</h2>
+<h2 id="よくある質問">よくある質問</h2>
 <p><strong>コンベヤにはどの軸受が使われるか？</strong> 深溝玉軸受、通常は密封型で、生涯グリースが入っている。各ローラに1個である。寸法はシャフトによる — 内径10–200 mm、外径30–420 mm、幅9–138 mm。</p>
 <p><strong>コンベヤ軸受には密封型かシールド型か？</strong> ほこりの多いラインや湿ったラインには密封型、清浄なラインにはシールド型である。密封軸受は汚れを外に保ちグリースを中に保つ。シールド軸受はより涼しく回るが、汚れを少し入れる。誰も見ないローラには密封型がより安全な選択である。</p>
 <p><strong>コンベヤ軸受はどれくらいの頻度で点検すべきか？</strong> 推奨ルーチンとして：軽く清浄なラインは2,160時間ごと、中程度のラインは720時間ごと、重い、ほこりの多い、または湿ったラインは168時間ごとである。特定のコンベヤの正確な間隔は問い合わせ時に確認する。</p>
 <p><strong>コンベヤ軸受に合うグリースは何か？</strong> 汎用グリース（鉱油）は-10〜110 °Cをカバーし、ほとんどのコンベヤに合う。広温度範囲グリース（合成油）は-40〜130 °Cをカバーし、熱く回るラインや寒い場所に立つラインに合う。軸受が到達する最も高い温度で選ぶこと。</p>
 <p><strong>私のコンベヤ軸受はなぜ故障したのか？</strong> 汚れ、水、熱 — 3つの殺し手である。汚れは軌道を研削し、水は玉をさびさせ、熱はグリースを乾かす。3つとも最初に騒音で警告する：先月は静かで今月はうなるローラは故障している。</p>
 <p><strong>交換用コンベヤ軸受にはどのような情報が必要か？</strong> 文字付きの軸受番号、番号が読めない場合の3つの寸法、数量（最小注文50個）、平易な言葉での作業、そしてラインが1日にどれくらい長く回るか。</p>
-<h2>コンベヤ軸受をひと目で</h2>
-<table><thead><tr><th>項目</th><th>数値</th></tr></thead><tbody>
+<h2 id="コンベヤ軸受をひと目で">コンベヤ軸受をひと目で</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>項目</th><th>数値</th></tr></thead><tbody>
 <tr><td>汎用グリース</td><td>-10〜110 °C</td></tr>
 <tr><td>広温度範囲グリース</td><td>-40〜130 °C</td></tr>
 <tr><td>点検間隔</td><td>168–2,160時間</td></tr>
 <tr><td>最小注文</td><td>50個</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>出典：玉軸受、寿命と故障形態：https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -233,6 +250,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="記事ナビゲーション"><span class="pn-prev">&larr; <a href="/ja/news-common-ball-bearing-failure-causes-and-diagnosis">前の記事: 玉軸受の一般的な故障原因と診断方法</a></span><span class="pn-next"><a href="/ja/news-deep-groove-ball-bearings-for-fans-and-hvac">次の記事: ファン・空調用深溝玉軸受</a> &rarr;</span><span class="pn-index"><a href="/ja/news">すべてのニュース</a> &middot; <a href="/ja/deep-groove-ball-bearings">製品を見る</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -396,5 +415,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

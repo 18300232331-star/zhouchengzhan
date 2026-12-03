@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="該当する結果がありません"><input type="search" placeholder="製品・記事を検索（例：ボールベアリング）" data-root="" data-index="../en/assets/search-index-ja.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">日本語 ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>軸受の保全スケジュールは、時計に合わせた6つの点検です。24時間ごとに聞き、168時間ごとに熱を感じ、720時間ごとにグリースとシールを見て、2160時間ごとに全面点検し、年に1回記録を見直します。24時間連続運転で8760時間です。このルーチンは数分で済み、軸受がまだ救えるうちにほとんどの故障を発見します。最小注文数量は50個ですので、予備品は注文ではなく棚に置いてください。</p>
 
-<h2>1. 24時間ごと：聞く</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="記事の目次"><p class="article-toc-title">このページの目次</p><ul><li><a href="#24時間ごと-聞く">1. 24時間ごと：聞く</a></li><li><a href="#168時間ごと-熱を感じる">2. 168時間ごと：熱を感じる</a></li><li><a href="#720時間ごと-グリースとシールを見る">3. 720時間ごと：グリースとシールを見る</a></li><li><a href="#2160時間ごと-全面点検">4. 2160時間ごと：全面点検</a></li><li><a href="#熱とグリース-2つの調整">5. 熱とグリース：2つの調整</a></li><li><a href="#お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</a></li><li><a href="#よくある質問">よくある質問</a></li><li><a href="#軸受の保全をひと目で">軸受の保全をひと目で</a></li></ul></nav>
+<h2 id="24時間ごと-聞く">1. 24時間ごと：聞く</h2>
 <p>聞くことは最も安い点検であり、故障を最初に発見する点検です。1日に1回機械のそばを通り、ハウジングで新しい音がしないか聞いてください。擦れる音、カチカチ音、きしみ音、うなり音、叩く音、ガタガタ音です。昨日なかった音は今日の作業指示であり、来週のメモではありません。毎日機械のそばを通る作業員は、どの測定器よりもその機械の正常な音を知っています。</p>
 <p>音を簡単な言葉で日付とともに書き留めてください。「擦れる音は12月3日に始まった」と書いた記録は、「しばらく前からうるさかった」という記憶より価値があります。擦れる音やきしみ音なら24時間以内に対応し、軽いうなり音なら計画まで約720時間あります。<a href="https://huosidun.com.cn/ja/deep-groove-ball-bearings">深溝玉軸受</a>は内径10～400 mmをカバーするので、代替品は通常同じ番号です。</p>
-<h2>2. 168時間ごと：熱を感じる</h2>
+<h2 id="168時間ごと-熱を感じる">2. 168時間ごと：熱を感じる</h2>
 <p>週に1回、手の甲でハウジングに触れ、同じ機械の2つの側面を比べてください。隣より熱く回る軸受に問題があります。グリースが少なすぎるか、多すぎるか、片側の縁に荷重がかかっています。感じられる違いは追う価値のある違いであり、見つけるのに費用はかかりません。</p>
 <p>熱はグリースが劣化している最初の兆候でもあります。軸受は油膜が切れるまで毎週少しずつ熱くなります。煙が出るまで待たないでください。1つの軸受が他より明らかに熱ければ、その週にグリースと芯出しを確認してください。下の表がルーチンのすべてです。点検6つ、間隔6つ、覚えることは他にありません。</p>
-<table><thead><tr><th>点検</th><th>ごと（時間）</th><th>確認すること</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>点検</th><th>ごと（時間）</th><th>確認すること</th></tr></thead><tbody>
 <tr><td>新しい異音を聞く</td><td>新しい音や変化がないか</td><td>24</td></tr>
 <tr><td>ハウジングの熱を感じる</td><td>片側が反対側より熱いか</td><td>168</td></tr>
 <tr><td>グリースを見る</td><td>灰色、ざらついた、乾いた、黒いグリース</td><td>720</td></tr>
 <tr><td>シールとハウジングを確認</td><td>シールのひび割れ、ボルトの緩み、漏れ</td><td>720</td></tr>
 <tr><td>全面点検、手で回す</td><td>ざらつき、引っかかり、遊び</td><td>2160</td></tr>
 <tr><td>記録の年次見直し</td><td>音が大きくなり、熱が上がる</td><td>8760</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="密封深溝玉軸受 — 密封軸受は点検のみで、グリースは入れない"></p>
-<h2>3. 720時間ごと：グリースとシールを見る</h2>
+<h2 id="720時間ごと-グリースとシールを見る">3. 720時間ごと：グリースとシールを見る</h2>
 <p>月に1回、ハウジングを開けてグリースとシールを見てください。良いグリースは滑らかで、始めたときの色のままです。灰色でざらついたグリースは汚染を、黒く乾いたグリースは油膜がとっくに切れたことを意味します。シールにひび割れがないか、ハウジングのボルトに緩みがないかを確認してください。ひび割れたシールはごみを入れ、ごみは疲労の次に速い殺し屋です。</p>
 <p>密封軸受は見るだけで、グリースは決して入れません。両側密封の軸受は工場で寿命分のグリースを充填して出荷されており、シールを通してグリースを無理に入れると損傷するだけです。開放形軸受は数えた量の新しいグリースを受けます。低速ではハウジングの自由空間の1/2–2/3、高速では1/3–1/2を満たしてください。グリースは転がり軸受の約80%に使われ、特定の軸受の正確なグリースと間隔はお問い合わせの際に確認します。</p>
-<h2>4. 2160時間ごと：全面点検</h2>
+<h2 id="2160時間ごと-全面点検">4. 2160時間ごと：全面点検</h2>
 <p>24時間連続運転で3か月ごと、つまり2160時間ごとに機械を止めてしっかり点検してください。軸を手で回してください。良い軸受は滑らかで静かに回ります。故障した軸受は粗く感じられたり、1回転のうちのある点で引っかかったりします。軌道面に剥離がないか、グリースにざらつきがないかを見てください。軸の肩とハウジングの穴に摩耗がないかを確認してください。摩耗したはめあいは代替品も壊すからです。</p>
 <p>これは数字を確認する機会でもあります。文字を含めた軸受番号と、番号が読めない場合の3つの寸法、内径、外径、幅です。<a href="https://huosidun.com.cn/ja/news-how-to-measure-a-bearing">軸受の測定方法</a>のガイドにサンプルの測定方法があります。下の5つの寸法がほとんどの代替品をカバーするので、棚の予備品は通常そのうちの1つです。</p>
-<table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="倉庫 — 元の包装のまま乾燥して保管された予備品は、必要になるまで良好です"></p>
-<h2>5. 熱とグリース：2つの調整</h2>
+<h2 id="熱とグリース-2つの調整">5. 熱とグリース：2つの調整</h2>
 <p>2つの条件が表のすべての間隔を動かします。まず熱です。70 °Cを超えたら、15 °C上がるごとに補充間隔を半分にしてください。85 °Cの軸受は、70 °Cの同じ軸受の2倍の頻度でグリースが必要です。次に密封です。シールド軸受や良好な外部シールは間隔を基準の0.8に保ち、中程度のシールを持つ開放形軸受は0.5、貧弱なシールを持つ開放形軸受は0.3です。垂直軸は間隔をさらに半分にします。</p>
 <p>グリースも温度に合わせてください。汎用グリース（鉱油ベース）は-10～110 °Cをカバーし、広温度グリース（合成油ベース）は-40～130 °Cをカバーします。給脂の後、機械を10～30分運転して余分なグリースを排出し、ドレンプラグを戻してください。<a href="https://huosidun.com.cn/ja/news-sealed-vs-shielded-bearings-2rs-vs-zz">密封軸受とシールド軸受（2RSとZZ）</a>のガイドは、どの密封がどの場所に合うかを説明します。</p>
-<h2>6. お問い合わせと一緒に送るもの</h2>
+<h2 id="お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</h2>
 <p>完全なお問い合わせは6行です。番号だけでなく文字も含めた軸受番号（開放形、シールド形、密封形）、番号が読めない場合の3つの寸法（内径、外径、幅）、数量（最小注文数量50個）、簡単な言葉での用途（機械が何をしてどこで働くか）、保全記録の要約（どんな音、どんな熱、グリースの様子、いつから）、運転条件（温度、1日の時間、場所が清潔か、ほこりっぽいか、湿っているか）です。</p>
 <p>これがあれば原因は通常一目で分かり、代替品は同じ番号で見積もられます。<a href="https://huosidun.com.cn/ja/self-aligning-ball-bearings">自動調心玉軸受</a>は内径10–200 mm、外径30–420 mm、幅9–138 mmをカバーし、253機種あります。開放形129機種と両側密封124機種です。精度等級は標準でP0、P6とP5は受注生産、材料はGCr15高炭素クロム鋼です。正確なグリース、間隔、機種はお問い合わせの際に確認します。</p>
-<h2>よくある質問</h2>
+<h2 id="よくある質問">よくある質問</h2>
 <p><strong>玉軸受はどれくらいの頻度で点検すべきですか。</strong> 24時間ごとに聞き、168時間ごとに熱を感じ、720時間ごとにグリースとシールを見て、2160時間ごとに全面点検してください。記録は年に1回見直します。24時間連続運転で8760時間です。</p>
 <p><strong>灰色のグリースは何を意味しますか。</strong> 灰色でざらついたグリースは汚染を意味します。ごみや水が入りました。シールとハウジングを確認し、場所がほこりっぽいか湿っている場合は、次回は密封軸受を取り付けてください。</p>
 <p><strong>密封軸受にグリースを入れられますか。</strong> いいえ。両側密封の軸受は工場で寿命分のグリースを充填して出荷されています。他の軸受と同じように点検してください。ただしシールを通してグリースを無理に入れないでください。寿命の終わりに交換してください。</p>
 <p><strong>開放形軸受はどれくらいの頻度で再潤滑すべきですか。</strong> 温度と密封によります。70 °Cを超えたら、15 °C上がるごとに間隔を半分にしてください。シールド軸受は基準間隔の0.8を保ち、貧弱なシールを持つ開放形軸受は0.3だけです。特定の軸受の正確な間隔はお問い合わせの際に確認します。</p>
 <p><strong>どの温度のグリースが必要ですか。</strong> 汎用グリース（鉱油ベース）は-10～110 °Cをカバーし、広温度グリース（合成油ベース）は-40～130 °Cをカバーします。軸受が達する最も高い温度にグリースを合わせてください。</p>
 <p><strong>代替品の軸受にはどのような情報が必要ですか。</strong> 文字を含めた軸受番号、番号が読めない場合の3つの寸法、数量（最小注文数量50個）、用途、保全記録の要約（音、熱、グリース、始まった時期）です。</p>
-<h2>軸受の保全をひと目で</h2>
-<table><thead><tr><th>作業</th><th>ごと</th><th>道具</th></tr></thead><tbody>
+<h2 id="軸受の保全をひと目で">軸受の保全をひと目で</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>作業</th><th>ごと</th><th>道具</th></tr></thead><tbody>
 <tr><td>聞く</td><td>24時間</td><td>耳</td></tr>
 <tr><td>熱を感じる</td><td>168時間</td><td>手の甲</td></tr>
 <tr><td>グリースを確認</td><td>720時間</td><td>目</td></tr>
 <tr><td>シールを確認</td><td>720時間</td><td>目とレンチ</td></tr>
 <tr><td>全面点検</td><td>2160時間</td><td>手と記録</td></tr>
 <tr><td>年次見直し</td><td>8760時間</td><td>記録</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>出典：軸受（機械）、軸受とは何か、どのように働くかについての一般的な背景：https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="記事ナビゲーション"><span class="pn-prev">&larr; <a href="/ja/news-bearing-life-basics-l10-rating-life">前の記事: 軸受寿命の基礎：L10定格寿命とは</a></span><span class="pn-next"><a href="/ja/news-bearing-material-gcr15-steel-explained">次の記事: GCr15軸受鋼の解説：成分、硬さ、相当鋼種</a> &rarr;</span><span class="pn-index"><a href="/ja/news">すべてのニュース</a> &middot; <a href="/ja/deep-groove-ball-bearings">製品を見る</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

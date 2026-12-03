@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">ホーム</a></li><li><a href="products">製品</a></li><li><a href="selection">型番検索</a></li><li class="active"><a href="news">ニュース</a></li><li><a href="about">会社概要</a></li><li><a href="factory">工場紹介</a></li><li><a href="contact">お問い合わせ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="該当する結果がありません"><input type="search" placeholder="製品・記事を検索（例：ボールベアリング）" data-root="" data-index="../en/assets/search-index-ja.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">日本語 ▾</button>
@@ -141,53 +141,70 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>玉軸受は、きつくはまっている輪を引くか押すかして取り外します。玉を通して力をかけてはいけません。2爪または3爪プーラーは軸から小型軸受を外し、スリーブ付きプレスは軸受をまっすぐ外し、加熱はきつくはまった内輪を緩めます。輪を約80 °Cまで加熱し、120 °Cを決して超えないでください。間違った方法で外した軸受はくず鉄であり、不適切な取り外しで傷ついた軸は再研削が必要です。最小注文数量は50個です。</p>
 
-<h2>1. 引く前に：軸受を確認する</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="記事の目次"><p class="article-toc-title">このページの目次</p><ul><li><a href="#引く前に-軸受を確認する">1. 引く前に：軸受を確認する</a></li><li><a href="#3つの方法と-それぞれを使う場合">2. 3つの方法と、それぞれを使う場合</a></li><li><a href="#加熱-きついはめあいを緩める安全な方法">3. 加熱：きついはめあいを緩める安全な方法</a></li><li><a href="#軸を壊す4つの間違い">4. 軸を壊す4つの間違い</a></li><li><a href="#取り外した後-軸とハウジングを確認する">5. 取り外した後：軸とハウジングを確認する</a></li><li><a href="#お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</a></li><li><a href="#よくある質問">よくある質問</a></li><li><a href="#軸受の取り外しをひと目で">軸受の取り外しをひと目で</a></li></ul></nav>
+<h2 id="引く前に-軸受を確認する">1. 引く前に：軸受を確認する</h2>
 <p>まず輪の番号を文字も含めて読んでください。開放形、シールド形、密封形のいずれであっても取り外し方法は変わりませんが、番号が3つの寸法と、機械を分解する前に注文すべき代替品を教えてくれます。番号が読めない場合は、サンプルを測定してください。内径、外径、幅です。<a href="https://huosidun.com.cn/ja/news-how-to-measure-a-bearing">軸受の測定方法</a>のガイドに測定方法があり、<a href="https://huosidun.com.cn/ja/news-how-to-read-a-bearing-number">軸受番号の読み方</a>のガイドが番号体系を説明します。</p>
 <p>次に、どちらの輪がきつくはまっているかを決めます。軸では、内輪が通常きつく、外輪はハウジングで緩いです。ハウジングではその逆です。きつくはまった輪を引いてください。緩い輪を引くと力が玉を通って軌道面にへこみを作ります。ブリネリングです。良い中古軸受がくず鉄になります。<a href="https://huosidun.com.cn/ja/deep-groove-ball-bearings">深溝玉軸受</a>は内径10～400 mmをカバーし、下の5つの寸法がほとんどの取り外しをカバーします。</p>
-<table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>軸受</th><th>内径 × 外径 × 幅 (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>2. 3つの方法と、それぞれを使う場合</h2>
+</tbody></table></div>
+<h2 id="3つの方法と-それぞれを使う場合">2. 3つの方法と、それぞれを使う場合</h2>
 <p>プーラーは日常の道具です。爪をきつくはまった輪の後ろに掛け、引きをまっすぐに保ち、ねじをゆっくり回してください。プーラーが滑ったり軸受が動かなかったりしたら、止めてください。さらに力を加えると爪が曲がり、軸に傷が付きます。プレスは、まっすぐ外さなければならない軸受に適しています。きつくはまった輪をスリーブで支え、軸をそのスリーブを通して押し出してください。決して逆にしてはいけません。</p>
 <p>加熱は、動かないきついはめあいに使います。誘導加熱器は輪を均等に加熱します。熱油も使えますが、汚れて遅いです。冷却も反対方向に働きます。軸を冷やすとわずかに縮み、締め付けが解けます。表はハンマーを含む4つの方法を示します。ハンマーは最後の手段であり、第一の選択ではありません。</p>
-<table><thead><tr><th>方法</th><th>最適な場合</th><th>決してしないこと</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>最適な場合</th><th>決してしないこと</th></tr></thead><tbody>
 <tr><td>二爪または三爪プーラー</td><td>軸上の小型軸受</td><td>緩い輪や保持器に掛ける</td></tr>
 <tr><td>スリーブ付きプレス</td><td>まっすぐ外さなければならない軸受</td><td>玉を通して押す</td></tr>
 <tr><td>誘導加熱器または熱油</td><td>軸にきつくはまった内輪</td><td>120 °Cを超えて加熱したり玉を加熱したりする</td></tr>
 <tr><td>ハンマーと軟らかいポンチ</td><td>最後の手段としてのみ、注意して</td><td>輪、保持器、玉を叩く</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-angular-single-row.webp" alt="単列アンギュラ玉軸受 — プーラーはきつくはまった輪だけに掛ける"></p>
-<h2>3. 加熱：きついはめあいを緩める安全な方法</h2>
+<h2 id="加熱-きついはめあいを緩める安全な方法">3. 加熱：きついはめあいを緩める安全な方法</h2>
 <p>輪を約80 °Cまで加熱してください。触ると熱いですが、赤くもならず、煙も出ません。120 °Cを決して超えないでください。それを超えると鋼が変化し、グリースが燃え、密封軸受はシールが破裂することがあります。輪だけを加熱し、玉や保持器は加熱しないでください。軸受全体を加熱するヒーターは軸も加熱するので、そうなると何も緩みません。</p>
 <p>輪が熱くなったら速く作業してください。熱は数分で軸に広がり、機会は閉じます。加熱する前にプーラーを取り付けておき、輪が温度に達した瞬間に引き始められるようにしてください。取り外した後、軸受をきれいな表面で冷ましてください。決して水で急冷しないでください。輪が割れることがあります。<a href="https://huosidun.com.cn/ja/news-how-to-install-a-ball-bearing">玉軸受の取付方法</a>のガイドは転動体に力を通さない代替品の取付け方法を説明します。</p>
-<h2>4. 軸を壊す4つの間違い</h2>
+<h2 id="軸を壊す4つの間違い">4. 軸を壊す4つの間違い</h2>
 <p>第一に、玉を通して引くことです。転動体を通る力は軌道面にへこみを作り、そのへこみは軸受を再利用するかどうかに関わらず残ります。第二に、軸受をハンマーで叩くことです。1回の打撃が1つのへこみであり、へこんだ軌道面は故障した軸受です。第三に、トーチで加熱することです。炎は1点を数秒で数百度まで加熱し、そこの鋼を変化させ、残りを冷たいままにします。輪が割れたり変形したりします。</p>
 <p>第四に、斜めに引くことです。直角でないプーラーは軸受を軸上で傾け、軸にらせん状の傷を付け、途中で詰まらせます。傷ついた軸は新しい軸受を取り付ける前に再研削が必要であり、小さく研削された軸は異なるはめあいが必要です。取り外した後、軸を確認してください。指で軸に沿ってなぞってください。感じられる傷は修理しなければならない傷です。<a href="https://huosidun.com.cn/ja/news-bearing-storage-and-handling-guide">軸受の保管と取扱いガイド</a>に保管方法があり、棚の予備品が必要なときにまだ良好です。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="研削ライン — 不適切な取り外しで傷ついた軸は、新しい軸受を取り付ける前に再研削が必要です"></p>
-<h2>5. 取り外した後：軸とハウジングを確認する</h2>
+<h2 id="取り外した後-軸とハウジングを確認する">5. 取り外した後：軸とハウジングを確認する</h2>
 <p>取り外した軸受は2つの仕事をしました。機械を動かし、今は軸とハウジングの状態を示しています。まず古い軸受を見てください。剥離は疲労、灰色のグリースは汚染を意味します。次に軸を見てください。傷、摩耗、軸受が座っていた段差がありますか。注文する前に軸とハウジングの穴を測定してください。摩耗したはめあいは、同じ番号の新しい軸受とは異なる答えが必要だからです。</p>
 <p>新しい軸受を取り付ける前に、両方の座面を清掃してください。軸を拭き、穴を拭き、指でバリを確認してください。軸に残ったバリは、最初の1回転で新しい軸受に傷を付けます。はめあいが摩耗している場合は、お問い合わせの際にその旨をお伝えください。解決策は、異なるはめあい、スリーブ、再研削かもしれません。新しい軸受が到着する前に決める方が安いです。</p>
-<h2>6. お問い合わせと一緒に送るもの</h2>
+<h2 id="お問い合わせと一緒に送るもの">6. お問い合わせと一緒に送るもの</h2>
 <p>完全なお問い合わせは6行です。番号だけでなく文字も含めた軸受番号（開放形、シールド形、密封形）、番号が読めない場合の3つの寸法（内径、外径、幅）、数量（最小注文数量50個）、簡単な言葉での用途（機械が何をしてどこで働くか）、古い軸受がどのように外れたか（プーラー、プレス、加熱、軸に傷が付いたか）、軸とハウジングの状態（測定した寸法があれば）です。</p>
 <p>これがあれば、代替品は同じ番号で見積もられ、はめあいも同時に確認されます。<a href="https://huosidun.com.cn/ja/self-aligning-ball-bearings">自動調心玉軸受</a>は内径10–200 mm、外径30–420 mm、幅9–138 mmをカバーし、253機種あります。開放形129機種と両側密封124機種です。精度等級は標準でP0、P6とP5は受注生産、材料はGCr15高炭素クロム鋼です。正確な方法と機種はお問い合わせの際に確認します。</p>
-<h2>よくある質問</h2>
+<h2 id="よくある質問">よくある質問</h2>
 <p><strong>取り外した軸受を再利用できますか。</strong> きれいに外れた場合に限ります。玉を通して力をかけず、ハンマーで叩かなかった場合です。手で回してください。粗く感じられたり引っかかったりすれば、くず鉄です。転動体を通して力をかけて外した軸受は常にくず鉄です。</p>
 <p><strong>取り外すために軸受をどれくらい熱く加熱できますか。</strong> 輪を約80 °Cまで加熱し、120 °Cを決して超えないでください。それを超えると鋼が変化し、グリースが燃え、密封軸受はシールが破裂することがあります。輪だけを加熱し、玉や保持器は加熱しないでください。</p>
 <p><strong>小型玉軸受を取り外すのに最適な道具は何ですか。</strong> 2爪または3爪プーラーです。きつくはまった輪の後ろに掛け、まっすぐに引きます。動かない場合は、さらに力を加えるのではなく、輪に熱を加えてください。約80 °Cです。</p>
 <p><strong>なぜ玉を通して引いてはいけないのですか。</strong> 力が軌道面にへこみを作るからです。ブリネリングであり、へこみは永久的です。軸受は最初の1回転から粗く回り、軸にも傷が付くことがあります。</p>
 <p><strong>軸受を取り外すのにハンマーを使えますか。</strong> 最後の手段としてのみ、軟らかいポンチを使い、輪、保持器、玉を決して叩かないでください。ハンマーの1回の打撃は軌道面のへこみ1つです。プーラーやプレスは新しい軸より安いです。</p>
 <p><strong>代替品の軸受にはどのような情報が必要ですか。</strong> 文字を含めた軸受番号、番号が読めない場合の3つの寸法、数量（最小注文数量50個）、用途、古い軸受がどのように外れたか、軸とハウジングの状態です。</p>
-<h2>軸受の取り外しをひと目で</h2>
-<table><thead><tr><th>方法</th><th>最初の手順</th><th>その後の確認</th></tr></thead><tbody>
+<h2 id="軸受の取り外しをひと目で">軸受の取り外しをひと目で</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>最初の手順</th><th>その後の確認</th></tr></thead><tbody>
 <tr><td>プーラー</td><td>きつくはまった輪に掛ける</td><td>軸の傷</td></tr>
 <tr><td>プレス</td><td>きつくはまった輪を支える</td><td>ハウジングの穴の摩耗</td></tr>
 <tr><td>加熱</td><td>輪を約80 °Cまで加熱</td><td>輪の変色</td></tr>
 <tr><td>ハンマーと drift</td><td>他の方法が使えない場合のみ</td><td>軌道面のへこみ</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>出典：軸受（機械）、軸受とは何か、どのように働くかについての一般的な背景：https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -232,6 +249,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="記事ナビゲーション"><span class="pn-prev">&larr; <a href="/ja/news-how-to-lubricate-a-ball-bearing">前の記事: ボールベアリングの潤滑方法：グリース、オイルと再潤滑の間隔</a></span><span class="pn-next"><a href="/ja/news-how-to-install-a-ball-bearing">次の記事: ボールベアリングの取り付け方法：装着方法、工具と避けるべきミス</a> &rarr;</span><span class="pn-index"><a href="/ja/news">すべてのニュース</a> &middot; <a href="/ja/deep-groove-ball-bearings">製品を見る</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -395,5 +414,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
