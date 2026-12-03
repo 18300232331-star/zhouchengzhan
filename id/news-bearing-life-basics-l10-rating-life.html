@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Beranda</a></li><li><a href="products">Produk</a></li><li><a href="selection">Cari Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Pabrik Kami</a></li><li><a href="contact">Kontak</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Beranda</a></li><li><a href="products">Produk</a></li><li><a href="selection">Cari Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Pabrik Kami</a></li><li><a href="contact">Kontak</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Tidak ada hasil"><input type="search" placeholder="Cari produk &amp; panduan, cth: bantalan bola" data-root="" data-index="../en/assets/search-index-id.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Bahasa Indonesia ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>L10 adalah umur nominal bantalan bola: jumlah putaran di mana 90 dari 100 bantalan yang identik masih berjalan, dan 10 telah gagal karena kelelahan. Rumusnya adalah L10 = (C/P) pangkat tiga × 1.000.000 putaran, di mana C adalah peringkat beban dinamis dasar dan P adalah beban pada bantalan. Pada C/P = 1, L10 adalah 1 juta putaran; pada C/P = 2, adalah 8 juta; dan pada setengah beban, bantalan bertahan 8 kali lebih lama. Umur median — umur yang dilampaui setengah bantalan — sekitar 5 kali L10.</p>
 
-<h2>1. Apa arti L10</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Isi artikel"><p class="article-toc-title">Di halaman ini</p><ul><li><a href="#apa-arti-l10">1. Apa arti L10</a></li><li><a href="#rumusnya-dihitung-langkah-demi-langkah">2. Rumusnya, dihitung langkah demi langkah</a></li><li><a href="#l10-dalam-jam">3. L10 dalam jam</a></li><li><a href="#apa-yang-tidak-dimaksud-l10">4. Apa yang tidak dimaksud L10</a></li><li><a href="#cara-menggunakan-l10-saat-membeli">5. Cara menggunakan L10 saat membeli</a></li><li><a href="#apa-yang-dikirim-bersama-inquiry-anda">6. Apa yang dikirim bersama inquiry Anda</a></li><li><a href="#pertanyaan-yang-sering-diajukan">Pertanyaan yang sering diajukan</a></li><li><a href="#l10-sekilas">L10 sekilas</a></li></ul></nav>
+<h2 id="apa-arti-l10">1. Apa arti L10</h2>
 <p>L10 adalah janji tentang suatu kelompok, bukan tentang satu bantalan. Ambil 100 bantalan yang identik, jalankan di bawah beban yang sama, dan L10 adalah titik di mana 10 di antaranya telah gagal karena kelelahan dan 90 masih berjalan. Ini adalah umur nominal, bukan jaminan: bantalan Anda bisa gagal sebelum L10, dan bisa berjalan jauh melewatinya. Yang diberikan L10 adalah cara yang adil untuk membandingkan dua bantalan di bawah beban yang sama.</p>
 <p>Angka itu berasal dari kelelahan: bola menggelinding di lintasan yang sama jutaan kali, dan setiap lintasan memberi tekanan sedikit pada baja. Setelah cukup banyak lintasan, retakan mulai di bawah permukaan, tumbuh ke permukaan, dan serpihan baja terlepas — pengelupasan. Itulah kegagalan yang diukur L10. Ini tidak mencakup kotoran, pemasangan yang buruk, tidak ada gemuk, atau air: itu membunuh bantalan jauh sebelum L10. <a href="https://huosidun.com.cn/id/deep-groove-ball-bearings">bantalan bola alur dalam</a> kami mencakup lubang 10 hingga 400 mm, dan aturan L10 yang sama berlaku untuk setiap satunya.</p>
-<h2>2. Rumusnya, dihitung langkah demi langkah</h2>
+<h2 id="rumusnya-dihitung-langkah-demi-langkah">2. Rumusnya, dihitung langkah demi langkah</h2>
 <p>Rumusnya adalah L10 = (C/P) pangkat tiga × 1.000.000 putaran. C adalah peringkat beban dinamis dasar bantalan — angka yang menyertai model — dan P adalah beban yang benar-benar ditanggung bantalan. Bagi C dengan P, pangkatkan tiga hasilnya, dan kalikan dengan 1.000.000: itulah L10 dalam putaran. Pangkat tiga inilah yang membuat tabel begitu curam: gandakan rasionya dan umurnya naik 8 kali, karena 2 pangkat tiga adalah 8.</p>
 <p>Tabel menunjukkan 4 rasio yang paling sering ditemui pembeli: C/P 2 memberikan 8 juta putaran, 3 memberikan 27 juta, 4 memberikan 64 juta, dan 5 memberikan 125 juta. Baca sebaliknya dan pelajarannya jelas: bantalan yang menanggung setengah beban bantalan lain bertahan 8 kali lebih lama. Itulah mengapa cara termurah menuju umur bantalan yang lebih panjang sering kali adalah bantalan yang lebih besar, bukan yang lebih baik — dikonfirmasi saat inquiry.</p>
-<table><thead><tr><th>Rasio beban C/P</th><th>L10 (juta putaran)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rasio beban C/P</th><th>L10 (juta putaran)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Bantalan bola menyelaraskan diri terbuka — aturan L10 yang sama berlaku untuk setiap bantalan bola"></p>
-<h2>3. L10 dalam jam</h2>
+<h2 id="l10-dalam-jam">3. L10 dalam jam</h2>
 <p>Putaran sulit dibayangkan, jadi ubah menjadi jam: bagi dengan kecepatan. Pada 1.500 rpm, bantalan berputar 90.000 kali per jam, jadi L10 dalam jam adalah L10 dalam jutaan × 1.000.000 / 90.000. Tabel menghitungnya: pada C/P = 2, L10h adalah 89 jam; pada 3, adalah 300 jam; pada 4, 711 jam; dan pada 5, 1.389 jam. Ini adalah contoh yang dihitung pada 1.500 rpm, bukan spesifikasi untuk model apa pun.</p>
 <p>Pada 3.000 rpm jamnya menjadi setengah: sekitar 44, 150, 356 dan 694 jam untuk 4 rasio yang sama. Itulah poin yang paling sering dilewatkan pembeli — umur dalam jam bergantung pada kecepatan sama besarnya dengan pada beban, dan bantalan yang bertahan bertahun-tahun pada 1.500 rpm bisa bertahan berbulan-bulan pada 3.000 rpm. Mintalah L10h dari bantalan yang Anda beli, pada kecepatan dan beban Anda, dan jawabannya dikonfirmasi saat inquiry. Panduan kami <a href="https://huosidun.com.cn/id/news-how-to-install-a-ball-bearing">cara memasang bantalan bola</a> menjelaskan cara memasang bantalan agar mencapai umur nominalnya alih-alih gagal lebih awal.</p>
-<table><thead><tr><th>Rasio beban C/P</th><th>L10h pada 1,500 rpm (jam)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rasio beban C/P</th><th>L10h pada 1,500 rpm (jam)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. Apa yang tidak dimaksud L10</h2>
+</tbody></table></div>
+<h2 id="apa-yang-tidak-dimaksud-l10">4. Apa yang tidak dimaksud L10</h2>
 <p>L10 tidak berarti bantalan Anda akan bertahan selama itu. Ini adalah angka kelangsungan hidup 90%: 10 dari 100 gagal sebelum itu, dan bantalan median — yang di tengah — bertahan sekitar 5 kali L10. Jadi bantalan dengan L10 300 jam akan, rata-rata, berjalan jauh lebih lama dari 300 jam — jika dipasang dengan benar, diberi gemuk dengan benar, dan dijaga tetap bersih. Dan jika dipasang salah, kotor, atau kering, bisa gagal dalam hitungan hari.</p>
 <p>L10 juga tidak mengatakan apa-apa tentang kebisingan, getaran, atau panas: bantalan bisa berada dalam L10-nya dan tetap berjalan panas dan berisik karena pemasangannya salah atau gemuknya salah. Itulah mengapa panduan kami mencakup penyebab kegagalan, diagnosis kebisingan, pemeliharaan dan pelepasan di samping umur: L10 adalah titik awal, bukan keseluruhan cerita. Panduan kami <a href="https://huosidun.com.cn/id/news-how-to-read-a-bearing-number">cara membaca nomor bantalan</a> menjelaskan nomor pada ring, dan panduan kami <a href="https://huosidun.com.cn/id/news-how-to-measure-a-bearing">cara mengukur bantalan</a> mencakup 3 ukuran jika nomor tidak terbaca.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Gudang bantalan — ukuran yang sama, baja yang sama, aturan L10 yang sama"></p>
-<h2>5. Cara menggunakan L10 saat membeli</h2>
+<h2 id="cara-menggunakan-l10-saat-membeli">5. Cara menggunakan L10 saat membeli</h2>
 <p>Gunakan L10 untuk membandingkan, bukan untuk memprediksi. Jika dua bantalan cocok pada poros dan rumah yang sama, yang memiliki C lebih tinggi — peringkat beban dinamis dasar yang lebih tinggi — memiliki L10 lebih panjang pada beban yang sama, karena rasio C/P lebih tinggi. Bantalan yang lebih besar dalam seri yang sama biasanya memiliki C lebih tinggi, itulah mengapa naik satu ukuran adalah peningkatan umur termurah yang ada.</p>
 <p>Jangan membeli hanya berdasarkan L10. Periksa pemasangan, penyegelan, gemuk, dan sangkar — hal-hal yang menentukan apakah bantalan mencapai L10-nya. Bantalan dengan L10 panjang yang dipasang salah gagal sebelum bantalan dengan L10 pendek yang dipasang benar. <a href="https://huosidun.com.cn/id/self-aligning-ball-bearings">bantalan bola menyelaraskan diri</a> kami mencakup lubang 10–200 mm, diameter luar 30–420 mm dan lebar 9–138 mm, dengan 253 model — 129 terbuka dan 124 tersegel di kedua sisi.</p>
-<h2>6. Apa yang dikirim bersama inquiry Anda</h2>
+<h2 id="apa-yang-dikirim-bersama-inquiry-anda">6. Apa yang dikirim bersama inquiry Anda</h2>
 <p>Inquiry lengkap memiliki 5 baris: nomor bantalan beserta hurufnya; 3 ukuran jika nomor tidak terbaca (lubang, diameter luar, lebar); jumlah — pesanan minimum 50 buah; aplikasi, dalam kata-kata sederhana (apa yang dilakukan mesin, di mana ia bekerja, dan seberapa cepat poros berputar); dan beban, dalam kata-kata sederhana (ringan, sedang, berat, atau beban yang terukur jika Anda memilikinya).</p>
 <p>Dengan itu, L10 dari bantalan yang Anda beli dihitung pada kecepatan dan beban Anda, dan penggantinya dikutip dari nomor yang sama. Kelas presisi adalah P0 sebagai standar, dengan P6 dan P5 berdasarkan pesanan, dan bahannya adalah baja GCr15 karbon tinggi krom. <a href="https://huosidun.com.cn/id/angular-contact-ball-bearings">bantalan bola kontak sudut</a> kami dan panduan kami <a href="https://huosidun.com.cn/id/news-sealed-vs-shielded-bearings-2rs-vs-zz">bantalan tersegel vs berpelindung (2RS vs ZZ)</a> mencakup sisa jangkauan — aturan L10 sama di seluruhnya.</p>
-<h2>Pertanyaan yang sering diajukan</h2>
+<h2 id="pertanyaan-yang-sering-diajukan">Pertanyaan yang sering diajukan</h2>
 <p><strong>Apa itu umur bantalan L10?</strong> L10 adalah umur nominal: jumlah putaran di mana 90 dari 100 bantalan yang identik masih berjalan dan 10 telah gagal karena kelelahan. Ini adalah peringkat untuk suatu kelompok, bukan jaminan untuk satu bantalan.</p>
 <p><strong>Apa rumus L10?</strong> L10 = (C/P) pangkat tiga × 1.000.000 putaran, di mana C adalah peringkat beban dinamis dasar dan P adalah beban pada bantalan. Pada C/P = 2, L10 adalah 8 juta putaran; pada C/P = 5, adalah 125 juta.</p>
 <p><strong>Mengapa mengurangi beban menjadi setengah membuat bantalan bertahan 8 kali lebih lama?</strong> Karena umur mengikuti pangkat tiga rasio beban: setengah beban berarti rasio C/P berlipat ganda, dan 2 pangkat tiga adalah 8. Itulah mengapa bantalan yang lebih besar sering kali adalah cara termurah menuju umur yang lebih panjang.</p>
 <p><strong>Berapa umur median bantalan?</strong> Sekitar 5 kali L10. Setengah bantalan dalam suatu kelompok bertahan lebih lama dari itu, dan setengah gagal sebelumnya. L10 adalah titik kelangsungan hidup 90%; median adalah titik 50%.</p>
 <p><strong>Apakah L10 memberi tahu saya berapa jam bantalan saya akan bertahan?</strong> Hanya jika Anda tahu kecepatannya: bagi L10 dalam putaran dengan putaran per jam. Pada 1.500 rpm, C/P = 3 memberikan 300 jam; pada 3.000 rpm bantalan yang sama memberikan sekitar 150 jam. Mintalah L10h pada kecepatan dan beban Anda — dikonfirmasi saat inquiry.</p>
 <p><strong>Informasi apa yang Anda butuhkan untuk bantalan pengganti?</strong> Nomor bantalan beserta hurufnya, 3 ukuran jika nomor tidak terbaca, jumlah (pesanan minimum 50 buah), aplikasi dan kecepatan, dan beban dalam kata-kata sederhana.</p>
-<h2>L10 sekilas</h2>
-<table><thead><tr><th>Apa</th><th>Angka</th></tr></thead><tbody>
+<h2 id="l10-sekilas">L10 sekilas</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Apa</th><th>Angka</th></tr></thead><tbody>
 <tr><td>Umur nominal L10</td><td>1 juta putaran pada C/P = 1</td></tr>
 <tr><td>Umur median</td><td>Sekitar 5 kali L10</td></tr>
 <tr><td>Aturan umur</td><td>Berbanding terbalik dengan pangkat tiga beban</td></tr>
 <tr><td>Pertama diterbitkan</td><td>1947 (Lundberg–Palmgren)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sumber: Bantalan bola, umur dan mode kegagalan: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navigasi artikel"><span class="pn-prev">&larr; <a href="/id/news-bearing-cage-types-steel-brass-and-polyamide">Artikel sebelumnya: Jenis Sangkar Bantalan: Baja Pres, Kuningan, dan Poliamida…</a></span><span class="pn-next"><a href="/id/news-bearing-maintenance-schedule-and-inspection">Artikel berikutnya: Jadwal Perawatan dan Inspeksi Bantalan: Rutinitas Praktis</a> &rarr;</span><span class="pn-index"><a href="/id/news">Semua berita</a> &middot; <a href="/id/deep-groove-ball-bearings">Lihat produk</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

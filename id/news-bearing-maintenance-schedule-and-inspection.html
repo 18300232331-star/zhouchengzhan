@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Beranda</a></li><li><a href="products">Produk</a></li><li><a href="selection">Cari Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Pabrik Kami</a></li><li><a href="contact">Kontak</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Beranda</a></li><li><a href="products">Produk</a></li><li><a href="selection">Cari Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Pabrik Kami</a></li><li><a href="contact">Kontak</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Tidak ada hasil"><input type="search" placeholder="Cari produk &amp; panduan, cth: bantalan bola" data-root="" data-index="../en/assets/search-index-id.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Bahasa Indonesia ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Jadwal perawatan bantalan adalah 6 pemeriksaan sesuai jam: dengarkan setiap 24 jam, rasakan panas setiap 168 jam, lihat gemuk dan segel setiap 720 jam, jalankan inspeksi penuh setiap 2160 jam, dan tinjau catatan setahun sekali — 8760 jam berjalan terus-menerus. Rutinitas ini hanya butuh beberapa menit dan menemukan sebagian besar kegagalan selagi bantalan masih bisa diselamatkan. Pesanan minimum adalah 50 buah, jadi simpan cadangan di rak, bukan di pesanan.</p>
 
-<h2>1. Setiap 24 jam: dengarkan</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Isi artikel"><p class="article-toc-title">Di halaman ini</p><ul><li><a href="#setiap-24-jam-dengarkan">1. Setiap 24 jam: dengarkan</a></li><li><a href="#setiap-168-jam-rasakan-panasnya">2. Setiap 168 jam: rasakan panasnya</a></li><li><a href="#setiap-720-jam-lihat-gemuk-dan-segelnya">3. Setiap 720 jam: lihat gemuk dan segelnya</a></li><li><a href="#setiap-2160-jam-inspeksi-penuh">4. Setiap 2160 jam: inspeksi penuh</a></li><li><a href="#panas-dan-gemuk-dua-penyesuaian">5. Panas dan gemuk: dua penyesuaian</a></li><li><a href="#apa-yang-dikirim-bersama-pertanyaan-anda">6. Apa yang dikirim bersama pertanyaan Anda</a></li><li><a href="#pertanyaan-yang-sering-diajukan">Pertanyaan yang sering diajukan</a></li><li><a href="#perawatan-bantalan-sekilas">Perawatan bantalan sekilas</a></li></ul></nav>
+<h2 id="setiap-24-jam-dengarkan">1. Setiap 24 jam: dengarkan</h2>
 <p>Mendengarkan adalah pemeriksaan termurah yang ada, dan yang paling dulu menemukan kegagalan. Lewati mesin sekali sehari dan dengarkan di rumahnya apakah ada bunyi baru — gesekan, bunyi klik, decitan, dengungan, ketukan, berderak. Bunyi yang kemarin tidak ada adalah perintah kerja hari ini, bukan catatan untuk minggu depan. Anggota kru yang melewati mesin setiap hari mengenal bunyi normalnya lebih baik daripada alat ukur apa pun.</p>
 <p>Tulis bunyinya dengan kata-kata sederhana beserta tanggalnya. Catatan yang berbunyi «gesekan mulai 3 Desember» lebih berharga daripada ingatan yang berbunyi «sudah lama berisik». Jika bunyinya gesekan atau decitan, bertindak dalam 24 jam; jika hanya dengungan ringan, Anda punya sekitar 720 jam untuk merencanakan. <a href="https://huosidun.com.cn/id/deep-groove-ball-bearings">bantalan bola alur dalam</a> kami mencakup lubang 10 sampai 400 mm, jadi penggantinya biasanya nomor yang sama.</p>
-<h2>2. Setiap 168 jam: rasakan panasnya</h2>
+<h2 id="setiap-168-jam-rasakan-panasnya">2. Setiap 168 jam: rasakan panasnya</h2>
 <p>Seminggu sekali, raba rumahnya dengan punggung tangan dan bandingkan 2 sisi mesin yang sama. Bantalan yang bekerja lebih panas daripada tetangganya bermasalah — gemuk terlalu sedikit, gemuk terlalu banyak, atau beban pada satu tepi. Perbedaan yang terasa adalah perbedaan yang layak dikejar, dan menemukannya tidak tốn apa-apa.</p>
 <p>Panas juga tanda pertama bahwa gemuk menua: bantalan bekerja sedikit lebih panas setiap minggu sampai filmnya putus. Jangan tunggu asap. Jika satu bantalan jelas lebih panas daripada yang lain, periksa gemuk dan kesejajarannya minggu itu. Tabel di bawah ini adalah seluruh rutinitas — 6 pemeriksaan, 6 interval, dan tidak ada lagi yang perlu diingat.</p>
-<table><thead><tr><th>Pemeriksaan</th><th>Setiap (jam)</th><th>Apa yang dicari</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Pemeriksaan</th><th>Setiap (jam)</th><th>Apa yang dicari</th></tr></thead><tbody>
 <tr><td>Dengarkan bunyi baru</td><td>Bunyi baru apa pun, perubahan apa pun</td><td>24</td></tr>
 <tr><td>Rasakan panas rumahnya</td><td>Satu sisi lebih panas daripada sisi lain</td><td>168</td></tr>
 <tr><td>Lihat gemuknya</td><td>Gemuk abu-abu, berpasir, kering atau hitam</td><td>720</td></tr>
 <tr><td>Periksa segel dan rumahnya</td><td>Segel retak, baut longgar, kebocoran</td><td>720</td></tr>
 <tr><td>Inspeksi penuh, putar dengan tangan</td><td>Titik kasar, tersangkut, kelonggaran</td><td>2160</td></tr>
 <tr><td>Tinjauan tahunan atas catatan</td><td>Bunyi bertambah, panas meningkat</td><td>8760</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="Bantalan bola alur dalam tersegel — bantalan tersegel diperiksa, tidak pernah diberi gemuk"></p>
-<h2>3. Setiap 720 jam: lihat gemuk dan segelnya</h2>
+<h2 id="setiap-720-jam-lihat-gemuk-dan-segelnya">3. Setiap 720 jam: lihat gemuk dan segelnya</h2>
 <p>Sebulan sekali, buka rumahnya dan lihat gemuk dan segelnya. Gemuk yang baik halus dan berwarna seperti semula; gemuk abu-abu berpasir berarti kontaminasi, gemuk hitam kering berarti filmnya sudah lama putus. Periksa segel apakah retak dan baut rumah apakah longgar — segel yang retak membiarkan kotoran masuk, dan kotoran adalah pembunuh tercepat setelah kelelahan.</p>
 <p>Bantalan tersegel hanya dilihat, tidak pernah diberi gemuk: bantalan yang tersegel di kedua sisi sudah diberi gemuk seumur hidup di pabrik, dan memaksa gemuk melewati segel hanya merusaknya. Bantalan terbuka mendapat gemuk baru dalam jumlah yang terhitung — isi 1/2–2/3 ruang bebas rumah pada kecepatan rendah dan 1/3–1/2 pada kecepatan tinggi. Gemuk dipakai pada sekitar 80% bantalan gelinding, dan gemuk yang tepat beserta interval untuk bantalan tertentu dikonfirmasi saat pertanyaan.</p>
-<h2>4. Setiap 2160 jam: inspeksi penuh</h2>
+<h2 id="setiap-2160-jam-inspeksi-penuh">4. Setiap 2160 jam: inspeksi penuh</h2>
 <p>Setiap 3 bulan berjalan terus-menerus — 2160 jam — hentikan mesin dan periksa dengan benar. Putar poros dengan tangan: bantalan yang baik berputar halus dan tenang, yang rusak terasa kasar atau tersangkut pada satu titik dalam putaran. Lihat lintasannya apakah mengelupas dan gemuknya apakah berpasir. Periksa bahu poros dan lubang rumah apakah aus, karena kesesuaian yang aus membunuh penggantinya juga.</p>
 <p>Ini juga saatnya memeriksa angka-angkanya: nomor bantalan beserta hurufnya, dan 3 ukuran jika nomornya tidak terbaca — lubang, diameter luar, lebar. Panduan <a href="https://huosidun.com.cn/id/news-how-to-measure-a-bearing">cara mengukur bantalan</a> kami menunjukkan cara mengukur sampel. 5 ukuran di bawah ini mencakup sebagian besar pengganti, jadi cadangan di rak biasanya salah satu dari ini.</p>
-<table><thead><tr><th>Bantalan</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Bantalan</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Gudang — suku cadang yang disimpan kering dalam kemasan aslinya tetap baik sampai dibutuhkan"></p>
-<h2>5. Panas dan gemuk: dua penyesuaian</h2>
+<h2 id="panas-dan-gemuk-dua-penyesuaian">5. Panas dan gemuk: dua penyesuaian</h2>
 <p>Dua kondisi menggerakkan setiap interval dalam tabel. Panas dulu: di atas 70 °C, kurangi separuh interval pengisian ulang untuk setiap kenaikan 15 °C — bantalan pada 85 °C butuh gemuk dua kali lebih sering daripada bantalan yang sama pada 70 °C. Segel kedua: bantalan berpelindung atau segel luar yang baik mempertahankan interval pada 0,8 dari dasar, bantalan terbuka dengan segel sedang pada 0,5, dan bantalan terbuka dengan segel buruk pada 0,3. Poros vertikal mengurangi separuh interval lagi.</p>
 <p>Sesuaikan gemuk dengan suhunya juga: gemuk serbaguna, berbasis minyak mineral, mencakup -10 sampai 110 °C, sedangkan gemuk suhu lebar, berbasis minyak sintetis, mencakup -40 sampai 130 °C. Setelah pelumasan, jalankan mesin 10 sampai 30 menit agar gemuk berlebih keluar, lalu pasang kembali sumbat pembuangan. Panduan <a href="https://huosidun.com.cn/id/news-sealed-vs-shielded-bearings-2rs-vs-zz">bantalan tersegel vs berpelindung (2RS vs ZZ)</a> kami menjelaskan penyegelan mana yang cocok untuk tempat mana.</p>
-<h2>6. Apa yang dikirim bersama pertanyaan Anda</h2>
+<h2 id="apa-yang-dikirim-bersama-pertanyaan-anda">6. Apa yang dikirim bersama pertanyaan Anda</h2>
 <p>Pertanyaan yang lengkap memiliki 6 baris: nomor bantalan beserta hurufnya — terbuka, berpelindung, atau tersegel — bukan nomor saja; 3 ukuran jika nomornya tidak terbaca (lubang, diameter luar, lebar); jumlah — pesanan minimum 50 buah; aplikasinya, dengan kata-kata sederhana (apa yang dilakukan mesin dan di mana ia bekerja); catatan perawatan, secara singkat (bunyi apa, panas apa, gemuknya seperti apa, dan kapan); dan kondisi kerja — suhu, jam per hari, dan apakah tempatnya bersih, berdebu, atau basah.</p>
 <p>Dengan itu, penyebabnya biasanya jelas dalam sekali lihat, dan penggantinya ditawarkan dengan nomor yang sama. <a href="https://huosidun.com.cn/id/self-aligning-ball-bearings">bantalan bola menyelaraskan diri</a> kami mencakup lubang 10–200 mm, diameter luar 30–420 mm, dan lebar 9–138 mm, dengan 253 model — 129 terbuka dan 124 tersegel di kedua sisi. Kelas presisi adalah P0 sebagai standar, dengan P6 dan P5 berdasarkan pesanan, dan bahannya baja GCr15 karbon tinggi dan kromium. Gemuk yang tepat, interval, dan model dikonfirmasi saat pertanyaan.</p>
-<h2>Pertanyaan yang sering diajukan</h2>
+<h2 id="pertanyaan-yang-sering-diajukan">Pertanyaan yang sering diajukan</h2>
 <p><strong>Seberapa sering saya harus memeriksa bantalan bola?</strong> Dengarkan setiap 24 jam, rasakan panas setiap 168 jam, lihat gemuk dan segel setiap 720 jam, dan jalankan inspeksi penuh setiap 2160 jam. Tinjau catatan setahun sekali — 8760 jam berjalan terus-menerus.</p>
 <p><strong>Apa arti gemuk abu-abu?</strong> Gemuk abu-abu berpasir berarti kontaminasi: kotoran atau air masuk. Periksa segel dan rumahnya, dan pasang bantalan tersegel lain kali jika tempatnya berdebu atau basah.</p>
 <p><strong>Bisakah saya memberi gemuk pada bantalan tersegel?</strong> Tidak. Bantalan yang tersegel di kedua sisi sudah diberi gemuk seumur hidup di pabrik. Periksalah seperti bantalan lainnya, tetapi jangan memaksa gemuk melewati segel — gantilah di akhir umurnya.</p>
 <p><strong>Seberapa sering saya harus melumasi ulang bantalan terbuka?</strong> Tergantung suhu dan penyegelan. Di atas 70 °C, kurangi separuh interval untuk setiap kenaikan 15 °C; bantalan berpelindung mempertahankan 0,8 dari interval dasar, bantalan terbuka dengan segel buruk hanya 0,3. Interval pasti untuk bantalan tertentu dikonfirmasi saat pertanyaan.</p>
 <p><strong>Suhu gemuk berapa yang saya butuhkan?</strong> Gemuk serbaguna, berbasis minyak mineral, mencakup -10 sampai 110 °C; gemuk suhu lebar, berbasis minyak sintetis, mencakup -40 sampai 130 °C. Sesuaikan gemuk dengan suhu terpanas yang dicapai bantalan.</p>
 <p><strong>Informasi apa yang Anda butuhkan untuk bantalan pengganti?</strong> Nomor bantalan beserta hurufnya, 3 ukuran jika nomornya tidak terbaca, jumlah (pesanan minimum 50 buah), aplikasi, dan catatan perawatan secara singkat — bunyi, panas, gemuk, dan kapan mulai.</p>
-<h2>Perawatan bantalan sekilas</h2>
-<table><thead><tr><th>Tugas</th><th>Setiap</th><th>Alat</th></tr></thead><tbody>
+<h2 id="perawatan-bantalan-sekilas">Perawatan bantalan sekilas</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Tugas</th><th>Setiap</th><th>Alat</th></tr></thead><tbody>
 <tr><td>Mendengarkan</td><td>24 jam</td><td>Telinga</td></tr>
 <tr><td>Merasakan panas</td><td>168 jam</td><td>Punggung tangan</td></tr>
 <tr><td>Memeriksa gemuk</td><td>720 jam</td><td>Mata</td></tr>
 <tr><td>Memeriksa segel</td><td>720 jam</td><td>Mata dan kunci</td></tr>
 <tr><td>Inspeksi penuh</td><td>2160 jam</td><td>Tangan dan catatan</td></tr>
 <tr><td>Tinjauan tahunan</td><td>8760 jam</td><td>Catatan</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sumber: Bantalan (mekanis), latar belakang umum tentang apa itu bantalan dan cara kerjanya: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navigasi artikel"><span class="pn-prev">&larr; <a href="/id/news-bearing-life-basics-l10-rating-life">Artikel sebelumnya: Dasar-Dasar Umur Bantalan: Arti Umur Nominal L10</a></span><span class="pn-next"><a href="/id/news-bearing-material-gcr15-steel-explained">Artikel berikutnya: Baja Bantalan GCr15 Dijelaskan: Komposisi, Kekerasan, dan…</a> &rarr;</span><span class="pn-index"><a href="/id/news">Semua berita</a> &middot; <a href="/id/deep-groove-ball-bearings">Lihat produk</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
