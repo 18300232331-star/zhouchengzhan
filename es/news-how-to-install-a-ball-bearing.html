@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sin resultados"><input type="search" placeholder="Buscar productos y guías, p. ej.: rodamientos de bolas" data-root="" data-index="../en/assets/search-index-es.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Español ▾</button>
@@ -141,44 +141,61 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Un rodamiento de bolas se instala presionando o calentando el aro interior sobre el eje, nunca golpeando el aro exterior ni a través de las bolas. Los rodamientos pequeños de hasta unos 60 mm de agujero suelen montarse en frío con una herramienta de montaje, los grandes se montan en caliente con un calentador de inducción, y la temperatura de trabajo es de 90–110 °C con 120 °C como límite máximo. El pedido mínimo es de 50 piezas.</p>
 
-<h2>1. Antes de empezar: prepare el eje, el alojamiento y el rodamiento</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Contenido del artículo"><p class="article-toc-title">En esta página</p><ul><li><a href="#antes-de-empezar-prepare-el-eje-el-alojamiento-y-el-rodamiento">1. Antes de empezar: prepare el eje, el alojamiento y el rodamiento</a></li><li><a href="#métodos-de-montaje-según-el-diámetro-del-agujero">2. Métodos de montaje según el diámetro del agujero</a></li><li><a href="#cómo-calentar-un-rodamiento-de-la-forma-correcta">3. Cómo calentar un rodamiento de la forma correcta</a></li><li><a href="#montaje-de-un-agujero-cónico-con-manguito-adaptador">4. Montaje de un agujero cónico con manguito adaptador</a></li><li><a href="#errores-que-dañan-un-rodamiento-nuevo">5. Errores que dañan un rodamiento nuevo</a></li><li><a href="#qué-enviar-con-su-consulta">6. Qué enviar con su consulta</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#prensado-en-frío-calentador-de-inducción-o-baño-de-aceite-de-un-vistazo">Prensado en frío, calentador de inducción o baño de aceite de un vistazo</a></li></ul></nav>
+<h2 id="antes-de-empezar-prepare-el-eje-el-alojamiento-y-el-rodamiento">1. Antes de empezar: prepare el eje, el alojamiento y el rodamiento</h2>
 <p>Un rodamiento nuevo falla pronto cuando entra suciedad, una rebaba o un eje dañado debajo de él, así que la preparación va primero. Limpie el eje y el alojamiento, elimine rebabas y grasa vieja, y revise el hombro del eje contra el que se apoyará el rodamiento: un hombro dañado inclina el aro y el rodamiento gira de forma desigual. Mantenga el rodamiento en su embalaje hasta el momento del montaje y manipúlelo con las manos limpias y secas; una huella dactilar basta para que empiece el óxido en una superficie de acero desnuda.</p>
 <p>Compruebe el número del rodamiento antes de montarlo. Nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-read-a-bearing-number">cómo leer el número de un rodamiento</a> explica el sistema de numeración, y nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-measure-a-bearing">cómo medir un rodamiento</a> muestra cómo medir una muestra cuando el número está desgastado. Las tres medidas — agujero, diámetro exterior y ancho — deciden qué método de montaje conviene: un 1205 mide 25 por 52 por 15 mm y se monta en frío, mientras que un rodamiento de más de 120 mm de agujero se monta en caliente. Si el agujero no coincide con el eje, deténgase: forzar un tamaño equivocado es la forma más común de arruinar un rodamiento nuevo antes de que la máquina funcione.</p>
-<h2>2. Métodos de montaje según el diámetro del agujero</h2>
+<h2 id="métodos-de-montaje-según-el-diámetro-del-agujero">2. Métodos de montaje según el diámetro del agujero</h2>
 <p>La regla es sencilla: la fuerza debe pasar por el aro que se está montando, y solo por ese aro. Cuando el rodamiento se desliza sobre un eje, presione el aro interior. Cuando se presiona dentro de un alojamiento, presione el aro exterior. La fuerza que pasa por las bolas marca las pistas de rodadura — el daño se llama brinelling — y el rodamiento gira con aspereza desde la primera vuelta. La tabla siguiente recoge la práctica general según el diámetro del agujero:</p>
-<table><thead><tr><th>Agujero d</th><th>Método de montaje</th><th>Temperatura de calentamiento</th><th>No superar</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Agujero d</th><th>Método de montaje</th><th>Temperatura de calentamiento</th><th>No superar</th></tr></thead><tbody>
 <tr><td>10–60 mm</td><td>Prensado en frío con herramienta de montaje</td><td>Sin calentamiento</td><td>—</td></tr>
 <tr><td>60–120 mm</td><td>Calentador de inducción o baño de aceite</td><td>90–100 °C</td><td>120 °C</td></tr>
 <tr><td>Más de 120 mm</td><td>Calentador de inducción</td><td>100–110 °C</td><td>120 °C</td></tr>
 <tr><td>Sellado o engrasado, cualquier agujero</td><td>Prensado en frío, o solo calentamiento suave</td><td>80 °C</td><td>80 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Los rodamientos pequeños de hasta unos 60 mm de agujero se montan en frío: una herramienta de montaje con un casquillo que toca solo el aro interior, accionada con una prensa o golpeada de forma uniforme con un martillo blando sobre la herramienta, nunca sobre el propio rodamiento. A partir de unos 60 mm de agujero, el calentamiento es el método normal: el aro interior se dilata, se desliza sobre el eje sin fuerza y lo agarra al enfriarse. Un rodamiento calentado a 90–100 °C en un taller a unos 20 °C está unos 70–80 °C por encima del eje, dilatación suficiente para la mayoría de los ajustes. Los rodamientos sellados o engrasados son la excepción: el calor degrada la grasa y los sellos, así que se quedan en 80 °C como máximo, y el montaje en frío es la opción más segura para ellos. Nuestros <a href="https://huosidun.com.cn/es/deep-groove-ball-bearings">rodamientos de bolas de ranura profunda</a> cubren agujeros de 10 a 400 mm, y nuestra <a href="https://huosidun.com.cn/es/news-deep-groove-ball-bearing-6200-series-sizes">tabla de medidas de la serie 6200</a> y nuestra <a href="https://huosidun.com.cn/es/news-deep-groove-ball-bearing-6000-series-sizes">tabla de medidas de la serie 6000</a> enumeran las medidas para que vea en qué rango cae su rodamiento.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="Rodamiento de bolas de ranura profunda con blindaje — los tamaños pequeños se montan en frío con una herramienta de montaje, los grandes en caliente"></p>
-<h2>3. Cómo calentar un rodamiento de la forma correcta</h2>
+<h2 id="cómo-calentar-un-rodamiento-de-la-forma-correcta">3. Cómo calentar un rodamiento de la forma correcta</h2>
 <p>Un calentador de inducción es la mejor herramienta para el montaje en caliente: calienta los aros de forma uniforme, mantiene una temperatura fijada con una sonda en el aro interior y se detiene solo al llegar al objetivo. Coloque la sonda en el aro interior, fije el objetivo de la tabla anterior y monte el rodamiento de inmediato mientras está caliente: un rodamiento que se enfría en el banco antes del montaje es un rodamiento que habrá que calentar dos veces. Desmagnetice el rodamiento después de calentarlo si el calentador lo pide.</p>
 <p>Un baño de aceite y un horno también funcionan, pero son más lentos — un baño de aceite tarda 20–40 minutos y un horno 30–60 minutos — y el aceite debe estar limpio, o la suciedad entra directamente en el rodamiento. Nunca caliente un rodamiento sellado o engrasado en un baño de aceite. Nunca use una llama abierta: una llama calienta un punto muy por encima de 120 °C mientras el resto sigue frío, y el aro cambia de forma. Nunca caliente ningún rodamiento por encima de 120 °C: por encima de ese límite el acero corre el riesgo de cambiar de dimensiones, y la grasa de un rodamiento prellenado se daña mucho antes. Deje que el rodamiento montado se enfríe de forma natural; no lo enfríe con agua ni con aire frío.</p>
-<h2>4. Montaje de un agujero cónico con manguito adaptador</h2>
+<h2 id="montaje-de-un-agujero-cónico-con-manguito-adaptador">4. Montaje de un agujero cónico con manguito adaptador</h2>
 <p>Algunos rodamientos tienen agujero cónico — el tipo K, conicidad 1:12 — y se montan en un eje liso con un manguito adaptador en lugar de deslizarse directamente sobre un eje escalonado. El manguito va primero sobre el eje, el rodamiento se desliza sobre el manguito y una tuerca de fijación empuja el rodamiento por el cono hasta que el agujero agarra el manguito. Nuestra categoría de <a href="https://huosidun.com.cn/es/self-aligning-ball-bearings">rodamientos de bolas autoalineantes</a> enumera 253 modelos — 129 abiertos y 124 sellados por ambos lados — con agujero de 10 a 200 mm, diámetro exterior de 30 a 420 mm y ancho de 9 a 138 mm, incluidos los tipos K de agujero cónico. Los tipos K convienen para ejes largos donde un eje escalonado es difícil de fabricar, y el mismo tamaño existe con agujero recto — un 1205K mide 25 por 52 por 15 mm, igual que un 1205 — así que envíe las letras con el número, porque son dos piezas distintas. La clase de precisión es P0 como estándar, con P6 y P5 bajo pedido, y el material es acero al cromo de alto carbono GCr15.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Rodamiento de bolas autoalineante abierto — los tipos de agujero cónico se montan en un eje liso con un manguito adaptador"></p>
-<h2>5. Errores que dañan un rodamiento nuevo</h2>
+<h2 id="errores-que-dañan-un-rodamiento-nuevo">5. Errores que dañan un rodamiento nuevo</h2>
 <p>La mayoría de los rodamientos que fallan en las primeras semanas se dañaron durante el montaje, no en servicio. Los cinco errores que debe evitar:</p>
 <ul><li><strong>Golpear el rodamiento directamente con un martillo.</strong> Un golpe de martillo en el aro exterior o en las bolas marca las pistas. Use una herramienta de montaje y presione solo el aro que se está montando.</li><li><strong>Presionar a través de las bolas.</strong> Empujar el aro exterior para ajustar el aro interior — o al revés — hace pasar toda la fuerza por las bolas. Apoye el aro que se está montando y presione solo ese aro.</li><li><strong>Calentar con llama, o por encima de 120 °C.</strong> Una llama sobrecalienta un punto; por encima de 120 °C el acero corre el riesgo de cambiar de dimensiones. Use un calentador de inducción con sonda y tome 120 °C como límite.</li><li><strong>Montar un rodamiento sucio o dañado.</strong> La suciedad, una rebaba en el eje o un hombro dañado inclinan el aro. Limpie todo primero y revise el hombro.</li><li><strong>Calentar un rodamiento sellado como si fuera abierto.</strong> Los rodamientos sellados y engrasados se quedan en 80 °C como máximo. Caliéntelos como un rodamiento abierto y la grasa y los sellos se dañan antes de que la máquina funcione.</li></ul>
 <p>Un rodamiento montado de forma incorrecta a menudo parece estar bien y falla semanas después, cuando la máquina ya está en servicio. Si el rodamiento no se desliza con una fuerza ligera y uniforme, deténgase y compruebe las medidas: forzarlo oculta el problema real.</p>
-<h2>6. Qué enviar con su consulta</h2>
+<h2 id="qué-enviar-con-su-consulta">6. Qué enviar con su consulta</h2>
 <p>Una consulta completa tiene cinco líneas: el número del rodamiento con las letras — abierto, K o sellado — no solo el número; las tres medidas si el número no se lee (agujero, diámetro exterior, ancho); la cantidad — pedido mínimo de 50 piezas; la aplicación, en palabras sencillas (máquina textil, transportador, ventilador, máquina agrícola, qué hace la máquina y dónde trabaja); y si el rodamiento es un repuesto, en cuyo caso una muestra o una fotografía del número del rodamiento viejo resuelve la identificación, incluidas las letras. El método de montaje, los límites de calentamiento, las cargas, las velocidades, los juegos y las tolerancias no están en este artículo: varían según el diseño y la clase de precisión y se confirman según el modelo. Para un <a href="https://huosidun.com.cn/es/distributor">distribuidor</a> que pide para reventa, enumere las medidas que pide el mercado local y las herramientas de montaje que los clientes ya usan, para que el modelo correcto se envíe con el pedido.</p>
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <p><strong>¿Puedo golpear un rodamiento de bolas sobre un eje con un martillo?</strong> No. Un golpe de martillo en el rodamiento marca las pistas. Use una herramienta de montaje que presione solo el aro interior, o caliente el rodamiento para que se deslice sin fuerza. Si debe golpear, golpee la herramienta de montaje de forma uniforme, nunca el propio rodamiento.</p>
 <p><strong>¿A qué temperatura debo calentar un rodamiento para instalarlo?</strong> La temperatura de trabajo es de 90–110 °C, según el diámetro del agujero: 90–100 °C para agujero de 60–120 mm y 100–110 °C para agujero de más de 120 mm. Nunca caliente por encima de 120 °C. Los rodamientos sellados o engrasados se quedan en 80 °C como máximo.</p>
 <p><strong>¿Puedo calentar un rodamiento sellado?</strong> Solo con suavidad, y solo hasta 80 °C como máximo: el calor degrada la grasa y los sellos. El montaje en frío con una herramienta de montaje es la opción más segura para un rodamiento sellado, y nunca lo caliente en un baño de aceite.</p>
 <p><strong>¿Qué herramientas necesito para instalar un rodamiento de bolas?</strong> Una herramienta de montaje con un casquillo que toque solo el aro que se está montando, y una prensa o un martillo blando para rodamientos pequeños. Para rodamientos más grandes, un calentador de inducción con una sonda de temperatura en el aro interior. Completan el equipo un paño limpio, una herramienta para quitar rebabas y un termómetro.</p>
 <p><strong>¿Cómo monto un rodamiento de agujero cónico?</strong> Un tipo K de agujero cónico, conicidad 1:12, se monta en un eje liso con un manguito adaptador. El manguito va primero sobre el eje, el rodamiento se desliza sobre el manguito y una tuerca de fijación lo empuja por el cono hasta que el agujero agarra. Envíe la letra K con el número al pedir.</p>
 <p><strong>¿Cuál es el pedido mínimo?</strong> 50 piezas. Los pedidos de muestra empiezan en 50 piezas, y los rodamientos no estándar se fabrican según plano o muestra, con precio, plazo de entrega y condiciones de pago confirmados por escrito primero.</p>
-<h2>Prensado en frío, calentador de inducción o baño de aceite de un vistazo</h2>
-<table><thead><tr><th>Método</th><th>Mejor para</th><th>Calentamiento</th><th>Riesgo principal</th></tr></thead><tbody>
+<h2 id="prensado-en-frío-calentador-de-inducción-o-baño-de-aceite-de-un-vistazo">Prensado en frío, calentador de inducción o baño de aceite de un vistazo</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Mejor para</th><th>Calentamiento</th><th>Riesgo principal</th></tr></thead><tbody>
 <tr><td>Prensado en frío</td><td>Agujero de hasta 60 mm</td><td>Ninguno</td><td>La fuerza a través de las bolas marca las pistas</td></tr>
 <tr><td>Calentador de inducción</td><td>Agujero de 60–120 mm y de más de 120 mm</td><td>90–110 °C</td><td>Sobrecalentamiento por encima de 120 °C</td></tr>
 <tr><td>Baño de aceite</td><td>Agujero de 60–120 mm</td><td>90–100 °C</td><td>Contaminación del aceite y riesgo de incendio</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -223,6 +240,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegación del artículo"><span class="pn-prev">&larr; <a href="/es/news-how-to-remove-a-ball-bearing">Artículo anterior: Cómo desmontar un rodamiento de bolas sin dañar el eje ni…</a></span><span class="pn-next"><a href="/es/news-self-aligning-ball-bearing-sizes">Artículo siguiente: Medidas de Rodamientos de Bolas Autoalineantes: Tabla de la…</a> &rarr;</span><span class="pn-index"><a href="/es/news">Todas las noticias</a> &middot; <a href="/es/deep-groove-ball-bearings">Ver productos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -386,5 +405,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

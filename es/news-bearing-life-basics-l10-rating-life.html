@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sin resultados"><input type="search" placeholder="Buscar productos y guías, p. ej.: rodamientos de bolas" data-root="" data-index="../en/assets/search-index-es.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Español ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>La L10 es la vida nominal de un rodamiento de bolas: el número de revoluciones en el que 90 de cada 100 rodamientos idénticos siguen funcionando, y 10 han fallado por fatiga. La fórmula es L10 = (C/P) al cubo × 1,000,000 de revoluciones, donde C es la capacidad de carga dinámica básica y P es la carga sobre el rodamiento. Con C/P = 1, la L10 es 1 millón de revoluciones; con C/P = 2, es 8 millones; y a la mitad de carga, un rodamiento dura 8 veces más. La vida mediana — la vida que supera la mitad de los rodamientos — es unas 5 veces la L10.</p>
 
-<h2>1. Qué significa la L10</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Contenido del artículo"><p class="article-toc-title">En esta página</p><ul><li><a href="#qué-significa-la-l10">1. Qué significa la L10</a></li><li><a href="#la-fórmula-paso-a-paso">2. La fórmula, paso a paso</a></li><li><a href="#la-l10-en-horas">3. La L10 en horas</a></li><li><a href="#qué-no-significa-la-l10">4. Qué no significa la L10</a></li><li><a href="#cómo-usar-la-l10-al-comprar">5. Cómo usar la L10 al comprar</a></li><li><a href="#qué-enviar-con-su-consulta">6. Qué enviar con su consulta</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#la-l10-de-un-vistazo">La L10 de un vistazo</a></li></ul></nav>
+<h2 id="qué-significa-la-l10">1. Qué significa la L10</h2>
 <p>La L10 es una promesa sobre un grupo, no sobre un rodamiento. Tome 100 rodamientos idénticos, hágalos girar con la misma carga, y la L10 es el punto en el que 10 de ellos han fallado por fatiga y 90 siguen funcionando. Es una vida nominal, no una garantía: su rodamiento puede fallar antes de la L10, y puede funcionar mucho más allá de ella. Lo que le da la L10 es una forma justa de comparar dos rodamientos con la misma carga.</p>
 <p>El número viene de la fatiga: las bolas ruedan sobre la misma pista millones de veces, y cada pasada tensiona el acero un poco. Tras suficientes pasadas, una grieta empieza bajo la superficie, crece hasta la superficie, y una escama de acero se desprende — el descascarillado. Ese es el fallo que mide la L10. No cubre la suciedad, el mal montaje, la falta de grasa ni el agua: eso mata un rodamiento mucho antes de la L10. Nuestros <a href="https://huosidun.com.cn/es/deep-groove-ball-bearings">rodamientos rígidos de bolas</a> cubren agujeros de 10 a 400 mm, y la misma regla L10 se aplica a cada uno de ellos.</p>
-<h2>2. La fórmula, paso a paso</h2>
+<h2 id="la-fórmula-paso-a-paso">2. La fórmula, paso a paso</h2>
 <p>La fórmula es L10 = (C/P) al cubo × 1,000,000 de revoluciones. C es la capacidad de carga dinámica básica del rodamiento — un número que viene con el modelo — y P es la carga que el rodamiento soporta de verdad. Divida C entre P, eleve el resultado al cubo y multiplique por 1,000,000: esa es la L10 en revoluciones. El cubo es lo que hace la tabla tan empinada: doble la relación y la vida sube 8 veces, porque 2 al cubo es 8.</p>
 <p>La tabla muestra las 4 relaciones que un comprador encuentra más: C/P de 2 da 8 millones de revoluciones, 3 da 27 millones, 4 da 64 millones, y 5 da 125 millones. Léala al revés y la lección es clara: un rodamiento que lleva la mitad de carga que otro dura 8 veces más. Por eso la forma más barata de lograr una vida más larga es a menudo un rodamiento más grande, no uno mejor — confirmado a la consulta.</p>
-<table><thead><tr><th>Relación de carga C/P</th><th>L10 (millones de revoluciones)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Relación de carga C/P</th><th>L10 (millones de revoluciones)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Rodamiento de bolas autoalineante abierto: la misma regla L10 se aplica a cada rodamiento de bolas"></p>
-<h2>3. La L10 en horas</h2>
+<h2 id="la-l10-en-horas">3. La L10 en horas</h2>
 <p>Las revoluciones son difíciles de imaginar, así que conviértalas en horas: divida entre la velocidad. A 1,500 rpm, un rodamiento gira 90,000 veces por hora, así que la L10 en horas es la L10 en millones × 1,000,000 / 90,000. La tabla lo calcula: con C/P = 2, la L10h es de 89 horas; con 3, es de 300 horas; con 4, de 711 horas; y con 5, de 1,389 horas. Son ejemplos calculados a 1,500 rpm, no especificaciones de ningún modelo.</p>
 <p>A 3,000 rpm las horas se reducen a la mitad: unas 44, 150, 356 y 694 horas para las mismas 4 relaciones. Ese es el punto que la mayoría de los compradores pasan por alto: la vida en horas depende de la velocidad tanto como de la carga, y un rodamiento que dura años a 1,500 rpm puede durar meses a 3,000 rpm. Pida la L10h del rodamiento que compra, a su velocidad y su carga, y la respuesta se confirma a la consulta. Nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-install-a-ball-bearing">cómo instalar un rodamiento de bolas</a> explica cómo montar un rodamiento para que alcance su vida nominal en lugar de fallar antes.</p>
-<table><thead><tr><th>Relación de carga C/P</th><th>L10h a 1,500 rpm (horas)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Relación de carga C/P</th><th>L10h a 1,500 rpm (horas)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. Qué no significa la L10</h2>
+</tbody></table></div>
+<h2 id="qué-no-significa-la-l10">4. Qué no significa la L10</h2>
 <p>La L10 no significa que su rodamiento durará tanto. Es una cifra de supervivencia del 90 %: 10 de cada 100 fallan antes de ella, y el rodamiento mediano — el del medio — dura unas 5 veces la L10. Así que un rodamiento con una L10 de 300 horas durará, en promedio, mucho más de 300 horas — si se monta bien, se engrasa bien y se mantiene limpio. Y si se monta mal, sucio o seco, puede fallar en días.</p>
 <p>La L10 tampoco dice nada sobre el ruido, la vibración ni el calor: un rodamiento puede estar dentro de su L10 y aun así funcionar caliente y ruidoso porque el montaje es incorrecto o la grasa es incorrecta. Por eso nuestras guías cubren las causas de falla, el diagnóstico de ruido, el mantenimiento y la extracción junto con la vida: la L10 es el punto de partida, no toda la historia. Nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-read-a-bearing-number">cómo leer el número de un rodamiento</a> explica el número del anillo, y nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-measure-a-bearing">cómo medir un rodamiento</a> cubre las 3 medidas si el número no se lee.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Almacén de rodamientos: la misma medida, el mismo acero, la misma regla L10"></p>
-<h2>5. Cómo usar la L10 al comprar</h2>
+<h2 id="cómo-usar-la-l10-al-comprar">5. Cómo usar la L10 al comprar</h2>
 <p>Use la L10 para comparar, no para predecir. Si dos rodamientos encajan en el mismo eje y el mismo alojamiento, el que tiene la C más alta — la capacidad de carga dinámica básica más alta — tiene la L10 más larga con la misma carga, porque la relación C/P es más alta. Un rodamiento más grande de la misma serie suele tener la C más alta, por eso subir una medida es la mejora de vida más barata que hay.</p>
 <p>No compre solo por la L10. Revise el montaje, el sellado, la grasa y la jaula — las cosas que deciden si el rodamiento alcanza su L10 siquiera. Un rodamiento con una L10 larga que se monta mal falla antes que un rodamiento con una L10 corta que se monta bien. Nuestros <a href="https://huosidun.com.cn/es/self-aligning-ball-bearings">rodamientos autoalineables de bolas</a> cubren agujero de 10–200 mm, diámetro exterior de 30–420 mm y ancho de 9–138 mm, con 253 modelos: 129 abiertos y 124 sellados por ambos lados.</p>
-<h2>6. Qué enviar con su consulta</h2>
+<h2 id="qué-enviar-con-su-consulta">6. Qué enviar con su consulta</h2>
 <p>Una consulta completa tiene 5 líneas: el número del rodamiento con sus letras; las 3 medidas si el número no se lee (agujero, diámetro exterior, ancho); la cantidad — pedido mínimo de 50 piezas; la aplicación, en palabras llanas (qué hace la máquina, dónde trabaja y a qué velocidad gira el eje); y la carga, en palabras llanas (ligera, media, pesada, o la carga medida si la tiene).</p>
 <p>Con eso, la L10 del rodamiento que compra se calcula a su velocidad y su carga, y el reemplazo se cotiza con el mismo número. La clase de precisión es P0 como estándar, con P6 y P5 a pedido, y el material es acero GCr15 de alto carbono y cromo. Nuestros <a href="https://huosidun.com.cn/es/angular-contact-ball-bearings">rodamientos de bolas de contacto angular</a> y nuestra guía <a href="https://huosidun.com.cn/es/news-sealed-vs-shielded-bearings-2rs-vs-zz">rodamientos sellados frente a blindados (2RS frente a ZZ)</a> cubren el resto de la gama: la regla L10 es la misma en toda ella.</p>
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <p><strong>¿Qué es la vida L10 de un rodamiento?</strong> La L10 es la vida nominal: el número de revoluciones en el que 90 de cada 100 rodamientos idénticos siguen funcionando y 10 han fallado por fatiga. Es una clasificación para un grupo, no una garantía para un rodamiento.</p>
 <p><strong>¿Cuál es la fórmula de la L10?</strong> L10 = (C/P) al cubo × 1,000,000 de revoluciones, donde C es la capacidad de carga dinámica básica y P es la carga sobre el rodamiento. Con C/P = 2, la L10 es de 8 millones de revoluciones; con C/P = 5, es de 125 millones.</p>
 <p><strong>¿Por qué reducir la carga a la mitad hace que un rodamiento dure 8 veces más?</strong> Porque la vida sigue el cubo de la relación de carga: la mitad de carga significa que la relación C/P se duplica, y 2 al cubo es 8. Por eso un rodamiento más grande es a menudo la forma más barata de lograr una vida más larga.</p>
 <p><strong>¿Cuál es la vida mediana de un rodamiento?</strong> Unas 5 veces la L10. La mitad de los rodamientos de un grupo dura más que eso, y la mitad falla antes. La L10 es el punto de supervivencia del 90 %; la mediana es el punto del 50 %.</p>
 <p><strong>¿Me dice la L10 cuántas horas durará mi rodamiento?</strong> Solo si conoce la velocidad: divida la L10 en revoluciones entre las revoluciones por hora. A 1,500 rpm, C/P = 3 da 300 horas; a 3,000 rpm el mismo rodamiento da unas 150 horas. Pida la L10h a su velocidad y carga — confirmada a la consulta.</p>
 <p><strong>¿Qué información necesitan para un rodamiento de reemplazo?</strong> El número del rodamiento con sus letras, las 3 medidas si el número no se lee, la cantidad (pedido mínimo de 50 piezas), la aplicación y la velocidad, y la carga en palabras llanas.</p>
-<h2>La L10 de un vistazo</h2>
-<table><thead><tr><th>Qué</th><th>Cifra</th></tr></thead><tbody>
+<h2 id="la-l10-de-un-vistazo">La L10 de un vistazo</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Qué</th><th>Cifra</th></tr></thead><tbody>
 <tr><td>Vida nominal L10</td><td>1 millón de revoluciones con C/P = 1</td></tr>
 <tr><td>Vida mediana</td><td>Unas 5 veces L10</td></tr>
 <tr><td>Regla de vida</td><td>Inversamente proporcional al cubo de la carga</td></tr>
 <tr><td>Publicada por primera vez</td><td>1947 (Lundberg–Palmgren)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fuentes: Rodamiento de bolas, vida y modos de falla: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegación del artículo"><span class="pn-prev">&larr; <a href="/es/news-bearing-cage-types-steel-brass-and-polyamide">Artículo anterior: Tipos de jaulas de rodamientos: acero prensado, latón y…</a></span><span class="pn-next"><a href="/es/news-bearing-maintenance-schedule-and-inspection">Artículo siguiente: Programa de mantenimiento e inspección de rodamientos: una…</a> &rarr;</span><span class="pn-index"><a href="/es/news">Todas las noticias</a> &middot; <a href="/es/deep-groove-ball-bearings">Ver productos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Inicio</a></li><li><a href="products">Productos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Noticias</a></li><li><a href="about">Sobre nosotros</a></li><li><a href="factory">Nuestra fábrica</a></li><li><a href="contact">Contacto</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sin resultados"><input type="search" placeholder="Buscar productos y guías, p. ej.: rodamientos de bolas" data-root="" data-index="../en/assets/search-index-es.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Español ▾</button>
@@ -141,53 +141,70 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Quite un rodamiento de bolas tirando o presionando el aro que va ajustado, nunca a través de las bolas. Un extractor de 2 o 3 garras saca los rodamientos pequeños de un eje, una prensa con manguito los saca rectos, y el calor afloja un aro interior ajustado: caliente el aro a unos 80 °C y nunca por encima de 120 °C. Un rodamiento quitado mal es chatarra, y un eje rayado por un mal desmontaje necesita rectificarse. El pedido mínimo es de 50 piezas.</p>
 
-<h2>1. Antes de tirar: identifique el rodamiento</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Contenido del artículo"><p class="article-toc-title">En esta página</p><ul><li><a href="#antes-de-tirar-identifique-el-rodamiento">1. Antes de tirar: identifique el rodamiento</a></li><li><a href="#los-3-métodos-y-cuándo-usar-cada-uno">2. Los 3 métodos, y cuándo usar cada uno</a></li><li><a href="#calor-la-forma-segura-de-aflojar-un-ajuste-apretado">3. Calor: la forma segura de aflojar un ajuste apretado</a></li><li><a href="#los-4-errores-que-arruinan-el-eje">4. Los 4 errores que arruinan el eje</a></li><li><a href="#después-del-desmontaje-revise-el-eje-y-el-alojamiento">5. Después del desmontaje: revise el eje y el alojamiento</a></li><li><a href="#qué-enviar-con-su-consulta">6. Qué enviar con su consulta</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#desmontaje-de-rodamientos-de-un-vistazo">Desmontaje de rodamientos de un vistazo</a></li></ul></nav>
+<h2 id="antes-de-tirar-identifique-el-rodamiento">1. Antes de tirar: identifique el rodamiento</h2>
 <p>Lea primero el número del aro, con sus letras. Que sea abierto, blindado o sellado no cambia nada del desmontaje, pero el número le dice las 3 medidas y el repuesto que debe pedir antes de desarmar la máquina. Si el número no se lee, mida la muestra: agujero, diámetro exterior, ancho. Nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-measure-a-bearing">cómo medir un rodamiento</a> muestra cómo, y la guía <a href="https://huosidun.com.cn/es/news-how-to-read-a-bearing-number">cómo leer el número de un rodamiento</a> explica el sistema de numeración.</p>
 <p>Luego decida qué aro va ajustado. En un eje, el aro interior suele ser el ajustado y el exterior va flojo en el alojamiento; en un alojamiento es al revés. Tire del aro ajustado. Tirar del aro flojo manda la fuerza por las bolas, marca la pista — brinelling — y convierte un buen rodamiento usado en chatarra. Nuestros <a href="https://huosidun.com.cn/es/deep-groove-ball-bearings">rodamientos rígidos de bolas</a> cubren agujeros de 10 a 400 mm, y las 5 medidas siguientes cubren la mayoría de los desmontajes:</p>
-<table><thead><tr><th>Rodamiento</th><th>Agujero × diámetro exterior × ancho (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rodamiento</th><th>Agujero × diámetro exterior × ancho (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>2. Los 3 métodos, y cuándo usar cada uno</h2>
+</tbody></table></div>
+<h2 id="los-3-métodos-y-cuándo-usar-cada-uno">2. Los 3 métodos, y cuándo usar cada uno</h2>
 <p>Un extractor es la herramienta de todos los días: enganche las garras detrás del aro ajustado, mantenga el tiro recto y gire el tornillo despacio. Si el extractor resbala o el rodamiento no se mueve, pare: más fuerza dobla las garras y raya el eje. Una prensa es mejor para los rodamientos que deben salir rectos: apoye el aro ajustado en un manguito y presione el eje hacia fuera a través de él, nunca al revés.</p>
 <p>El calor es para los ajustes apretados que no se mueven. Un calentador de inducción calienta el aro de forma pareja; el aceite caliente también sirve, pero es sucio y lento. El frío también funciona en sentido contrario: enfriar el eje lo encoge una fracción y rompe el agarre. La tabla da los 4 métodos, incluido el martillo, que es un último recurso, no un método de primera elección.</p>
-<table><thead><tr><th>Método</th><th>Mejor para</th><th>Nunca haga esto</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Mejor para</th><th>Nunca haga esto</th></tr></thead><tbody>
 <tr><td>Extractor de dos o tres garras</td><td>Rodamientos pequeños en un eje</td><td>Enganchar el aro flojo o la jaula</td></tr>
 <tr><td>Prensa con manguito</td><td>Rodamientos que deben salir rectos</td><td>Presionar a través de las bolas</td></tr>
 <tr><td>Calentador de inducción o aceite caliente</td><td>Un aro interior ajustado en un eje</td><td>Calentar por encima de 120 °C o calentar las bolas</td></tr>
 <tr><td>Martillo y botador blando</td><td>Solo como último recurso, con cuidado</td><td>Golpear el aro, la jaula o las bolas</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-angular-single-row.webp" alt="Rodamiento de bolas de contacto angular de una hilera: el extractor engancha solo el aro ajustado"></p>
-<h2>3. Calor: la forma segura de aflojar un ajuste apretado</h2>
+<h2 id="calor-la-forma-segura-de-aflojar-un-ajuste-apretado">3. Calor: la forma segura de aflojar un ajuste apretado</h2>
 <p>Caliente el aro a unos 80 °C: caliente al tacto, pero sin brillo ni humo. Nunca caliente por encima de 120 °C: más allá el acero puede cambiar, la grasa se quema y un rodamiento sellado puede reventar sus sellos. Caliente solo el aro, no las bolas ni la jaula; un calentador que calienta todo el rodamiento calienta también el eje, y entonces nada se afloja.</p>
 <p>Trabaje rápido una vez que el aro está caliente: el calor se extiende al eje en minutos y la ventana se cierra. Tenga el extractor ya montado antes de calentar, para que el tiro empiece en el momento en que el aro alcanza la temperatura. Después del desmontaje, deje enfriar el rodamiento en una superficie limpia: nunca lo temple en agua, que puede agrietar el aro. Nuestra guía <a href="https://huosidun.com.cn/es/news-how-to-install-a-ball-bearing">cómo instalar un rodamiento de bolas</a> explica el montaje del repuesto sin fuerza a través de los elementos rodantes.</p>
-<h2>4. Los 4 errores que arruinan el eje</h2>
+<h2 id="los-4-errores-que-arruinan-el-eje">4. Los 4 errores que arruinan el eje</h2>
 <p>Primero, tirar a través de las bolas: la fuerza que pasa por los elementos rodantes marca la pista, y las marcas quedan tanto si reutiliza el rodamiento como si no. Segundo, golpear el rodamiento con un martillo: cada golpe es una muesca, y una pista marcada es un rodamiento fallado. Tercero, calentar con un soplete: una llama calienta un punto a cientos de grados en segundos, cambia el acero ahí y deja el resto frío: el aro se agrieta o se deforma.</p>
 <p>Cuarto, tirar torcido: un extractor que no está a escuadra ladea el rodamiento en el eje, raya una espiral en el eje y se atasca a mitad de camino. Un eje rayado necesita rectificarse antes de montar el rodamiento nuevo, y un eje rectificado más pequeño necesita un ajuste distinto. Revise el eje después del desmontaje: pase un dedo por él; una raya que se siente es una raya que hay que reparar. Nuestra <a href="https://huosidun.com.cn/es/news-bearing-storage-and-handling-guide">guía de almacenamiento y manipulación de rodamientos</a> da la rutina de almacenamiento para que el repuesto del estante siga en buen estado cuando lo necesite.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Línea de rectificado: un eje rayado por un mal desmontaje necesita rectificarse antes de montar el rodamiento nuevo"></p>
-<h2>5. Después del desmontaje: revise el eje y el alojamiento</h2>
+<h2 id="después-del-desmontaje-revise-el-eje-y-el-alojamiento">5. Después del desmontaje: revise el eje y el alojamiento</h2>
 <p>Un rodamiento quitado ha hecho su trabajo dos veces: movió la máquina, y ahora le muestra el estado del eje y del alojamiento. Mire primero el rodamiento viejo: la descamación significa fatiga, la grasa gris significa contaminación; luego mire el eje: rayas, desgaste o un escalón donde se sentaba el rodamiento. Mida el eje y el agujero del alojamiento antes de pedir, porque un ajuste desgastado necesita una respuesta distinta a un rodamiento nuevo del mismo número.</p>
 <p>Limpie los dos asientos antes de montar el rodamiento nuevo: limpie el eje, limpie el agujero y busque rebabas con un dedo. Una rebaba dejada en el eje raya el rodamiento nuevo en la primera vuelta. Si el ajuste está desgastado, dígalo en la consulta: la solución puede ser un ajuste distinto, un manguito o un rectificado, y es más barato decidirlo antes de que llegue el rodamiento nuevo.</p>
-<h2>6. Qué enviar con su consulta</h2>
+<h2 id="qué-enviar-con-su-consulta">6. Qué enviar con su consulta</h2>
 <p>Una consulta completa tiene 6 líneas: el número del rodamiento con las letras — abierto, blindado o sellado — no el número solo; las 3 medidas si el número no se lee (agujero, diámetro exterior, ancho); la cantidad — pedido mínimo de 50 piezas; la aplicación, en palabras simples (qué hace la máquina y dónde trabaja); cómo salió el rodamiento viejo (extractor, prensa, calor, y si el eje se rayó); y el estado del eje y del alojamiento: las medidas tomadas, si las tiene.</p>
 <p>Con eso, el repuesto se cotiza con el mismo número, y el ajuste se confirma al mismo tiempo. Nuestros <a href="https://huosidun.com.cn/es/self-aligning-ball-bearings">rodamientos autoalineables de bolas</a> cubren agujero de 10–200 mm, diámetro exterior de 30–420 mm y ancho de 9–138 mm, con 253 modelos: 129 abiertos y 124 sellados por ambos lados. La clase de precisión es P0 como estándar, con P6 y P5 bajo pedido, y el material es acero GCr15 al alto carbono y cromo. El método exacto y el modelo se confirman en la consulta.</p>
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <p><strong>¿Puedo reutilizar un rodamiento después de quitarlo?</strong> Solo si salió limpio, sin fuerza a través de las bolas y sin martillazos. Gírelo a mano: si se siente áspero o se atasca, es chatarra. Un rodamiento quitado con fuerza a través de los elementos rodantes siempre es chatarra.</p>
 <p><strong>¿Hasta qué temperatura puedo calentar un rodamiento para quitarlo?</strong> Caliente el aro a unos 80 °C y nunca por encima de 120 °C. Más allá, el acero puede cambiar, la grasa se quema y un rodamiento sellado puede reventar sus sellos. Caliente solo el aro, no las bolas ni la jaula.</p>
 <p><strong>¿Cuál es la mejor herramienta para quitar un rodamiento de bolas pequeño?</strong> Un extractor de 2 o 3 garras, enganchado detrás del aro ajustado, con un tiro recto. Si no se mueve, añada calor al aro — unos 80 °C — en lugar de más fuerza.</p>
 <p><strong>¿Por qué no debo tirar nunca a través de las bolas?</strong> Porque la fuerza marca la pista — brinelling — y las marcas son permanentes. El rodamiento gira áspero desde la primera vuelta, y el eje también puede rayarse.</p>
 <p><strong>¿Puedo usar un martillo para quitar un rodamiento?</strong> Solo como último recurso, con un botador blando, y nunca sobre el aro, la jaula o las bolas. Un golpe de martillo es una muesca en la pista. Un extractor o una prensa salen más baratos que un eje nuevo.</p>
 <p><strong>¿Qué información necesitan para un rodamiento de repuesto?</strong> El número del rodamiento con sus letras, las 3 medidas si el número no se lee, la cantidad (pedido mínimo de 50 piezas), la aplicación, y cómo salió el rodamiento viejo más el estado del eje y del alojamiento.</p>
-<h2>Desmontaje de rodamientos de un vistazo</h2>
-<table><thead><tr><th>Método</th><th>Primer paso</th><th>Revise después</th></tr></thead><tbody>
+<h2 id="desmontaje-de-rodamientos-de-un-vistazo">Desmontaje de rodamientos de un vistazo</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Primer paso</th><th>Revise después</th></tr></thead><tbody>
 <tr><td>Extractor</td><td>Enganche el aro ajustado</td><td>El eje por rayas</td></tr>
 <tr><td>Prensa</td><td>Apoye el aro ajustado</td><td>El agujero del alojamiento por desgaste</td></tr>
 <tr><td>Calor</td><td>Caliente el aro a unos 80 °C</td><td>El aro por decoloración</td></tr>
 <tr><td>Martillo y botador</td><td>Solo si nada más funciona</td><td>La pista por muescas</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fuentes: Rodamiento (mecánica), información general sobre qué es un rodamiento y cómo funciona: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -232,6 +249,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegación del artículo"><span class="pn-prev">&larr; <a href="/es/news-how-to-lubricate-a-ball-bearing">Artículo anterior: Cómo Lubricar un Rodamiento de Bolas: Grasa, Aceite e…</a></span><span class="pn-next"><a href="/es/news-how-to-install-a-ball-bearing">Artículo siguiente: Cómo Instalar un Rodamiento de Bolas: Métodos de Montaje,…</a> &rarr;</span><span class="pn-index"><a href="/es/news">Todas las noticias</a> &middot; <a href="/es/deep-groove-ball-bearings">Ver productos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -395,5 +414,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
