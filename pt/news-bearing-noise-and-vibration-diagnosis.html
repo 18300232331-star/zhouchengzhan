@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Um rolamento de esferas avisa antes de falhar. O atrito significa sujeira ou graxa seca: aja em até 24 horas. O chiado significa metal contra metal sem película de graxa: aja em até 24 horas também. Estalos, batidas e chocalho significam algo rachado, marcado ou folgado: verifique em 24 a 168 horas. Um zumbido leve é o único som que pode esperar: geralmente significa fadiga inicial, e você tem cerca de 720 horas para planejar a troca. O pedido mínimo é de 50 peças.</p>
 
-<h2>1. Ouça primeiro: de onde vem o som</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#ouça-primeiro-de-onde-vem-o-som">1. Ouça primeiro: de onde vem o som</a></li><li><a href="#os-6-sons-e-o-que-significam">2. Os 6 sons e o que significam</a></li><li><a href="#sinta-o-calor-e-gire-à-mão">3. Sinta o calor e gire à mão</a></li><li><a href="#vibração-o-que-verificar-quando-não-há-medidor">4. Vibração: o que verificar quando não há medidor</a></li><li><a href="#o-que-não-fazer-com-um-rolamento-barulhento">5. O que não fazer com um rolamento barulhento</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#sons-de-rolamentos-num-relance">Sons de rolamentos num relance</a></li></ul></nav>
+<h2 id="ouça-primeiro-de-onde-vem-o-som">1. Ouça primeiro: de onde vem o som</h2>
 <p>Fique ao lado da máquina enquanto ela funciona e ouça no alojamento, não no motor. Um som de rolamento se repete a cada volta do eixo; um som de motor segue o motor, e um som de correia segue a correia. Encoste uma chave de fenda longa no alojamento e o ouvido no cabo: o som viaja pelo aço e diz qual rolamento está falando. Se houver 2 rolamentos lado a lado, o mais barulhento é o suspeito.</p>
 <p>Anote 3 coisas antes de parar a máquina: quando o som começou, se ele cresce com a velocidade e se muda com a carga. Um som que cresce com a velocidade segue o rolamento; um som que aparece só sob carga aponta o ajuste ou o alinhamento. Escreva: um som mal lembrado manda o rolamento errado para a sucata. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos rígidos de esferas</a> cobrem furos de 10 a 400 mm, então a reposição geralmente é o mesmo número.</p>
-<h2>2. Os 6 sons e o que significam</h2>
+<h2 id="os-6-sons-e-o-que-significam">2. Os 6 sons e o que significam</h2>
 <p>Seis sons cobrem quase todos os rolamentos barulhentos. O atrito é o som da sujeira na graxa ou da graxa ressecada: as esferas rolam sobre a areia e a pista se desgasta. Os estalos se repetem uma vez por volta e significam uma rachadura ou uma marca que a esfera atinge a cada volta. O chiado é metal contra metal: a película de graxa sumiu. O zumbido é um tom suave e crescente que geralmente significa fadiga inicial. As batidas são um ajuste folgado ou um anel rachado se movendo sob carga. O chocalho é folga: folga excessiva ou alojamento folgado.</p>
 <p>A tabela dá a causa provável e a rapidez de ação. As horas são tempos de resposta sugeridos da prática de serviço, não uma especificação: um rolamento que range numa sala com poeira precisa de atenção antes que o mesmo som numa sala limpa. Quando o som é novo, verifique primeiro a graxa: a graxa cinza e arenosa confirma a contaminação, e a graxa limpa com zumbido aponta fadiga.</p>
-<table><thead><tr><th>Som</th><th>Causa provável</th><th>Agir em até (horas)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Som</th><th>Causa provável</th><th>Agir em até (horas)</th></tr></thead><tbody>
 <tr><td>Atrito</td><td>Contaminação ou graxa seca</td><td>24</td></tr>
 <tr><td>Estalos</td><td>Uma esfera rachada ou pista marcada</td><td>168</td></tr>
 <tr><td>Chiado</td><td>Metal contra metal, sem película de graxa</td><td>24</td></tr>
 <tr><td>Zumbido</td><td>Fadiga inicial ou pista gasta</td><td>720</td></tr>
 <tr><td>Batidas</td><td>Ajuste folgado ou anel rachado</td><td>24</td></tr>
 <tr><td>Chocalho</td><td>Folga excessiva ou alojamento folgado</td><td>168</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-sealed.webp" alt="Rolamento autocompensador vedado: um vedado que zumbe não tem bico de graxa que o salve"></p>
-<h2>3. Sinta o calor e gire à mão</h2>
+<h2 id="sinta-o-calor-e-gire-à-mão">3. Sinta o calor e gire à mão</h2>
 <p>Depois de parar a máquina, toque o alojamento com as costas da mão. Um rolamento que trabalha mais quente que os vizinhos tem um problema: pouca graxa demais, graxa demais ou uma carga numa borda. Compare os 2 lados da mesma máquina: uma diferença que se sente é uma diferença que vale a pena seguir. Depois gire o eixo à mão. Um bom rolamento gira suave e silencioso; um falhado parece áspero, trava num ponto da volta ou repete os estalos no mesmo lugar.</p>
 <p>Um rolamento que trava no mesmo ponto a cada volta tem uma marca ou uma rachadura naquele ponto: esse é o som de estalos da seção 2, encontrado à mão. Um rolamento áspero em toda a volta tem uma pista gasta ou graxa suja. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> mostra como medir uma amostra se o número não estiver legível, e as 5 medidas abaixo cobrem a maioria das reposições:</p>
-<table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. Vibração: o que verificar quando não há medidor</h2>
+</tbody></table></div>
+<h2 id="vibração-o-que-verificar-quando-não-há-medidor">4. Vibração: o que verificar quando não há medidor</h2>
 <p>Um medidor de vibração é a ferramenta certa, mas a maioria das oficinas pequenas não tem um. Sem ele, use 3 verificações. Primeiro, observe a máquina: um rolamento piorando faz o alojamento tremer mais que a estrutura ao redor. Segundo, sinta o alojamento em 2 pontos — a extremidade do rolamento e a extremidade distante: a vibração forte no rolamento e fraca mais longe vem do rolamento. Terceiro, ouça após lubrificar: se a graxa nova cala o rolamento por um dia e o ruído volta, a graxa não é o problema — é a pista.</p>
 <p>Não confie numa única leitura de nenhum tipo. Um rolamento que vibra mais hoje que ontem está piorando, mesmo que o número sozinho não signifique nada. Mantenha um registro simples: data, som, calor e o que você fez. Quando o registro mostrar o som crescendo em 2 ou 3 verificações, peça a reposição — pedido mínimo de 50 peças — e planeje a troca antes que o rolamento decida a data. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-install-a-ball-bearing">como instalar um rolamento de esferas</a> explica a montagem da reposição sem força através dos elementos rolantes.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="Rolamento rígido de esferas aberto: ouça no alojamento com a máquina ligada, depois pare e sinta o calor"></p>
-<h2>5. O que não fazer com um rolamento barulhento</h2>
+<h2 id="o-que-não-fazer-com-um-rolamento-barulhento">5. O que não fazer com um rolamento barulhento</h2>
 <p>Não adicione graxa a um rolamento que chia e vá embora. Se a película de graxa sumiu porque a graxa envelheceu, a graxa nova ajuda por um tempo; se sumiu porque a vedação falhou e entrou sujeira, a graxa nova só esconde o som por um dia. Não aperte um alojamento folgado para parar uma batida: a batida é o sintoma, e apertar um ajuste gasto pode rachar o anel. E não lave um rolamento barulhento em solvente e o recoloque: o solvente tira a graxa, e um rolamento seco falha em horas.</p>
 <p>Não continue usando um rolamento que bate sob carga. Um anel rachado pode quebrar, e um anel quebrado pode destruir o eixo e o alojamento: um pedido de 50 peças é barato comparado a um eixo novo. Pare a máquina, trave-a e troque o rolamento. Nosso <a href="https://huosidun.com.cn/pt/news-bearing-storage-and-handling-guide">guia de armazenamento e manuseio de rolamentos</a> traz a rotina de armazenamento para que a peça da prateleira ainda esteja boa quando você precisar.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem 6 linhas: o número do rolamento com as letras — aberto, blindado ou vedado — não só o número; as 3 medidas se o número não estiver legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (o que a máquina faz e onde trabalha); o som que ele faz, em palavras simples (atrito, estalos, chiado, zumbido, batidas, chocalho) e quando começou; e as condições de serviço — temperatura, horas por dia e se o lugar é limpo, empoeirado ou molhado.</p>
 <p>Com isso, a causa geralmente fica clara num olhar, e a reposição é cotada com o mesmo número. Nossos <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> cobrem furo de 10–200 mm, diâmetro externo de 30–420 mm e largura de 9–138 mm, com 253 modelos: 129 abertos e 124 vedados dos dois lados. A classe de precisão é P0 como padrão, com P6 e P5 sob encomenda, e o material é aço GCr15 de alto carbono e cromo. A causa exata e o modelo são confirmados na consulta.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>O que significa um ruído de atrito num rolamento?</strong> O atrito geralmente significa sujeira na graxa ou graxa ressecada. Abra o alojamento e olhe a graxa: a graxa cinza e arenosa confirma a contaminação. Aja em até 24 horas: um rolamento que range desgasta a pista rápido.</p>
 <p><strong>O que significa um rolamento que estala?</strong> Estalos que se repetem uma vez por volta geralmente significam uma rachadura ou uma marca que a esfera atinge a cada volta. Gire o eixo à mão: se travar no mesmo ponto a cada volta, a marca ou a rachadura está ali. Verifique em até 168 horas e planeje a troca.</p>
 <p><strong>Posso apenas adicionar graxa a um rolamento barulhento?</strong> Só se a graxa envelheceu. A graxa nova cala um rolamento seco por um tempo, mas se entrou sujeira por uma vedação falha, o ruído volta em um dia. Verifique primeiro a graxa: a graxa cinza e arenosa significa contaminação, não falta de graxa.</p>
 <p><strong>O que significa um rolamento que zumbe?</strong> Um zumbido suave e crescente geralmente significa fadiga inicial: a pista está começando a descamar. É o único som que pode esperar: você tem cerca de 720 horas para planejar a troca, mas continue ouvindo, porque o zumbido cresce até virar atrito.</p>
 <p><strong>Como descubro qual rolamento está barulhento?</strong> Ouça no alojamento com uma chave de fenda longa encostada e o ouvido no cabo. O rolamento mais barulhento é o suspeito. Depois sinta o calor: o rolamento barulhento geralmente trabalha mais quente que os vizinhos.</p>
 <p><strong>Que informações vocês precisam para repor um rolamento barulhento?</strong> O número do rolamento com suas letras, as 3 medidas se o número não estiver legível, a quantidade (pedido mínimo de 50 peças), a aplicação e o som em palavras simples mais quando começou. Com isso, a reposição geralmente é cotada com o mesmo número.</p>
-<h2>Sons de rolamentos num relance</h2>
-<table><thead><tr><th>Som</th><th>Causa provável</th><th>Primeira verificação</th></tr></thead><tbody>
+<h2 id="sons-de-rolamentos-num-relance">Sons de rolamentos num relance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Som</th><th>Causa provável</th><th>Primeira verificação</th></tr></thead><tbody>
 <tr><td>Atrito</td><td>Contaminação</td><td>Cor e areia da graxa</td></tr>
 <tr><td>Estalos</td><td>Rachadura ou marca</td><td>Gire o rolamento à mão</td></tr>
 <tr><td>Chiado</td><td>Sem película de graxa</td><td>Quantidade e tipo de graxa</td></tr>
 <tr><td>Zumbido</td><td>Fadiga inicial</td><td>Horas de serviço</td></tr>
 <tr><td>Batidas</td><td>Ajuste folgado</td><td>Ajuste do eixo e do alojamento</td></tr>
 <tr><td>Chocalho</td><td>Folga excessiva</td><td>Parafusos e ajuste do alojamento</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fontes: Rolamento de esferas, vida de fadiga e modos de falha: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-bearing-material-gcr15-steel-explained">Artigo anterior: Aço para rolamentos GCr15 explicado: composição, dureza e…</a></span><span class="pn-next"><a href="/pt/news-common-ball-bearing-failure-causes-and-diagnosis">Próximo artigo: Causas comuns de falha de rolamentos de esferas e como…</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

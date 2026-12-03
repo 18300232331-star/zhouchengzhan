@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,44 +141,61 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Um rolamento de esferas é instalado pressionando ou aquecendo o anel interno sobre o eixo — nunca martelando o anel externo ou através das esferas. Rolamentos pequenos até cerca de 60 mm de furo geralmente montam a frio com uma ferramenta de montagem, os maiores montam a quente com um aquecedor de indução, e a temperatura de trabalho é de 90–110 °C, com 120 °C como limite máximo. O pedido mínimo é de 50 peças.</p>
 
-<h2>1. Antes de começar: prepare o eixo, o alojamento e o rolamento</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#antes-de-começar-prepare-o-eixo-o-alojamento-e-o-rolamento">1. Antes de começar: prepare o eixo, o alojamento e o rolamento</a></li><li><a href="#métodos-de-montagem-por-diâmetro-do-furo">2. Métodos de montagem por diâmetro do furo</a></li><li><a href="#como-aquecer-um-rolamento-da-maneira-certa">3. Como aquecer um rolamento da maneira certa</a></li><li><a href="#montagem-de-um-furo-cônico-com-bucha-adaptadora">4. Montagem de um furo cônico com bucha adaptadora</a></li><li><a href="#erros-que-danificam-um-rolamento-novo">5. Erros que danificam um rolamento novo</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#prensagem-a-frio-aquecedor-de-indução-ou-banho-de-óleo-num-relance">Prensagem a frio, aquecedor de indução ou banho de óleo num relance</a></li></ul></nav>
+<h2 id="antes-de-começar-prepare-o-eixo-o-alojamento-e-o-rolamento">1. Antes de começar: prepare o eixo, o alojamento e o rolamento</h2>
 <p>Um rolamento novo falha cedo quando sujeira, rebarba ou um eixo danificado entram sob ele, por isso a preparação vem primeiro. Limpe o eixo e o alojamento, remova rebarbas e graxa velha, e verifique o ressalto do eixo contra o qual o rolamento se apoiará — um ressalto danificado inclina o anel e o rolamento gira de forma desigual. Mantenha o rolamento na embalagem até o momento da montagem e manuseie-o com as mãos limpas e secas; uma impressão digital basta para iniciar a ferrugem numa superfície de aço nua.</p>
 <p>Verifique o número do rolamento antes de montá-lo. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-read-a-bearing-number">como ler o número de um rolamento</a> explica o sistema de numeração, e nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> mostra como medir uma amostra quando o número está apagado. As três medidas — furo, diâmetro externo e largura — decidem qual método de montagem convém: um 1205 mede 25 por 52 por 15 mm e monta a frio, enquanto um rolamento com mais de 120 mm de furo monta a quente. Se o furo não coincidir com o eixo, pare — forçar um tamanho errado é a forma mais comum de arruinar um rolamento novo antes de a máquina funcionar.</p>
-<h2>2. Métodos de montagem por diâmetro do furo</h2>
+<h2 id="métodos-de-montagem-por-diâmetro-do-furo">2. Métodos de montagem por diâmetro do furo</h2>
 <p>A regra é simples: a força deve passar pelo anel que está sendo montado, e somente por esse anel. Quando o rolamento desliza sobre um eixo, pressione o anel interno. Quando é pressionado dentro de um alojamento, pressione o anel externo. A força que passa pelas esferas marca as pistas de rolamento — o dano chama-se brinelling — e o rolamento gira com aspereza desde a primeira volta. A tabela abaixo traz a prática geral por diâmetro do furo:</p>
-<table><thead><tr><th>Furo d</th><th>Método de montagem</th><th>Temperatura de aquecimento</th><th>Não exceder</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Furo d</th><th>Método de montagem</th><th>Temperatura de aquecimento</th><th>Não exceder</th></tr></thead><tbody>
 <tr><td>10–60 mm</td><td>Prensagem a frio com ferramenta de montagem</td><td>Sem aquecimento</td><td>—</td></tr>
 <tr><td>60–120 mm</td><td>Aquecedor de indução ou banho de óleo</td><td>90–100 °C</td><td>120 °C</td></tr>
 <tr><td>Acima de 120 mm</td><td>Aquecedor de indução</td><td>100–110 °C</td><td>120 °C</td></tr>
 <tr><td>Vedado ou engraxado, qualquer furo</td><td>Prensagem a frio, ou apenas aquecimento suave</td><td>80 °C</td><td>80 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Rolamentos pequenos até cerca de 60 mm de furo montam a frio: uma ferramenta de montagem com uma bucha que toca somente o anel interno, acionada por uma prensa ou batida de forma uniforme com um martelo macio sobre a ferramenta, nunca sobre o próprio rolamento. A partir de cerca de 60 mm de furo, o aquecimento é o método normal — o anel interno se expande, desliza sobre o eixo sem força e o agarra ao esfriar. Um rolamento aquecido a 90–100 °C numa oficina a cerca de 20 °C está cerca de 70–80 °C acima do eixo, expansão suficiente para a maioria dos ajustes. Rolamentos vedados ou engraxados são a exceção: o calor degrada a graxa e as vedações, por isso ficam em 80 °C no máximo, e a montagem a frio é a opção mais segura para eles. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos de esferas de sulco profundo</a> cobrem furos de 10 a 400 mm, e nossa <a href="https://huosidun.com.cn/pt/news-deep-groove-ball-bearing-6200-series-sizes">tabela de medidas da série 6200</a> e nossa <a href="https://huosidun.com.cn/pt/news-deep-groove-ball-bearing-6000-series-sizes">tabela de medidas da série 6000</a> listam as medidas para que você veja em que faixa cai o seu rolamento.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="Rolamento de esferas de sulco profundo com blindagem — os tamanhos pequenos montam a frio com ferramenta de montagem, os grandes a quente"></p>
-<h2>3. Como aquecer um rolamento da maneira certa</h2>
+<h2 id="como-aquecer-um-rolamento-da-maneira-certa">3. Como aquecer um rolamento da maneira certa</h2>
 <p>Um aquecedor de indução é a melhor ferramenta para a montagem a quente: ele aquece os anéis de forma uniforme, mantém uma temperatura definida com uma sonda no anel interno e para sozinho ao atingir o alvo. Coloque a sonda no anel interno, defina o alvo da tabela acima e monte o rolamento de imediato enquanto está quente — um rolamento que esfria na bancada antes da montagem é um rolamento que terá de ser aquecido duas vezes. Desmagnetize o rolamento após o aquecimento se o aquecedor pedir.</p>
 <p>Um banho de óleo e um forno também funcionam, mas são mais lentos — um banho de óleo leva 20–40 minutos e um forno 30–60 minutos — e o óleo deve estar limpo, ou a sujeira entra direto no rolamento. Nunca aqueça um rolamento vedado ou engraxado num banho de óleo. Nunca use chama aberta: uma chama aquece um ponto muito acima de 120 °C enquanto o resto permanece frio, e o anel muda de forma. Nunca aqueça nenhum rolamento acima de 120 °C — acima desse limite o aço corre o risco de mudar de dimensões, e a graxa de um rolamento pré-preenchido é danificada muito antes. Deixe o rolamento montado esfriar naturalmente; não o resfrie com água nem com ar frio.</p>
-<h2>4. Montagem de um furo cônico com bucha adaptadora</h2>
+<h2 id="montagem-de-um-furo-cônico-com-bucha-adaptadora">4. Montagem de um furo cônico com bucha adaptadora</h2>
 <p>Alguns rolamentos têm furo cônico — o tipo K, conicidade 1:12 — e montam num eixo liso com uma bucha adaptadora em vez de deslizar direto sobre um eixo escalonado. A bucha vai primeiro sobre o eixo, o rolamento desliza sobre a bucha e uma porca de travamento empurra o rolamento pelo cone até que o furo agarre a bucha. Nossa categoria de <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos de esferas autocompensadores</a> lista 253 modelos — 129 abertos e 124 vedados dos dois lados — com furo de 10 a 200 mm, diâmetro externo de 30 a 420 mm e largura de 9 a 138 mm, incluindo os tipos K de furo cônico. Os tipos K convêm para eixos longos onde um eixo escalonado é difícil de fabricar, e o mesmo tamanho existe com furo reto — um 1205K mede 25 por 52 por 15 mm, igual a um 1205 — por isso envie as letras com o número, porque são duas peças diferentes. A classe de precisão é P0 como padrão, com P6 e P5 sob encomenda, e o material é aço cromo de alto carbono GCr15.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Rolamento de esferas autocompensador aberto — os tipos de furo cônico montam num eixo liso com bucha adaptadora"></p>
-<h2>5. Erros que danificam um rolamento novo</h2>
+<h2 id="erros-que-danificam-um-rolamento-novo">5. Erros que danificam um rolamento novo</h2>
 <p>A maioria dos rolamentos que falham nas primeiras semanas foi danificada durante a montagem, não em serviço. Os cinco erros a evitar:</p>
 <ul><li><strong>Martelar o rolamento diretamente.</strong> Uma martelada no anel externo ou nas esferas marca as pistas. Use uma ferramenta de montagem e pressione somente o anel que está sendo montado.</li><li><strong>Pressionar através das esferas.</strong> Empurrar o anel externo para ajustar o anel interno — ou o contrário — faz toda a força passar pelas esferas. Apoie o anel que está sendo montado e pressione somente esse anel.</li><li><strong>Aquecer com chama, ou acima de 120 °C.</strong> Uma chama superaquece um ponto; acima de 120 °C o aço corre o risco de mudar de dimensões. Use um aquecedor de indução com sonda e tome 120 °C como limite.</li><li><strong>Montar um rolamento sujo ou danificado.</strong> Sujeira, rebarba no eixo ou ressalto danificado inclinam o anel. Limpe tudo primeiro e verifique o ressalto.</li><li><strong>Aquecer um rolamento vedado como se fosse aberto.</strong> Rolamentos vedados e engraxados ficam em 80 °C no máximo. Aqueça-os como um rolamento aberto e a graxa e as vedações se danificam antes de a máquina funcionar.</li></ul>
 <p>Um rolamento montado de forma errada muitas vezes parece bom e falha semanas depois, quando a máquina já está em serviço. Se o rolamento não deslizar com uma força leve e uniforme, pare e verifique as medidas — forçá-lo esconde o problema real.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem cinco linhas: o número do rolamento com as letras — aberto, K ou vedado — e não apenas o número; as três medidas se o número não for legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (máquina têxtil, transportador, ventilador, máquina agrícola, o que a máquina faz e onde trabalha); e se o rolamento é uma reposição, caso em que uma amostra ou uma fotografia do número do rolamento antigo resolve a identificação, incluindo as letras. Método de montagem, limites de aquecimento, cargas, velocidades, folgas e tolerâncias não estão neste artigo — variam conforme o projeto e a classe de precisão e são confirmados conforme o modelo. Para um <a href="https://huosidun.com.cn/pt/distributor">distribuidor</a> que pede para revenda, liste as medidas que o mercado local pede e as ferramentas de montagem que os clientes já usam, para que a execução certa seja enviada com o pedido.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>Posso martelar um rolamento de esferas num eixo?</strong> Não. Uma martelada no rolamento marca as pistas. Use uma ferramenta de montagem que pressione somente o anel interno, ou aqueça o rolamento para que deslize sem força. Se precisar bater, bata na ferramenta de montagem de forma uniforme, nunca no próprio rolamento.</p>
 <p><strong>A que temperatura devo aquecer um rolamento para instalá-lo?</strong> A temperatura de trabalho é de 90–110 °C, conforme o diâmetro do furo — 90–100 °C para furo de 60–120 mm e 100–110 °C para furo acima de 120 mm. Nunca aqueça acima de 120 °C. Rolamentos vedados ou engraxados ficam em 80 °C no máximo.</p>
 <p><strong>Posso aquecer um rolamento vedado?</strong> Apenas com suavidade, e somente até 80 °C no máximo — o calor degrada a graxa e as vedações. A montagem a frio com uma ferramenta de montagem é a opção mais segura para um rolamento vedado, e nunca o aqueça num banho de óleo.</p>
 <p><strong>Que ferramentas preciso para instalar um rolamento de esferas?</strong> Uma ferramenta de montagem com uma bucha que toque somente o anel que está sendo montado, e uma prensa ou um martelo macio para rolamentos pequenos. Para rolamentos maiores, um aquecedor de indução com uma sonda de temperatura no anel interno. Completam o kit um pano limpo, uma ferramenta para remover rebarbas e um termômetro.</p>
 <p><strong>Como monto um rolamento de furo cônico?</strong> Um tipo K de furo cônico, conicidade 1:12, monta num eixo liso com uma bucha adaptadora. A bucha vai primeiro sobre o eixo, o rolamento desliza sobre a bucha e uma porca de travamento o empurra pelo cone até que o furo agarre. Envie a letra K com o número ao pedir.</p>
 <p><strong>Qual é o pedido mínimo?</strong> 50 peças. Pedidos de amostra começam em 50 peças, e rolamentos não padronizados são fabricados conforme desenho ou amostra, com preço, prazo de entrega e condições de pagamento confirmados por escrito primeiro.</p>
-<h2>Prensagem a frio, aquecedor de indução ou banho de óleo num relance</h2>
-<table><thead><tr><th>Método</th><th>Melhor para</th><th>Aquecimento</th><th>Risco principal</th></tr></thead><tbody>
+<h2 id="prensagem-a-frio-aquecedor-de-indução-ou-banho-de-óleo-num-relance">Prensagem a frio, aquecedor de indução ou banho de óleo num relance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Método</th><th>Melhor para</th><th>Aquecimento</th><th>Risco principal</th></tr></thead><tbody>
 <tr><td>Prensagem a frio</td><td>Furo até 60 mm</td><td>Nenhum</td><td>A força através das esferas marca as pistas</td></tr>
 <tr><td>Aquecedor de indução</td><td>Furo de 60–120 mm e acima de 120 mm</td><td>90–110 °C</td><td>Superaquecimento acima de 120 °C</td></tr>
 <tr><td>Banho de óleo</td><td>Furo de 60–120 mm</td><td>90–100 °C</td><td>Contaminação do óleo e risco de incêndio</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -223,6 +240,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-how-to-remove-a-ball-bearing">Artigo anterior: Como remover um rolamento de esferas sem danificar o eixo…</a></span><span class="pn-next"><a href="/pt/news-self-aligning-ball-bearing-sizes">Próximo artigo: Medidas de Rolamentos de Esferas Autoalinhantes: Tabela da…</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -386,5 +405,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>A L10 é a vida nominal de um rolamento de esferas: o número de revoluções em que 90 de cada 100 rolamentos idênticos ainda estão funcionando, e 10 falharam por fadiga. A fórmula é L10 = (C/P) ao cubo × 1,000,000 de revoluções, onde C é a capacidade de carga dinâmica básica e P é a carga sobre o rolamento. Com C/P = 1, a L10 é 1 milhão de revoluções; com C/P = 2, é 8 milhões; e com metade da carga, um rolamento dura 8 vezes mais. A vida mediana — a vida que metade dos rolamentos supera — é cerca de 5 vezes a L10.</p>
 
-<h2>1. O que a L10 significa</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#o-que-a-l10-significa">1. O que a L10 significa</a></li><li><a href="#a-fórmula-passo-a-passo">2. A fórmula, passo a passo</a></li><li><a href="#a-l10-em-horas">3. A L10 em horas</a></li><li><a href="#o-que-a-l10-não-significa">4. O que a L10 não significa</a></li><li><a href="#como-usar-a-l10-ao-comprar">5. Como usar a L10 ao comprar</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#a-l10-em-resumo">A L10 em resumo</a></li></ul></nav>
+<h2 id="o-que-a-l10-significa">1. O que a L10 significa</h2>
 <p>A L10 é uma promessa sobre um grupo, não sobre um rolamento. Tome 100 rolamentos idênticos, faça-os girar com a mesma carga, e a L10 é o ponto em que 10 deles falharam por fadiga e 90 ainda estão funcionando. É uma vida nominal, não uma garantia: seu rolamento pode falhar antes da L10, e pode funcionar muito além dela. O que a L10 lhe dá é uma forma justa de comparar dois rolamentos com a mesma carga.</p>
 <p>O número vem da fadiga: as esferas rolam sobre a mesma pista milhões de vezes, e cada passagem tensiona o aço um pouco. Após passagens suficientes, uma trinca começa sob a superfície, cresce até a superfície, e uma lasca de aço se solta — o lascamento. Essa é a falha que a L10 mede. Ela não cobre sujeira, má montagem, falta de graxa ou água: isso mata um rolamento muito antes da L10. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos rígidos de esferas</a> cobrem furos de 10 a 400 mm, e a mesma regra L10 se aplica a cada um deles.</p>
-<h2>2. A fórmula, passo a passo</h2>
+<h2 id="a-fórmula-passo-a-passo">2. A fórmula, passo a passo</h2>
 <p>A fórmula é L10 = (C/P) ao cubo × 1,000,000 de revoluções. C é a capacidade de carga dinâmica básica do rolamento — um número que vem com o modelo — e P é a carga que o rolamento realmente suporta. Divida C por P, eleve o resultado ao cubo e multiplique por 1,000,000: essa é a L10 em revoluções. O cubo é o que torna a tabela tão íngreme: dobre a relação e a vida sobe 8 vezes, porque 2 ao cubo é 8.</p>
 <p>A tabela mostra as 4 relações que um comprador encontra mais: C/P de 2 dá 8 milhões de revoluções, 3 dá 27 milhões, 4 dá 64 milhões, e 5 dá 125 milhões. Leia-a ao contrário e a lição é clara: um rolamento que carrega metade da carga de outro dura 8 vezes mais. Por isso a forma mais barata de uma vida mais longa é muitas vezes um rolamento maior, não um melhor — confirmado na consulta.</p>
-<table><thead><tr><th>Relação de carga C/P</th><th>L10 (milhões de revoluções)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Relação de carga C/P</th><th>L10 (milhões de revoluções)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Rolamento de esferas autocompensador aberto — a mesma regra L10 vale para cada rolamento de esferas"></p>
-<h2>3. A L10 em horas</h2>
+<h2 id="a-l10-em-horas">3. A L10 em horas</h2>
 <p>Revoluções são difíceis de imaginar, então converta-as em horas: divida pela velocidade. A 1,500 rpm, um rolamento gira 90,000 vezes por hora, então a L10 em horas é a L10 em milhões × 1,000,000 / 90,000. A tabela calcula: com C/P = 2, a L10h é de 89 horas; com 3, é de 300 horas; com 4, de 711 horas; e com 5, de 1,389 horas. São exemplos calculados a 1,500 rpm, não especificações de nenhum modelo.</p>
 <p>A 3,000 rpm as horas caem pela metade: cerca de 44, 150, 356 e 694 horas para as mesmas 4 relações. Esse é o ponto que a maioria dos compradores perde — a vida em horas depende da velocidade tanto quanto da carga, e um rolamento que dura anos a 1,500 rpm pode durar meses a 3,000 rpm. Peça a L10h do rolamento que você está comprando, na sua velocidade e sua carga, e a resposta é confirmada na consulta. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-install-a-ball-bearing">como instalar um rolamento de esferas</a> explica como montar um rolamento para que ele atinja sua vida nominal em vez de falhar cedo.</p>
-<table><thead><tr><th>Relação de carga C/P</th><th>L10h a 1,500 rpm (horas)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Relação de carga C/P</th><th>L10h a 1,500 rpm (horas)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. O que a L10 não significa</h2>
+</tbody></table></div>
+<h2 id="o-que-a-l10-não-significa">4. O que a L10 não significa</h2>
 <p>A L10 não significa que seu rolamento durará tanto. É um número de sobrevivência de 90%: 10 de cada 100 falham antes dele, e o rolamento mediano — o do meio — dura cerca de 5 vezes a L10. Então um rolamento com uma L10 de 300 horas durará, em média, muito mais que 300 horas — se for montado certo, lubrificado certo e mantido limpo. E se for montado errado, sujo ou seco, pode falhar em dias.</p>
 <p>A L10 também não diz nada sobre ruído, vibração ou calor: um rolamento pode estar dentro de sua L10 e ainda funcionar quente e barulhento porque a montagem está errada ou a graxa está errada. Por isso nossos guias cobrem causas de falha, diagnóstico de ruído, manutenção e remoção junto com a vida: a L10 é o ponto de partida, não a história toda. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-read-a-bearing-number">como ler o número de um rolamento</a> explica o número no anel, e nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> cobre as 3 medidas se o número não for legível.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Armazém de rolamentos — a mesma medida, o mesmo aço, a mesma regra L10"></p>
-<h2>5. Como usar a L10 ao comprar</h2>
+<h2 id="como-usar-a-l10-ao-comprar">5. Como usar a L10 ao comprar</h2>
 <p>Use a L10 para comparar, não para prever. Se dois rolamentos cabem no mesmo eixo e no mesmo alojamento, o que tem o C mais alto — a capacidade de carga dinâmica básica mais alta — tem a L10 mais longa com a mesma carga, porque a relação C/P é mais alta. Um rolamento maior da mesma série geralmente tem o C mais alto, por isso subir um tamanho é a melhoria de vida mais barata que existe.</p>
 <p>Não compre só pela L10. Verifique a montagem, a vedação, a graxa e a gaiola — as coisas que decidem se o rolamento atinge sua L10. Um rolamento com uma L10 longa montado errado falha antes de um rolamento com uma L10 curta montado certo. Nossos <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> cobrem furo de 10–200 mm, diâmetro externo de 30–420 mm e largura de 9–138 mm, com 253 modelos — 129 abertos e 124 vedados dos dois lados.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem 5 linhas: o número do rolamento com suas letras; as 3 medidas se o número não for legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (o que a máquina faz, onde trabalha e a que velocidade o eixo gira); e a carga, em palavras simples (leve, média, pesada, ou a carga medida se você a tiver).</p>
 <p>Com isso, a L10 do rolamento que você está comprando é calculada na sua velocidade e sua carga, e a substituição é cotada pelo mesmo número. A classe de precisão é P0 como padrão, com P6 e P5 por encomenda, e o material é aço GCr15 de alto carbono e cromo. Nossos <a href="https://huosidun.com.cn/pt/angular-contact-ball-bearings">rolamentos de esferas de contato angular</a> e nosso guia <a href="https://huosidun.com.cn/pt/news-sealed-vs-shielded-bearings-2rs-vs-zz">rolamentos vedados vs. blindados (2RS vs. ZZ)</a> cobrem o resto da gama — a regra L10 é a mesma em toda ela.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>O que é a vida L10 de um rolamento?</strong> A L10 é a vida nominal: o número de revoluções em que 90 de cada 100 rolamentos idênticos ainda estão funcionando e 10 falharam por fadiga. É uma classificação para um grupo, não uma garantia para um rolamento.</p>
 <p><strong>Qual é a fórmula da L10?</strong> L10 = (C/P) ao cubo × 1,000,000 de revoluções, onde C é a capacidade de carga dinâmica básica e P é a carga sobre o rolamento. Com C/P = 2, a L10 é de 8 milhões de revoluções; com C/P = 5, é de 125 milhões.</p>
 <p><strong>Por que reduzir a carga à metade faz um rolamento durar 8 vezes mais?</strong> Porque a vida segue o cubo da relação de carga: metade da carga significa que a relação C/P dobra, e 2 ao cubo é 8. Por isso um rolamento maior é muitas vezes a forma mais barata de uma vida mais longa.</p>
 <p><strong>Qual é a vida mediana de um rolamento?</strong> Cerca de 5 vezes a L10. Metade dos rolamentos de um grupo dura mais que isso, e metade falha antes. A L10 é o ponto de sobrevivência de 90%; a mediana é o ponto de 50%.</p>
 <p><strong>A L10 me diz quantas horas meu rolamento vai durar?</strong> Só se você souber a velocidade: divida a L10 em revoluções pelas revoluções por hora. A 1,500 rpm, C/P = 3 dá 300 horas; a 3,000 rpm o mesmo rolamento dá cerca de 150 horas. Peça a L10h na sua velocidade e carga — confirmada na consulta.</p>
 <p><strong>Que informação vocês precisam para um rolamento de reposição?</strong> O número do rolamento com suas letras, as 3 medidas se o número não for legível, a quantidade (pedido mínimo de 50 peças), a aplicação e a velocidade, e a carga em palavras simples.</p>
-<h2>A L10 em resumo</h2>
-<table><thead><tr><th>O quê</th><th>Número</th></tr></thead><tbody>
+<h2 id="a-l10-em-resumo">A L10 em resumo</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>O quê</th><th>Número</th></tr></thead><tbody>
 <tr><td>Vida nominal L10</td><td>1 milhão de revoluções com C/P = 1</td></tr>
 <tr><td>Vida mediana</td><td>Cerca de 5 vezes L10</td></tr>
 <tr><td>Regra de vida</td><td>Inversamente proporcional ao cubo da carga</td></tr>
 <tr><td>Publicada pela primeira vez</td><td>1947 (Lundberg–Palmgren)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fontes: Rolamento de esferas, vida e modos de falha: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-bearing-cage-types-steel-brass-and-polyamide">Artigo anterior: Tipos de gaiolas de rolamentos: aço prensado, latão e…</a></span><span class="pn-next"><a href="/pt/news-bearing-maintenance-schedule-and-inspection">Próximo artigo: Cronograma de manutenção e inspeção de rolamentos: uma…</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

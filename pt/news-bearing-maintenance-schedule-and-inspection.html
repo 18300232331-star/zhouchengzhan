@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Um cronograma de manutenção de rolamentos são 6 verificações com relógio: ouça a cada 24 horas, sinta o calor a cada 168 horas, olhe a graxa e as vedações a cada 720 horas, faça uma inspeção completa a cada 2160 horas e revise o registro uma vez por ano: 8760 horas de funcionamento contínuo. A rotina custa minutos e detecta a maioria das falhas enquanto o rolamento ainda pode ser salvo. O pedido mínimo é de 50 peças, então mantenha peças no estoque, não no pedido.</p>
 
-<h2>1. A cada 24 horas: ouça</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#a-cada-24-horas-ouça">1. A cada 24 horas: ouça</a></li><li><a href="#a-cada-168-horas-sinta-o-calor">2. A cada 168 horas: sinta o calor</a></li><li><a href="#a-cada-720-horas-olhe-a-graxa-e-as-vedações">3. A cada 720 horas: olhe a graxa e as vedações</a></li><li><a href="#a-cada-2160-horas-inspeção-completa">4. A cada 2160 horas: inspeção completa</a></li><li><a href="#calor-e-graxa-os-dois-ajustes">5. Calor e graxa: os dois ajustes</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#manutenção-de-rolamentos-num-relance">Manutenção de rolamentos num relance</a></li></ul></nav>
+<h2 id="a-cada-24-horas-ouça">1. A cada 24 horas: ouça</h2>
 <p>Ouvir é a verificação mais barata que existe, e é a que detecta as falhas primeiro. Passe pela máquina uma vez por dia e ouça no alojamento um som novo: atrito, estalos, chiado, zumbido, batidas, chocalho. Um som que não estava lá ontem é uma ordem de serviço hoje, não uma nota para a próxima semana. O funcionário que passa pela máquina todos os dias conhece seu som normal melhor que qualquer medidor.</p>
 <p>Escreva o som em palavras simples e a data. Um registro que diz «atrito começou em 3 de dezembro» vale mais que uma memória que diz «está barulhento há um tempo». Se o som for atrito ou chiado, aja em até 24 horas; se for um zumbido leve, você tem cerca de 720 horas para planejar. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos rígidos de esferas</a> cobrem furos de 10 a 400 mm, então a reposição geralmente é o mesmo número.</p>
-<h2>2. A cada 168 horas: sinta o calor</h2>
+<h2 id="a-cada-168-horas-sinta-o-calor">2. A cada 168 horas: sinta o calor</h2>
 <p>Uma vez por semana, toque o alojamento com as costas da mão e compare os 2 lados da mesma máquina. Um rolamento que trabalha mais quente que os vizinhos tem um problema: pouca graxa demais, graxa demais ou uma carga numa borda. Uma diferença que se sente é uma diferença que vale a pena seguir, e encontrá-la não custa nada.</p>
 <p>O calor é também o primeiro sinal de que a graxa está envelhecendo: o rolamento trabalha um pouco mais quente a cada semana até a película se romper. Não espere a fumaça. Se um rolamento estiver claramente mais quente que os demais, verifique a graxa e o alinhamento naquela semana. A tabela abaixo é toda a rotina: 6 verificações, 6 intervalos e nada mais para lembrar.</p>
-<table><thead><tr><th>Verificação</th><th>A cada (horas)</th><th>O que procurar</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Verificação</th><th>A cada (horas)</th><th>O que procurar</th></tr></thead><tbody>
 <tr><td>Ouça um ruído novo</td><td>Qualquer som novo, qualquer mudança</td><td>24</td></tr>
 <tr><td>Sinta o calor do alojamento</td><td>Um lado mais quente que o outro</td><td>168</td></tr>
 <tr><td>Olhe a graxa</td><td>Graxa cinza, arenosa, seca ou preta</td><td>720</td></tr>
 <tr><td>Verifique vedações e alojamento</td><td>Vedações rachadas, parafusos soltos, vazamentos</td><td>720</td></tr>
 <tr><td>Inspeção completa, gire à mão</td><td>Pontos ásperos, travamento, folga</td><td>2160</td></tr>
 <tr><td>Revisão anual do registro</td><td>Sons crescendo, calor subindo</td><td>8760</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="Rolamento rígido de esferas vedado: os vedados são verificados, nunca lubrificados"></p>
-<h2>3. A cada 720 horas: olhe a graxa e as vedações</h2>
+<h2 id="a-cada-720-horas-olhe-a-graxa-e-as-vedações">3. A cada 720 horas: olhe a graxa e as vedações</h2>
 <p>Uma vez por mês, abra o alojamento e olhe a graxa e as vedações. A graxa boa é suave e da cor com que começou; a graxa cinza e arenosa significa contaminação, a graxa preta e seca significa que a película se rompeu há muito tempo. Verifique as vedações por rachaduras e os parafusos do alojamento por folga: uma vedação rachada deixa entrar sujeira, e a sujeira é o assassino mais rápido depois da fadiga.</p>
 <p>Os rolamentos vedados são olhados, nunca lubrificados: um rolamento vedado dos dois lados vem lubrificado para toda a vida na fábrica, e forçar graxa pela vedação só o danifica. Os rolamentos abertos recebem uma quantidade contada de graxa nova: encha 1/2–2/3 do espaço livre do alojamento em velocidades baixas e 1/3–1/2 em velocidades altas. A graxa é usada em cerca de 80% dos rolamentos, e a graxa exata e o intervalo de um dado rolamento são confirmados na consulta.</p>
-<h2>4. A cada 2160 horas: inspeção completa</h2>
+<h2 id="a-cada-2160-horas-inspeção-completa">4. A cada 2160 horas: inspeção completa</h2>
 <p>A cada 3 meses de funcionamento contínuo — 2160 horas — pare a máquina e inspecione bem. Gire o eixo à mão: um bom rolamento gira suave e silencioso, um falhado parece áspero ou trava num ponto da volta. Olhe a pista por descamação e a graxa por areia. Verifique o ressalto do eixo e o furo do alojamento por desgaste, porque um ajuste gasto mata a reposição também.</p>
 <p>Este é também o momento de conferir os números: o número do rolamento com suas letras, e as 3 medidas se o número não estiver legível: furo, diâmetro externo, largura. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> mostra como medir uma amostra. As 5 medidas abaixo cobrem a maioria das reposições, então a peça da prateleira geralmente é uma destas:</p>
-<table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Armazém: as peças guardadas secas na embalagem original mantêm-se boas até serem necessárias"></p>
-<h2>5. Calor e graxa: os dois ajustes</h2>
+<h2 id="calor-e-graxa-os-dois-ajustes">5. Calor e graxa: os dois ajustes</h2>
 <p>Duas condições movem todos os intervalos da tabela. O calor primeiro: acima de 70 °C, reduza o intervalo de reposição à metade para cada aumento de 15 °C: um rolamento a 85 °C precisa de graxa duas vezes mais que o mesmo rolamento a 70 °C. A vedação em segundo: um rolamento blindado ou boas vedações externas mantêm o intervalo em 0,8 da base, um rolamento aberto com vedações moderadas em 0,5, e um rolamento aberto com vedações ruins em 0,3. Um eixo vertical reduz o intervalo à metade novamente.</p>
 <p>Iguale também a graxa à temperatura: uma graxa de uso geral, de óleo mineral, cobre de -10 a 110 °C, enquanto uma graxa de ampla faixa, de óleo sintético, cobre de -40 a 130 °C. Depois de lubrificar, faça a máquina funcionar de 10 a 30 minutos para que o excesso de graxa saia, e recoloque o bujão de drenagem. Nosso guia <a href="https://huosidun.com.cn/pt/news-sealed-vs-shielded-bearings-2rs-vs-zz">rolamentos vedados vs. blindados (2RS vs. ZZ)</a> explica qual vedação cabe em cada lugar.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem 6 linhas: o número do rolamento com as letras — aberto, blindado ou vedado — não só o número; as 3 medidas se o número não estiver legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (o que a máquina faz e onde trabalha); o registro de manutenção, em resumo (que som, que calor, como estava a graxa e quando); e as condições de serviço — temperatura, horas por dia e se o lugar é limpo, empoeirado ou molhado.</p>
 <p>Com isso, a causa geralmente fica clara num olhar, e a reposição é cotada com o mesmo número. Nossos <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> cobrem furo de 10–200 mm, diâmetro externo de 30–420 mm e largura de 9–138 mm, com 253 modelos: 129 abertos e 124 vedados dos dois lados. A classe de precisão é P0 como padrão, com P6 e P5 sob encomenda, e o material é aço GCr15 de alto carbono e cromo. A graxa exata, o intervalo e o modelo são confirmados na consulta.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>Com que frequência devo verificar um rolamento de esferas?</strong> Ouça a cada 24 horas, sinta o calor a cada 168 horas, olhe a graxa e as vedações a cada 720 horas, e faça uma inspeção completa a cada 2160 horas. Revise o registro uma vez por ano: 8760 horas de funcionamento contínuo.</p>
 <p><strong>O que significa a graxa cinza?</strong> A graxa cinza e arenosa significa contaminação: entrou sujeira ou água. Verifique as vedações e o alojamento, e monte um rolamento vedado da próxima vez se o lugar for empoeirado ou molhado.</p>
 <p><strong>Posso lubrificar um rolamento vedado?</strong> Não. Um rolamento vedado dos dois lados vem lubrificado para toda a vida na fábrica. Verifique-o como qualquer outro rolamento, mas não force graxa pela vedação: reponha-o no fim da sua vida.</p>
 <p><strong>Com que frequência devo relubrificar um rolamento aberto?</strong> Depende da temperatura e da vedação. Acima de 70 °C, reduza o intervalo à metade para cada aumento de 15 °C; um rolamento blindado mantém 0,8 do intervalo base, um rolamento aberto com vedações ruins apenas 0,3. O intervalo exato de um dado rolamento é confirmado na consulta.</p>
 <p><strong>Que temperatura de graxa eu preciso?</strong> Uma graxa de uso geral, de óleo mineral, cobre de -10 a 110 °C; uma graxa de ampla faixa, de óleo sintético, cobre de -40 a 130 °C. Iguale a graxa à temperatura mais alta que o rolamento atinge.</p>
 <p><strong>Que informações vocês precisam para um rolamento de reposição?</strong> O número do rolamento com suas letras, as 3 medidas se o número não estiver legível, a quantidade (pedido mínimo de 50 peças), a aplicação e o registro de manutenção em resumo: som, calor, graxa e quando começou.</p>
-<h2>Manutenção de rolamentos num relance</h2>
-<table><thead><tr><th>Tarefa</th><th>A cada</th><th>Ferramenta</th></tr></thead><tbody>
+<h2 id="manutenção-de-rolamentos-num-relance">Manutenção de rolamentos num relance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Tarefa</th><th>A cada</th><th>Ferramenta</th></tr></thead><tbody>
 <tr><td>Ouvir</td><td>24 horas</td><td>Ouvidos</td></tr>
 <tr><td>Sentir o calor</td><td>168 horas</td><td>Costas da mão</td></tr>
 <tr><td>Verificar a graxa</td><td>720 horas</td><td>Olhos</td></tr>
 <tr><td>Verificar vedações</td><td>720 horas</td><td>Olhos e chave</td></tr>
 <tr><td>Inspeção completa</td><td>2160 horas</td><td>Mãos e registro</td></tr>
 <tr><td>Revisão anual</td><td>8760 horas</td><td>O registro</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fontes: Rolamento (mecânica), informações gerais sobre o que é um rolamento e como funciona: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-bearing-life-basics-l10-rating-life">Artigo anterior: Noções básicas da vida do rolamento: o que significa a vida…</a></span><span class="pn-next"><a href="/pt/news-bearing-material-gcr15-steel-explained">Próximo artigo: Aço para rolamentos GCr15 explicado: composição, dureza e…</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

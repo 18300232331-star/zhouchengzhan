@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Início</a></li><li><a href="products">Produtos</a></li><li><a href="selection">Buscar modelo</a></li><li class="active"><a href="news">Notícias</a></li><li><a href="about">Sobre nós</a></li><li><a href="factory">Nossa fábrica</a></li><li><a href="contact">Contato</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Sem resultados"><input type="search" placeholder="Pesquisar produtos e guias, ex.: rolamentos de esferas" data-root="" data-index="../en/assets/search-index-pt.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Português ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>A maioria dos rolamentos de esferas falha por uma de 6 razões: fadiga no fim da sua vida calculada, contaminação, má lubrificação, desalinhamento, dano durante a montagem ou corrosão. O primeiro passo é sempre o mesmo: olhe o rolamento danificado antes de jogá-lo fora. A descamação na pista aponta fadiga, a graxa cinza e arenosa aponta contaminação, e as marcas em padrão regular apontam má montagem. O pedido mínimo é de 50 peças, e uma foto do rolamento danificado com seu número e suas 3 medidas geralmente basta para cotar uma reposição.</p>
 
-<h2>1. Fadiga: o rolamento chega ao fim da sua vida</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Conteúdo do artigo"><p class="article-toc-title">Nesta página</p><ul><li><a href="#fadiga-o-rolamento-chega-ao-fim-da-sua-vida">1. Fadiga: o rolamento chega ao fim da sua vida</a></li><li><a href="#contaminação-entram-sujeira-e-água">2. Contaminação: entram sujeira e água</a></li><li><a href="#má-lubrificação-pouca-demais-demais-ou-a-graxa-errada">3. Má lubrificação: pouca demais, demais, ou a graxa errada</a></li><li><a href="#desalinhamento-e-má-montagem">4. Desalinhamento e má montagem</a></li><li><a href="#corrosão-umidade-e-tempo-parado">5. Corrosão: umidade e tempo parado</a></li><li><a href="#o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</a></li><li><a href="#perguntas-frequentes">Perguntas frequentes</a></li><li><a href="#falhas-comuns-de-rolamentos-num-relance">Falhas comuns de rolamentos num relance</a></li></ul></nav>
+<h2 id="fadiga-o-rolamento-chega-ao-fim-da-sua-vida">1. Fadiga: o rolamento chega ao fim da sua vida</h2>
 <p>Todo rolamento de esferas tem uma vida calculada. A carga máxima nominal é definida para uma vida de 1.000.000 de rotações, e a vida útil cai com o cubo da carga: dobre a carga e a vida cai para cerca de um oitavo, porque 2 ao cubo é 8. A vida nominal, L10, é o ponto em que 10% falharam; o rolamento médio dura cerca de 5 vezes mais, então a maioria supera a nominal e poucos falham cedo.</p>
 <p>A fadiga aparece como descamação e lascamento: pequenos pedaços de aço se soltam da pista ou das esferas, a superfície fica áspera e o ruído cresce ao longo de dias ou semanas. É o fim normal de um rolamento que trabalhou muito e por longo tempo, não um defeito. Quando um rolamento falha assim após longo serviço, reponha-o com o mesmo número — nossa <a href="https://huosidun.com.cn/pt/news-deep-groove-ball-bearing-6200-series-sizes">tabela de medidas da série 6200</a> lista as medidas — e verifique a carga, porque um rolamento sobrecarregado falha do mesmo jeito, só que mais cedo.</p>
-<h2>2. Contaminação: entram sujeira e água</h2>
+<h2 id="contaminação-entram-sujeira-e-água">2. Contaminação: entram sujeira e água</h2>
 <p>A sujeira é o assassino mais rápido depois da fadiga. As partículas duras na graxa marcam a pista toda vez que uma esfera passa sobre elas, e as marcas crescem até lascar. A água é pior de outro jeito: lava a graxa, inicia a ferrugem e deixa a graxa cinza e arenosa. Um rolamento que trabalhou numa sala com poeira, perto de uma retificadora ou com uma vedação danificada é suspeito de contaminação primeiro e de todo o resto depois.</p>
 <p>A verificação é simples e barata: abra o alojamento, olhe a graxa e passe um dedo pela pista. A graxa cinza com areia, uma pista áspera e um ruído de atrito significam contaminação, não um rolamento ruim. Da próxima vez monte um rolamento vedado ou conserte a vedação do alojamento: um rolamento novo no mesmo alojamento sujo falha do mesmo jeito. Nossos <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> listam 124 modelos vedados dos dois lados.</p>
-<table><thead><tr><th>Modo de falha</th><th>Primeiro sinal</th><th>Verificar em até (horas)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Modo de falha</th><th>Primeiro sinal</th><th>Verificar em até (horas)</th></tr></thead><tbody>
 <tr><td>Fadiga</td><td>Descamação e lascamento na pista</td><td>720</td></tr>
 <tr><td>Contaminação</td><td>Ruído de atrito, graxa cinza ou arenosa</td><td>24</td></tr>
 <tr><td>Má lubrificação</td><td>Rolamento esquenta, graxa seca ou preta</td><td>168</td></tr>
 <tr><td>Desalinhamento</td><td>Ruído de um lado, desgaste em uma borda</td><td>168</td></tr>
 <tr><td>Dano de montagem</td><td>Marcas em padrão regular, giro áspero</td><td>24</td></tr>
 <tr><td>Corrosão</td><td>Manchas de ferrugem, pontos ásperos nos anéis</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Rolamento autocompensador aberto: verifique a graxa antes de decidir a causa"></p>
-<h2>3. Má lubrificação: pouca demais, demais, ou a graxa errada</h2>
+<h2 id="má-lubrificação-pouca-demais-demais-ou-a-graxa-errada">3. Má lubrificação: pouca demais, demais, ou a graxa errada</h2>
 <p>A graxa é usada em cerca de 80% dos rolamentos, e a maioria das falhas de lubrificação é falha de quantidade, não de graxa. Com pouca graxa a película se rompe: o metal toca o metal, o rolamento esquenta e a graxa fica preta e seca. Com graxa demais acontece o contrário: a graxa excedente é batida, a temperatura sobe e a graxa envelhece mais rápido. Encha 1/2–2/3 do espaço livre do alojamento em velocidades baixas e 1/3–1/2 em velocidades altas, e adicione uma quantidade contada a cada relubrificação.</p>
 <p>A graxa errada é mais rara, mas igualmente prejudicial: graxas com espessantes diferentes podem destruir as propriedades uma da outra, então nunca misture duas graxas. Se o número do rolamento não estiver legível, nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-measure-a-bearing">como medir um rolamento</a> mostra como medir uma amostra. As 5 medidas abaixo cobrem a maioria das reposições: compare-as com o rolamento danificado antes de pedir.</p>
-<table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Rolamento</th><th>Furo × diâmetro externo × largura (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. Desalinhamento e má montagem</h2>
+</tbody></table></div>
+<h2 id="desalinhamento-e-má-montagem">4. Desalinhamento e má montagem</h2>
 <p>Um eixo que não está em esquadro com o alojamento carrega uma borda do rolamento, e o desgaste aparece primeiro nessa borda. O rolamento faz barulho, esquenta de um lado e falha cedo — e a reposição falha do mesmo jeito até que o alinhamento seja corrigido. Verifique o ressalto do eixo, o furo do alojamento e o ajuste antes de culpar o rolamento.</p>
 <p>O dano de montagem é feito no dia 1 e pago meses depois. Bater num rolamento com um martelo, ou pressioná-lo pelo anel errado de modo que a força passe pelas esferas, deixa marcas na pista: isso é o brinelling. Um rolamento que só oscila num arco curto enquanto a máquina está parada pode sofrer falso brinelling, quando a vibração afasta a graxa e deixa marcas iguais. Nosso guia <a href="https://huosidun.com.cn/pt/news-how-to-install-a-ball-bearing">como instalar um rolamento de esferas</a> explica a montagem sem força através dos elementos rolantes, e o guia <a href="https://huosidun.com.cn/pt/news-how-to-read-a-bearing-number">como ler o número de um rolamento</a> explica o número no anel.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Linha de retificação: as pistas são retificadas conforme a classe de precisão publicada antes da montagem"></p>
-<h2>5. Corrosão: umidade e tempo parado</h2>
+<h2 id="corrosão-umidade-e-tempo-parado">5. Corrosão: umidade e tempo parado</h2>
 <p>A ferrugem só precisa de umidade e tempo. Um rolamento guardado num depósito úmido, ou uma máquina parada por meses num lugar molhado, enferruja onde as esferas tocam a pista — e a primeira partida depois mói a ferrugem por dentro. As manchas são fáceis de ver: marcas marrons nos anéis, pontos ásperos ao toque e um rolamento que parece arenoso ao girar à mão.</p>
 <p>A prevenção é o armazenamento, não o reparo: guarde os rolamentos na embalagem original, em lugar seco, e gire à mão uma máquina parada a cada poucas semanas para que as esferas descansem num ponto novo. Nosso <a href="https://huosidun.com.cn/pt/news-bearing-storage-and-handling-guide">guia de armazenamento e manuseio de rolamentos</a> traz a rotina de armazenamento. Um rolamento enferrujado é um rolamento falhado: limpar a ferrugem não restaura a pista, então reponha-o.</p>
-<h2>6. O que enviar com a sua consulta</h2>
+<h2 id="o-que-enviar-com-a-sua-consulta">6. O que enviar com a sua consulta</h2>
 <p>Uma consulta completa tem 6 linhas: o número do rolamento com as letras — aberto, blindado ou vedado — não só o número; as 3 medidas se o número não estiver legível (furo, diâmetro externo, largura); a quantidade — pedido mínimo de 50 peças; a aplicação, em palavras simples (o que a máquina faz e onde trabalha); uma foto do rolamento danificado, principalmente a pista e a graxa; e as condições de serviço — temperatura, horas por dia e se o lugar é limpo, empoeirado ou molhado.</p>
 <p>Com isso, a causa geralmente fica clara num olhar, e a reposição é cotada com o mesmo número. Nossos <a href="https://huosidun.com.cn/pt/deep-groove-ball-bearings">rolamentos rígidos de esferas</a> cobrem furos de 10 a 400 mm, e os <a href="https://huosidun.com.cn/pt/self-aligning-ball-bearings">rolamentos autocompensadores de esferas</a> cobrem furo de 10–200 mm, diâmetro externo de 30–420 mm e largura de 9–138 mm. A classe de precisão é P0 como padrão, com P6 e P5 sob encomenda, e o material é aço GCr15 de alto carbono e cromo. A causa exata e o modelo são confirmados na consulta.</p>
-<h2>Perguntas frequentes</h2>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
 <p><strong>Qual é a causa mais comum de falha de um rolamento de esferas?</strong> Fadiga, contaminação e problemas de lubrificação respondem pela maioria das falhas em serviço. A fadiga é o fim normal de uma vida longa; as falhas por contaminação e lubrificação geralmente significam que o alojamento, as vedações ou a rotina de lubrificação precisam de conserto, não só o rolamento.</p>
 <p><strong>Como sei se um rolamento falhou por contaminação?</strong> Abra o alojamento e olhe a graxa: graxa cinza e arenosa, pista áspera e ruído de atrito apontam contaminação. Se a graxa estiver limpa e a pista descamada, a causa é a fadiga.</p>
 <p><strong>Um rolamento barulhento pode continuar funcionando?</strong> Um rolamento que acabou de começar a fazer barulho pode funcionar por pouco tempo enquanto a reposição é pedida, mas planeje a troca em dias, não em meses: verifique em até 24 horas se o ruído for de atrito, e em até 168 horas se for um zumbido leve. Um rolamento que esquenta ou gira áspero deve ser parado, não mantido em uso.</p>
 <p><strong>Como é o lascamento?</strong> O lascamento parece pequenos pedaços de aço faltando na pista, deixando crateras ásperas que se sentem com o dedo. Começa pequeno e cresce: o ruído aumenta ao longo de dias ou semanas à medida que mais pedaços se soltam.</p>
 <p><strong>Quanto tempo deve durar um rolamento de esferas?</strong> A vida nominal é definida contra uma carga nominal para 1.000.000 de rotações, e o rolamento médio dura cerca de 5 vezes a vida nominal. A vida real depende da carga — dobre a carga e a vida cai para cerca de um oitavo — e da contaminação e da lubrificação. A vida exata de um dado rolamento é confirmada na consulta.</p>
 <p><strong>Que informações vocês precisam para repor um rolamento danificado?</strong> O número do rolamento com suas letras, as 3 medidas se o número não estiver legível, a quantidade (pedido mínimo de 50 peças), a aplicação e uma foto do rolamento danificado mostrando a pista e a graxa. Com isso, a reposição geralmente é cotada com o mesmo número.</p>
-<h2>Falhas comuns de rolamentos num relance</h2>
-<table><thead><tr><th>Modo de falha</th><th>Primeiro sinal</th><th>Primeira verificação</th></tr></thead><tbody>
+<h2 id="falhas-comuns-de-rolamentos-num-relance">Falhas comuns de rolamentos num relance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Modo de falha</th><th>Primeiro sinal</th><th>Primeira verificação</th></tr></thead><tbody>
 <tr><td>Fadiga</td><td>Descamação na pista</td><td>Horas de serviço em relação à vida nominal</td></tr>
 <tr><td>Contaminação</td><td>Graxa cinza e arenosa</td><td>Vedações e alojamento</td></tr>
 <tr><td>Má lubrificação</td><td>Aquecimento, graxa seca</td><td>Tipo e quantidade de graxa</td></tr>
 <tr><td>Desalinhamento</td><td>Desgaste em uma borda</td><td>Alinhamento do eixo e do alojamento</td></tr>
 <tr><td>Dano de montagem</td><td>Marcas regulares</td><td>Como o rolamento foi montado</td></tr>
 <tr><td>Corrosão</td><td>Manchas de ferrugem</td><td>Armazenamento e umidade</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Fontes: Rolamento de esferas, vida de fadiga e modos de falha: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navegação do artigo"><span class="pn-prev">&larr; <a href="/pt/news-bearing-noise-and-vibration-diagnosis">Artigo anterior: Diagnóstico de ruído e vibração de rolamentos: o que cada…</a></span><span class="pn-next"><a href="/pt/news-deep-groove-ball-bearings-for-conveyors">Próximo artigo: Rolamentos de esferas de sulco profundo para transportadores</a> &rarr;</span><span class="pn-index"><a href="/pt/news">Todas as notícias</a> &middot; <a href="/pt/deep-groove-ball-bearings">Ver produtos</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
