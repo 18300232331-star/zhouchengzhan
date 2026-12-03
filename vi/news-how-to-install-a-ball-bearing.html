@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Không có kết quả"><input type="search" placeholder="Tìm sản phẩm &amp; hướng dẫn, vd: vòng bi cầu" data-root="" data-index="../en/assets/search-index-vi.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Tiếng Việt ▾</button>
@@ -141,44 +141,61 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Lắp vòng bi cầu bằng cách ép hoặc gia nhiệt vòng trong lên trục — không bao giờ gõ vào vòng ngoài hay gõ xuyên qua các viên bi. Vòng bi nhỏ có lỗ tới khoảng 60 mm thường lắp nguội bằng dụng cụ lắp, vòng bi lớn lắp nóng bằng máy gia nhiệt cảm ứng, và nhiệt độ làm việc là 90–110 °C với giới hạn cứng 120 °C. Số lượng đặt tối thiểu là 50 chiếc.</p>
 
-<h2>1. Trước khi bắt đầu: chuẩn bị trục, vỏ ổ và vòng bi</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Mục lục bài viết"><p class="article-toc-title">Trên trang này</p><ul><li><a href="#trước-khi-bắt-đầu-chuẩn-bị-trục-vỏ-ổ-và-vòng-bi">1. Trước khi bắt đầu: chuẩn bị trục, vỏ ổ và vòng bi</a></li><li><a href="#phương-pháp-lắp-theo-cỡ-lỗ">2. Phương pháp lắp theo cỡ lỗ</a></li><li><a href="#gia-nhiệt-vòng-bi-đúng-cách">3. Gia nhiệt vòng bi đúng cách</a></li><li><a href="#lắp-vòng-bi-lỗ-côn-bằng-ống-lót-chuyển-đổi">4. Lắp vòng bi lỗ côn bằng ống lót chuyển đổi</a></li><li><a href="#những-lỗi-làm-hỏng-vòng-bi-mới">5. Những lỗi làm hỏng vòng bi mới</a></li><li><a href="#gửi-gì-kèm-theo-yêu-cầu-báo-giá">6. Gửi gì kèm theo yêu cầu báo giá</a></li><li><a href="#câu-hỏi-thường-gặp">Câu hỏi thường gặp</a></li><li><a href="#ép-nguội-máy-gia-nhiệt-cảm-ứng-hay-bể-dầu-tổng-quan">Ép nguội, máy gia nhiệt cảm ứng hay bể dầu — tổng quan</a></li></ul></nav>
+<h2 id="trước-khi-bắt-đầu-chuẩn-bị-trục-vỏ-ổ-và-vòng-bi">1. Trước khi bắt đầu: chuẩn bị trục, vỏ ổ và vòng bi</h2>
 <p>Một vòng bi mới sẽ hỏng sớm khi bụi bẩn, ba-via hay trục hư lọt vào bên dưới nó, vì vậy khâu chuẩn bị phải làm trước. Làm sạch trục và vỏ ổ, loại bỏ ba-via và mỡ cũ, và kiểm tra vai trục mà vòng bi sẽ tựa vào — vai trục hư làm vòng nghiêng và vòng bi chạy không đều. Giữ vòng bi trong bao bì cho đến lúc lắp, và cầm bằng tay sạch, khô; một dấu vân tay cũng đủ để bắt đầu gỉ trên bề mặt thép trần.</p>
 <p>Kiểm tra số hiệu trên vòng bi trước khi lắp. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-read-a-bearing-number">cách đọc số hiệu vòng bi</a> của chúng tôi giải thích hệ thống đánh số, và hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-measure-a-bearing">cách đo vòng bi</a> cho thấy cách đo mẫu khi số hiệu đã mờ. Ba kích thước — lỗ, đường kính ngoài và chiều rộng — quyết định phương pháp lắp phù hợp: vòng bi 1205 có kích thước 25 × 52 × 15 mm và lắp nguội, trong khi vòng bi có lỗ trên 120 mm thì lắp nóng. Nếu lỗ không khớp với trục, hãy dừng lại — ép cưỡng bức một cỡ sai là cách phổ biến nhất làm hỏng một vòng bi mới trước khi máy kịp chạy.</p>
-<h2>2. Phương pháp lắp theo cỡ lỗ</h2>
+<h2 id="phương-pháp-lắp-theo-cỡ-lỗ">2. Phương pháp lắp theo cỡ lỗ</h2>
 <p>Quy tắc rất đơn giản: lực phải đi qua vòng đang được lắp, và chỉ vòng đó. Khi vòng bi trượt lên trục, hãy ép vòng trong. Khi nó được ép vào vỏ ổ, hãy ép vòng ngoài. Lực truyền qua các viên bi sẽ làm lõm rãnh lăn — hư hỏng này gọi là lõm bi — và vòng bi chạy thô ngay từ vòng quay đầu tiên. Bảng dưới đây đưa ra thực hành chung theo cỡ lỗ:</p>
-<table><thead><tr><th>Lỗ d</th><th>Phương pháp lắp</th><th>Nhiệt độ gia nhiệt mục tiêu</th><th>Không vượt quá</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Lỗ d</th><th>Phương pháp lắp</th><th>Nhiệt độ gia nhiệt mục tiêu</th><th>Không vượt quá</th></tr></thead><tbody>
 <tr><td>10–60 mm</td><td>Ép nguội bằng dụng cụ lắp</td><td>Không gia nhiệt</td><td>—</td></tr>
 <tr><td>60–120 mm</td><td>Máy gia nhiệt cảm ứng hoặc bể dầu</td><td>90–100 °C</td><td>120 °C</td></tr>
 <tr><td>Trên 120 mm</td><td>Máy gia nhiệt cảm ứng</td><td>100–110 °C</td><td>120 °C</td></tr>
 <tr><td>Kín hoặc đã tra mỡ, mọi cỡ lỗ</td><td>Ép nguội, hoặc chỉ gia nhiệt nhẹ</td><td>80 °C</td><td>80 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Vòng bi nhỏ có lỗ tới khoảng 60 mm lắp nguội: dụng cụ lắp có ống lót chỉ tiếp xúc với vòng trong, dùng máy ép hoặc gõ đều bằng búa mềm lên dụng cụ, không bao giờ gõ lên chính vòng bi. Từ lỗ khoảng 60 mm trở lên, gia nhiệt là phương pháp thông thường — vòng trong giãn nở, trượt lên trục không cần lực, và ôm chặt trục khi nguội đi. Vòng bi được gia nhiệt tới 90–100 °C trong xưởng ở khoảng 20 °C sẽ nóng hơn trục khoảng 70–80 °C, mức giãn nở này đủ cho hầu hết các mối lắp. Vòng bi kín hoặc đã tra mỡ là ngoại lệ: nhiệt làm mỡ và phớt hư hỏng, vì vậy chúng ở tối đa 80 °C, và lắp nguội là lựa chọn an toàn hơn. <a href="https://huosidun.com.cn/vi/deep-groove-ball-bearings">Vòng bi cầu rãnh sâu</a> của chúng tôi có lỗ từ 10 đến 400 mm, và <a href="https://huosidun.com.cn/vi/news-deep-groove-ball-bearing-6200-series-sizes">bảng kích thước dòng 6200</a> cùng <a href="https://huosidun.com.cn/vi/news-deep-groove-ball-bearing-6000-series-sizes">bảng kích thước dòng 6000</a> liệt kê các kích thước để bạn xem vòng bi của mình thuộc dải nào.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="Vòng bi cầu rãnh sâu có nắp chắn — cỡ nhỏ lắp nguội bằng dụng cụ lắp, cỡ lớn lắp nóng"></p>
-<h2>3. Gia nhiệt vòng bi đúng cách</h2>
+<h2 id="gia-nhiệt-vòng-bi-đúng-cách">3. Gia nhiệt vòng bi đúng cách</h2>
 <p>Máy gia nhiệt cảm ứng là công cụ tốt nhất để lắp nóng: nó làm nóng các vòng đều, giữ nhiệt độ đặt bằng đầu dò trên vòng trong, và tự dừng khi đạt mục tiêu. Đặt đầu dò lên vòng trong, đặt nhiệt độ mục tiêu theo bảng trên, và lắp vòng bi ngay khi còn nóng — vòng bi nguội trên bàn trước khi lắp là vòng bi phải gia nhiệt lần hai. Khử từ cho vòng bi sau khi gia nhiệt nếu máy yêu cầu.</p>
 <p>Bể dầu và lò nung cũng dùng được, nhưng chậm hơn — bể dầu mất 20–40 phút và lò nung 30–60 phút — và dầu phải sạch, nếu không bụi bẩn sẽ đi thẳng vào vòng bi. Không bao giờ gia nhiệt vòng bi kín hoặc đã tra mỡ trong bể dầu. Không bao giờ dùng lửa trần: lửa làm nóng một điểm vượt xa 120 °C trong khi phần còn lại vẫn lạnh, và vòng sẽ biến dạng. Không bao giờ gia nhiệt bất kỳ vòng bi nào quá 120 °C — trên giới hạn đó thép có nguy cơ thay đổi kích thước, và mỡ trong vòng bi đã nạp sẵn bị hỏng từ trước đó. Để vòng bi đã lắp nguội tự nhiên; không làm nguội bằng nước hay khí lạnh.</p>
-<h2>4. Lắp vòng bi lỗ côn bằng ống lót chuyển đổi</h2>
+<h2 id="lắp-vòng-bi-lỗ-côn-bằng-ống-lót-chuyển-đổi">4. Lắp vòng bi lỗ côn bằng ống lót chuyển đổi</h2>
 <p>Một số vòng bi có lỗ côn — loại K, độ côn 1:12 — và lắp trên trục trơn bằng ống lót chuyển đổi thay vì trượt thẳng lên trục bậc. Ống lót được lắp lên trục trước, vòng bi trượt lên ống lót, và đai ốc khóa đẩy vòng bi lên theo côn cho đến khi lỗ ôm chặt ống lót. Danh mục <a href="https://huosidun.com.cn/vi/self-aligning-ball-bearings">vòng bi cầu tự lựa</a> của chúng tôi liệt kê 253 mẫu — 129 hở và 124 kín cả hai mặt — với lỗ từ 10 đến 200 mm, đường kính ngoài từ 30 đến 420 mm và chiều rộng từ 9 đến 138 mm, bao gồm các loại K lỗ côn. Loại K phù hợp với trục dài, nơi khó chế tạo trục bậc, và cùng một kích thước cũng có loại lỗ thẳng — 1205K có kích thước 25 × 52 × 15 mm, giống như 1205 — vì vậy hãy gửi kèm các chữ cái với số hiệu, vì hai loại là hai chi tiết khác nhau. Cấp chính xác tiêu chuẩn là P0, P6 và P5 đặt hàng, và vật liệu là thép crôm cacbon cao GCr15.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Vòng bi cầu tự lựa hở — loại lỗ côn lắp trên trục trơn bằng ống lót chuyển đổi"></p>
-<h2>5. Những lỗi làm hỏng vòng bi mới</h2>
+<h2 id="những-lỗi-làm-hỏng-vòng-bi-mới">5. Những lỗi làm hỏng vòng bi mới</h2>
 <p>Hầu hết vòng bi hỏng trong vài tuần đầu đã bị hư trong lúc lắp, chứ không phải trong khi làm việc. Năm lỗi cần tránh:</p>
 <ul><li><strong>Gõ trực tiếp vào vòng bi bằng búa.</strong> Một cú gõ búa lên vòng ngoài hay lên các viên bi sẽ làm lõm rãnh lăn. Hãy dùng dụng cụ lắp và chỉ ép vòng đang được lắp.</li><li><strong>Ép xuyên qua các viên bi.</strong> Đẩy vòng ngoài để lắp vòng trong — hoặc ngược lại — dồn toàn bộ lực qua các viên bi. Hãy đỡ vòng đang được lắp và chỉ ép vòng đó.</li><li><strong>Gia nhiệt bằng lửa, hoặc quá 120 °C.</strong> Lửa làm quá nóng một điểm; quá 120 °C thép có nguy cơ thay đổi kích thước. Hãy dùng máy gia nhiệt cảm ứng có đầu dò, và coi 120 °C là giới hạn.</li><li><strong>Lắp vòng bi bẩn hoặc hư.</strong> Bụi bẩn, ba-via trên trục hay vai trục hư làm vòng nghiêng. Hãy làm sạch mọi thứ trước và kiểm tra vai trục.</li><li><strong>Gia nhiệt vòng bi kín như vòng bi hở.</strong> Vòng bi kín và đã tra mỡ ở tối đa 80 °C. Gia nhiệt chúng như vòng bi hở thì mỡ và phớt sẽ hỏng trước khi máy chạy.</li></ul>
 <p>Một vòng bi lắp sai thường trông vẫn ổn và hỏng sau vài tuần, khi máy đã vào làm việc. Nếu vòng bi không trượt vào bằng lực nhẹ và đều, hãy dừng lại và kiểm tra kích thước — ép cưỡng bức sẽ che giấu vấn đề thực sự.</p>
-<h2>6. Gửi gì kèm theo yêu cầu báo giá</h2>
+<h2 id="gửi-gì-kèm-theo-yêu-cầu-báo-giá">6. Gửi gì kèm theo yêu cầu báo giá</h2>
 <p>Một yêu cầu đầy đủ có năm dòng: số hiệu vòng bi kèm các chữ cái — hở, K, hay kín — chứ không chỉ số hiệu; ba kích thước nếu số hiệu không đọc được (lỗ, đường kính ngoài, chiều rộng); số lượng — đặt tối thiểu 50 chiếc; ứng dụng, bằng lời đơn giản (máy dệt, băng tải, quạt, máy nông nghiệp, máy làm gì và làm việc ở đâu); và vòng bi có phải hàng thay thế không, trong trường hợp đó một mẫu hoặc ảnh chụp số hiệu trên vòng bi cũ sẽ xác định chính xác loại, kể cả các chữ cái. Phương pháp lắp, giới hạn gia nhiệt, tải trọng, tốc độ, khe hở và dung sai không có trong bài này — chúng khác nhau theo thiết kế và cấp chính xác và được xác nhận theo mẫu. Đối với <a href="https://huosidun.com.cn/vi/distributor">nhà phân phối</a> đặt hàng để bán lại, hãy liệt kê các kích thước thị trường địa phương cần và dụng cụ lắp khách hàng đã có, để loại phù hợp được giao cùng đơn hàng.</p>
-<h2>Câu hỏi thường gặp</h2>
+<h2 id="câu-hỏi-thường-gặp">Câu hỏi thường gặp</h2>
 <p><strong>Tôi có thể gõ vòng bi cầu lên trục bằng búa không?</strong> Không. Một cú gõ búa lên vòng bi sẽ làm lõm rãnh lăn. Hãy dùng dụng cụ lắp chỉ ép vòng trong, hoặc gia nhiệt vòng bi để nó trượt vào không cần lực. Nếu phải gõ, hãy gõ đều lên dụng cụ lắp, không bao giờ gõ lên chính vòng bi.</p>
 <p><strong>Tôi nên gia nhiệt vòng bi tới bao nhiêu độ để lắp?</strong> Nhiệt độ làm việc là 90–110 °C, tùy cỡ lỗ — 90–100 °C cho lỗ 60–120 mm và 100–110 °C cho lỗ trên 120 mm. Không bao giờ gia nhiệt quá 120 °C. Vòng bi kín hoặc đã tra mỡ ở tối đa 80 °C.</p>
 <p><strong>Tôi có thể gia nhiệt vòng bi kín không?</strong> Chỉ nhẹ nhàng, và chỉ tới tối đa 80 °C — nhiệt làm mỡ và phớt hư hỏng. Lắp nguội bằng dụng cụ lắp là lựa chọn an toàn hơn cho vòng bi kín, và không bao giờ gia nhiệt nó trong bể dầu.</p>
 <p><strong>Tôi cần dụng cụ gì để lắp vòng bi cầu?</strong> Dụng cụ lắp có ống lót chỉ tiếp xúc với vòng đang được lắp, và máy ép hoặc búa mềm cho vòng bi nhỏ. Đối với vòng bi lớn hơn, máy gia nhiệt cảm ứng có đầu dò nhiệt độ trên vòng trong. Bộ dụng cụ còn gồm khăn sạch, dụng cụ gỡ ba-via và nhiệt kế.</p>
 <p><strong>Làm thế nào để lắp vòng bi lỗ côn?</strong> Loại K lỗ côn, độ côn 1:12, lắp trên trục trơn bằng ống lót chuyển đổi. Ống lót được lắp lên trục trước, vòng bi trượt lên ống lót, và đai ốc khóa đẩy nó lên theo côn cho đến khi lỗ ôm chặt. Hãy gửi kèm chữ K với số hiệu khi đặt hàng.</p>
 <p><strong>Số lượng đặt tối thiểu là bao nhiêu?</strong> 50 chiếc. Đơn hàng mẫu bắt đầu từ 50 chiếc, và vòng bi phi tiêu chuẩn được chế tạo theo bản vẽ hoặc mẫu, với giá, thời gian giao hàng và điều khoản thanh toán được xác nhận bằng văn bản trước.</p>
-<h2>Ép nguội, máy gia nhiệt cảm ứng hay bể dầu — tổng quan</h2>
-<table><thead><tr><th>Phương pháp</th><th>Phù hợp nhất cho</th><th>Gia nhiệt</th><th>Rủi ro chính</th></tr></thead><tbody>
+<h2 id="ép-nguội-máy-gia-nhiệt-cảm-ứng-hay-bể-dầu-tổng-quan">Ép nguội, máy gia nhiệt cảm ứng hay bể dầu — tổng quan</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Phương pháp</th><th>Phù hợp nhất cho</th><th>Gia nhiệt</th><th>Rủi ro chính</th></tr></thead><tbody>
 <tr><td>Ép nguội</td><td>Lỗ tới 60 mm</td><td>Không có</td><td>Lực qua các viên bi làm lõm rãnh lăn</td></tr>
 <tr><td>Máy gia nhiệt cảm ứng</td><td>Lỗ 60–120 mm và trên 120 mm</td><td>90–110 °C</td><td>Gia nhiệt quá 120 °C</td></tr>
 <tr><td>Bể dầu</td><td>Lỗ 60–120 mm</td><td>90–100 °C</td><td>Nhiễm bẩn dầu và nguy cơ cháy</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -223,6 +240,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Điều hướng bài viết"><span class="pn-prev">&larr; <a href="/vi/news-how-to-remove-a-ball-bearing">Bài viết trước: Cách tháo vòng bi cầu mà không làm hỏng trục hay vỏ ổ</a></span><span class="pn-next"><a href="/vi/news-self-aligning-ball-bearing-sizes">Bài viết tiếp theo: Kích Thước Vòng Bi Cầu Tự Lựa: Bảng Series 1200 Cho Trục 20…</a> &rarr;</span><span class="pn-index"><a href="/vi/news">Tất cả tin tức</a> &middot; <a href="/vi/deep-groove-ball-bearings">Xem sản phẩm</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -386,5 +405,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Không có kết quả"><input type="search" placeholder="Tìm sản phẩm &amp; hướng dẫn, vd: vòng bi cầu" data-root="" data-index="../en/assets/search-index-vi.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Tiếng Việt ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>L10 là tuổi thọ định mức của vòng bi cầu: số vòng quay mà tại đó 90 trong 100 vòng bi giống hệt nhau vẫn đang chạy, và 10 chiếc đã hỏng do mỏi. Công thức là L10 = (C/P) lập phương × 1.000.000 vòng quay, trong đó C là tải trọng động cơ bản và P là tải trọng trên vòng bi. Ở C/P = 1, L10 là 1 triệu vòng quay; ở C/P = 2, là 8 triệu; và ở nửa tải, vòng bi bền gấp 8 lần. Tuổi thọ trung vị — tuổi thọ mà một nửa số vòng bi vượt qua — khoảng 5 lần L10.</p>
 
-<h2>1. L10 nghĩa là gì</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Mục lục bài viết"><p class="article-toc-title">Trên trang này</p><ul><li><a href="#l10-nghĩa-là-gì">1. L10 nghĩa là gì</a></li><li><a href="#công-thức-tính-từng-bước">2. Công thức, tính từng bước</a></li><li><a href="#l10-tính-bằng-giờ">3. L10 tính bằng giờ</a></li><li><a href="#l10-không-có-nghĩa-là-gì">4. L10 không có nghĩa là gì</a></li><li><a href="#cách-dùng-l10-khi-mua">5. Cách dùng L10 khi mua</a></li><li><a href="#gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</a></li><li><a href="#câu-hỏi-thường-gặp">Câu hỏi thường gặp</a></li><li><a href="#l10-nhìn-nhanh">L10 nhìn nhanh</a></li></ul></nav>
+<h2 id="l10-nghĩa-là-gì">1. L10 nghĩa là gì</h2>
 <p>L10 là lời hứa về một nhóm, không phải về một vòng bi. Lấy 100 vòng bi giống hệt nhau, chạy chúng dưới cùng tải trọng, và L10 là điểm mà tại đó 10 chiếc đã hỏng do mỏi và 90 chiếc vẫn đang chạy. Đó là tuổi thọ định mức, không phải bảo đảm: vòng bi của bạn có thể hỏng trước L10, và có thể chạy xa hơn nhiều. Điều L10 mang lại là cách công bằng để so sánh hai vòng bi dưới cùng tải trọng.</p>
 <p>Con số đến từ mỏi: các viên bi lăn trên cùng rãnh hàng triệu lần, và mỗi lần lăn gây ứng suất cho thép một chút. Sau đủ lần lăn, một vết nứt bắt đầu dưới bề mặt, lan tới bề mặt, và một mảnh thép bong ra — bong tróc. Đó là hỏng hóc mà L10 đo. Nó không bao gồm bụi bẩn, lắp sai, thiếu mỡ, hay nước: những thứ đó giết vòng bi từ lâu trước L10. <a href="https://huosidun.com.cn/vi/deep-groove-ball-bearings">vòng bi cầu rãnh sâu</a> của chúng tôi phủ lỗ từ 10 đến 400 mm, và cùng quy tắc L10 áp dụng cho mọi chiếc.</p>
-<h2>2. Công thức, tính từng bước</h2>
+<h2 id="công-thức-tính-từng-bước">2. Công thức, tính từng bước</h2>
 <p>Công thức là L10 = (C/P) lập phương × 1.000.000 vòng quay. C là tải trọng động cơ bản của vòng bi — con số đi kèm mẫu — và P là tải trọng vòng bi thực sự chịu. Chia C cho P, lập phương kết quả, và nhân với 1.000.000: đó là L10 tính bằng vòng quay. Lập phương là thứ làm bảng dốc như vậy: gấp đôi tỉ số và tuổi thọ tăng 8 lần, vì 2 lập phương là 8.</p>
 <p>Bảng cho 4 tỉ số người mua gặp nhiều nhất: C/P bằng 2 cho 8 triệu vòng quay, 3 cho 27 triệu, 4 cho 64 triệu, và 5 cho 125 triệu. Đọc ngược lại và bài học rõ ràng: vòng bi chịu nửa tải của vòng bi khác bền gấp 8 lần. Vì vậy cách rẻ nhất để có tuổi thọ vòng bi dài hơn thường là vòng bi lớn hơn, không phải vòng bi tốt hơn — được xác nhận khi hỏi hàng.</p>
-<table><thead><tr><th>Tỉ số tải C/P</th><th>L10 (triệu vòng quay)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Tỉ số tải C/P</th><th>L10 (triệu vòng quay)</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Vòng bi cầu tự lựa hở — cùng quy tắc L10 áp dụng cho mọi vòng bi cầu"></p>
-<h2>3. L10 tính bằng giờ</h2>
+<h2 id="l10-tính-bằng-giờ">3. L10 tính bằng giờ</h2>
 <p>Vòng quay khó hình dung, nên đổi ra giờ: chia cho tốc độ. Ở 1.500 vòng/phút, vòng bi quay 90.000 lần một giờ, nên L10 tính bằng giờ là L10 tính bằng triệu × 1.000.000 / 90.000. Bảng tính ra: ở C/P = 2, L10h là 89 giờ; ở 3, là 300 giờ; ở 4, là 711 giờ; và ở 5, là 1.389 giờ. Đây là ví dụ tính ở 1.500 vòng/phút, không phải thông số của mẫu nào.</p>
 <p>Ở 3.000 vòng/phút số giờ giảm một nửa: khoảng 44, 150, 356 và 694 giờ cho cùng 4 tỉ số. Đó là điểm hầu hết người mua bỏ qua — tuổi thọ tính bằng giờ phụ thuộc vào tốc độ cũng như tải trọng, và vòng bi bền nhiều năm ở 1.500 vòng/phút có thể chỉ bền vài tháng ở 3.000 vòng/phút. Hãy hỏi L10h của vòng bi bạn đang mua, ở tốc độ và tải trọng của bạn, và đáp án được xác nhận khi hỏi hàng. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-install-a-ball-bearing">cách lắp vòng bi cầu</a> của chúng tôi giải thích cách lắp vòng bi để nó đạt tuổi thọ định mức thay vì hỏng sớm.</p>
-<table><thead><tr><th>Tỉ số tải C/P</th><th>L10h ở 1,500 vòng/phút (giờ)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Tỉ số tải C/P</th><th>L10h ở 1,500 vòng/phút (giờ)</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. L10 không có nghĩa là gì</h2>
+</tbody></table></div>
+<h2 id="l10-không-có-nghĩa-là-gì">4. L10 không có nghĩa là gì</h2>
 <p>L10 không có nghĩa vòng bi của bạn sẽ bền chừng đó. Đó là con số sống sót 90%: 10 trong 100 hỏng trước nó, và vòng bi trung vị — chiếc ở giữa — bền khoảng 5 lần L10. Vì vậy vòng bi có L10 là 300 giờ sẽ, trung bình, chạy lâu hơn nhiều so với 300 giờ — nếu lắp đúng, tra mỡ đúng, và giữ sạch. Và nếu lắp sai, bẩn, hay khô, nó có thể hỏng trong vài ngày.</p>
 <p>L10 cũng không nói gì về tiếng ồn, rung động, hay nhiệt: vòng bi có thể nằm trong L10 của nó mà vẫn chạy nóng và ồn vì lắp sai hoặc mỡ sai. Vì vậy các hướng dẫn của chúng tôi bao quát nguyên nhân hỏng, chẩn đoán tiếng ồn, bảo trì và tháo dỡ cùng với tuổi thọ: L10 là điểm khởi đầu, không phải toàn bộ câu chuyện. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-read-a-bearing-number">cách đọc số hiệu vòng bi</a> của chúng tôi giải thích số trên vành, và hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-measure-a-bearing">cách đo vòng bi</a> bao quát 3 kích thước nếu số không đọc được.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Kho vòng bi — cùng kích thước, cùng thép, cùng quy tắc L10"></p>
-<h2>5. Cách dùng L10 khi mua</h2>
+<h2 id="cách-dùng-l10-khi-mua">5. Cách dùng L10 khi mua</h2>
 <p>Dùng L10 để so sánh, không phải để dự đoán. Nếu hai vòng bi vừa cùng trục và cùng vỏ, chiếc có C cao hơn — tải trọng động cơ bản cao hơn — có L10 dài hơn ở cùng tải trọng, vì tỉ số C/P cao hơn. Vòng bi lớn hơn trong cùng dãy thường có C cao hơn, vì vậy tăng một cỡ là cách nâng tuổi thọ rẻ nhất.</p>
 <p>Đừng mua chỉ dựa vào L10. Kiểm tra lắp đặt, phớt, mỡ, và vòng cách — những thứ quyết định vòng bi có đạt L10 hay không. Vòng bi có L10 dài mà lắp sai hỏng trước vòng bi có L10 ngắn mà lắp đúng. <a href="https://huosidun.com.cn/vi/self-aligning-ball-bearings">vòng bi cầu tự lựa</a> của chúng tôi phủ lỗ 10–200 mm, đường kính ngoài 30–420 mm và chiều rộng 9–138 mm, với 253 mẫu — 129 hở và 124 kín hai mặt.</p>
-<h2>6. Gửi gì kèm yêu cầu báo giá</h2>
+<h2 id="gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</h2>
 <p>Một yêu cầu đầy đủ có 5 dòng: số vòng bi kèm các chữ; 3 kích thước nếu số không đọc được (lỗ, đường kính ngoài, chiều rộng); số lượng — đơn hàng tối thiểu 50 chiếc; ứng dụng, bằng lời đơn giản (máy làm gì, làm việc ở đâu, và trục quay nhanh bao nhiêu); và tải trọng, bằng lời đơn giản (nhẹ, trung bình, nặng, hoặc tải đo được nếu bạn có).</p>
 <p>Với đó, L10 của vòng bi bạn đang mua được tính ở tốc độ và tải trọng của bạn, và vòng bi thay thế được báo giá theo cùng số đó. Cấp chính xác là P0 tiêu chuẩn, với P6 và P5 đặt hàng, và vật liệu là thép GCr15 cacbon cao crom. <a href="https://huosidun.com.cn/vi/angular-contact-ball-bearings">vòng bi cầu tiếp xúc góc</a> của chúng tôi và hướng dẫn <a href="https://huosidun.com.cn/vi/news-sealed-vs-shielded-bearings-2rs-vs-zz">vòng bi kín so với vòng bi có nắp chắn (2RS và ZZ)</a> bao quát phần còn lại của dải — quy tắc L10 giống nhau xuyên suốt.</p>
-<h2>Câu hỏi thường gặp</h2>
+<h2 id="câu-hỏi-thường-gặp">Câu hỏi thường gặp</h2>
 <p><strong>Tuổi thọ vòng bi L10 là gì?</strong> L10 là tuổi thọ định mức: số vòng quay mà tại đó 90 trong 100 vòng bi giống hệt nhau vẫn đang chạy và 10 chiếc đã hỏng do mỏi. Đó là định mức cho một nhóm, không phải bảo đảm cho một vòng bi.</p>
 <p><strong>Công thức L10 là gì?</strong> L10 = (C/P) lập phương × 1.000.000 vòng quay, trong đó C là tải trọng động cơ bản và P là tải trọng trên vòng bi. Ở C/P = 2, L10 là 8 triệu vòng quay; ở C/P = 5, là 125 triệu.</p>
 <p><strong>Vì sao giảm một nửa tải làm vòng bi bền gấp 8 lần?</strong> Vì tuổi thọ tuân theo lập phương của tỉ số tải: nửa tải nghĩa là tỉ số C/P gấp đôi, và 2 lập phương là 8. Vì vậy vòng bi lớn hơn thường là cách rẻ nhất để có tuổi thọ dài hơn.</p>
 <p><strong>Tuổi thọ trung vị của vòng bi là bao nhiêu?</strong> Khoảng 5 lần L10. Một nửa số vòng bi trong nhóm bền hơn thế, và một nửa hỏng trước nó. L10 là điểm sống sót 90%; trung vị là điểm 50%.</p>
 <p><strong>L10 có cho biết vòng bi của tôi bền bao nhiêu giờ không?</strong> Chỉ khi bạn biết tốc độ: chia L10 tính bằng vòng quay cho số vòng quay mỗi giờ. Ở 1.500 vòng/phút, C/P = 3 cho 300 giờ; ở 3.000 vòng/phút cùng vòng bi cho khoảng 150 giờ. Hãy hỏi L10h ở tốc độ và tải trọng của bạn — được xác nhận khi hỏi hàng.</p>
 <p><strong>Bạn cần thông tin gì cho vòng bi thay thế?</strong> Số vòng bi kèm các chữ, 3 kích thước nếu số không đọc được, số lượng (đơn hàng tối thiểu 50 chiếc), ứng dụng và tốc độ, và tải trọng bằng lời đơn giản.</p>
-<h2>L10 nhìn nhanh</h2>
-<table><thead><tr><th>Gì</th><th>Con số</th></tr></thead><tbody>
+<h2 id="l10-nhìn-nhanh">L10 nhìn nhanh</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Gì</th><th>Con số</th></tr></thead><tbody>
 <tr><td>Tuổi thọ định mức L10</td><td>1 triệu vòng quay ở C/P = 1</td></tr>
 <tr><td>Tuổi thọ trung vị</td><td>Khoảng 5 lần L10</td></tr>
 <tr><td>Quy tắc tuổi thọ</td><td>Tỉ lệ nghịch với lập phương của tải</td></tr>
 <tr><td>Công bố lần đầu</td><td>1947 (Lundberg–Palmgren)</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Nguồn: Vòng bi cầu, tuổi thọ và dạng hỏng: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -231,6 +248,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Điều hướng bài viết"><span class="pn-prev">&larr; <a href="/vi/news-bearing-cage-types-steel-brass-and-polyamide">Bài viết trước: Các loại vòng cách vòng bi: thép dập, đồng thau và…</a></span><span class="pn-next"><a href="/vi/news-bearing-maintenance-schedule-and-inspection">Bài viết tiếp theo: Lịch bảo trì và kiểm tra vòng bi: quy trình thực tế</a> &rarr;</span><span class="pn-index"><a href="/vi/news">Tất cả tin tức</a> &middot; <a href="/vi/deep-groove-ball-bearings">Xem sản phẩm</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -394,5 +413,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

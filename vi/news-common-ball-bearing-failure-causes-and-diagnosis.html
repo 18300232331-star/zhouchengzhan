@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Không có kết quả"><input type="search" placeholder="Tìm sản phẩm &amp; hướng dẫn, vd: vòng bi cầu" data-root="" data-index="../en/assets/search-index-vi.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Tiếng Việt ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Hầu hết vòng bi cầu hỏng vì 1 trong 6 nguyên nhân: mỏi khi hết tuổi thọ tính toán, nhiễm bẩn, bôi trơn kém, lệch trục, hỏng khi lắp đặt hoặc ăn mòn. Bước đầu tiên luôn giống nhau — hãy nhìn vòng bi hỏng trước khi vứt nó đi: bong tróc trên rãnh lăn là mỏi, mỡ xám lẫn hạt là nhiễm bẩn, vết lõm đều đặn là lắp sai. Đơn hàng tối thiểu là 50 chiếc, và ảnh vòng bi hỏng kèm số hiệu và 3 kích thước thường đủ để báo giá thay thế.</p>
 
-<h2>1. Mỏi: vòng bi hết tuổi thọ</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Mục lục bài viết"><p class="article-toc-title">Trên trang này</p><ul><li><a href="#mỏi-vòng-bi-hết-tuổi-thọ">1. Mỏi: vòng bi hết tuổi thọ</a></li><li><a href="#nhiễm-bẩn-bụi-và-nước-lọt-vào">2. Nhiễm bẩn: bụi và nước lọt vào</a></li><li><a href="#bôi-trơn-kém-quá-ít-quá-nhiều-hoặc-sai-mỡ">3. Bôi trơn kém: quá ít, quá nhiều, hoặc sai mỡ</a></li><li><a href="#lệch-trục-và-lắp-đặt-sai">4. Lệch trục và lắp đặt sai</a></li><li><a href="#ăn-mòn-độ-ẩm-và-thời-gian-đứng-yên">5. Ăn mòn: độ ẩm và thời gian đứng yên</a></li><li><a href="#gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</a></li><li><a href="#câu-hỏi-thường-gặp">Câu hỏi thường gặp</a></li><li><a href="#các-lỗi-vòng-bi-thường-gặp-trong-nháy-mắt">Các lỗi vòng bi thường gặp trong nháy mắt</a></li></ul></nav>
+<h2 id="mỏi-vòng-bi-hết-tuổi-thọ">1. Mỏi: vòng bi hết tuổi thọ</h2>
 <p>Mỗi vòng bi cầu đều có tuổi thọ tính toán. Tải trọng danh định tối đa được đặt cho tuổi thọ 1.000.000 vòng quay, và tuổi thọ thực tế giảm theo lập phương của tải trọng — tăng gấp đôi tải trọng thì tuổi thọ giảm còn khoảng một phần tám, vì 2 mũ 3 bằng 8. Tuổi thọ định mức L10 là điểm mà 10% đã hỏng; vòng bi trung bình sống gấp khoảng 5 lần, vì vậy đa số vượt mức định mức và chỉ một ít hỏng sớm.</p>
 <p>Mỏi biểu hiện bằng bong tróc: những mảnh thép nhỏ bong khỏi rãnh lăn hoặc viên bi, bề mặt trở nên ráp và tiếng ồn tăng dần trong nhiều ngày hoặc nhiều tuần. Đây là kết thúc bình thường của một vòng bi đã chạy lâu và nặng, không phải lỗi sản phẩm. Khi vòng bi hỏng kiểu này sau thời gian dài phục vụ, hãy thay bằng cùng số hiệu — <a href="https://huosidun.com.cn/vi/news-deep-groove-ball-bearing-6200-series-sizes">bảng kích thước dòng 6200</a> của chúng tôi liệt kê kích thước — và kiểm tra tải trọng, vì vòng bi quá tải hỏng y hệt, chỉ sớm hơn.</p>
-<h2>2. Nhiễm bẩn: bụi và nước lọt vào</h2>
+<h2 id="nhiễm-bẩn-bụi-và-nước-lọt-vào">2. Nhiễm bẩn: bụi và nước lọt vào</h2>
 <p>Bụi là kẻ giết nhanh nhất sau mỏi. Hạt cứng trong mỡ làm lõm rãnh lăn mỗi khi viên bi lăn qua, và vết lõm lớn dần thành bong tróc. Nước tệ theo cách khác: nó rửa trôi mỡ, gây gỉ và biến mỡ thành xám lẫn hạt. Vòng bi chạy trong phòng bụi, gần máy mài, hoặc phớt đã hỏng thì nghi nhiễm bẩn trước tiên, rồi mới xét các nguyên nhân khác.</p>
 <p>Cách kiểm tra đơn giản và rẻ: mở vỏ ổ, nhìn mỡ và miết ngón tay qua rãnh lăn. Mỡ xám lẫn hạt, rãnh lăn ráp và tiếng mài nghĩa là nhiễm bẩn, không phải vòng bi kém. Lần sau hãy lắp vòng bi kín, hoặc sửa phớt vỏ ổ — vòng bi mới trong cùng vỏ ổ bẩn sẽ hỏng y hệt. <a href="https://huosidun.com.cn/vi/self-aligning-ball-bearings">vòng bi cầu tự lựa</a> của chúng tôi có 124 mẫu kín cả hai mặt.</p>
-<table><thead><tr><th>Dạng hỏng</th><th>Dấu hiệu đầu tiên</th><th>Kiểm tra trong vòng (giờ)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Dạng hỏng</th><th>Dấu hiệu đầu tiên</th><th>Kiểm tra trong vòng (giờ)</th></tr></thead><tbody>
 <tr><td>Mỏi</td><td>Bong tróc trên rãnh lăn</td><td>720</td></tr>
 <tr><td>Nhiễm bẩn</td><td>Tiếng mài, mỡ xám hoặc lẫn hạt</td><td>24</td></tr>
 <tr><td>Bôi trơn kém</td><td>Vòng bi nóng, mỡ khô hoặc đen</td><td>168</td></tr>
 <tr><td>Lệch trục</td><td>Tiếng ồn một phía, mòn một mép</td><td>168</td></tr>
 <tr><td>Hỏng do lắp đặt</td><td>Vết lõm đều đặn, chạy ráp</td><td>24</td></tr>
 <tr><td>Ăn mòn</td><td>Vết gỉ, chỗ ráp trên vòng</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="Vòng bi cầu tự lựa hở — kiểm tra mỡ trước khi kết luận nguyên nhân"></p>
-<h2>3. Bôi trơn kém: quá ít, quá nhiều, hoặc sai mỡ</h2>
+<h2 id="bôi-trơn-kém-quá-ít-quá-nhiều-hoặc-sai-mỡ">3. Bôi trơn kém: quá ít, quá nhiều, hoặc sai mỡ</h2>
 <p>Mỡ được dùng trong khoảng 80% vòng bi lăn, và hầu hết lỗi bôi trơn là lỗi về lượng, không phải về mỡ. Quá ít mỡ thì màng bôi trơn vỡ — kim loại chạm kim loại, vòng bi nóng lên và mỡ đen khô. Quá nhiều mỡ thì ngược lại: mỡ thừa bị khuấy, nhiệt độ tăng và mỡ lão hóa nhanh hơn. Hãy lấp 1/2–2/3 khoảng trống trong vỏ ổ ở tốc độ thấp và 1/3–1/2 ở tốc độ cao, và thêm một lượng đã đếm mỗi lần bôi trơn lại.</p>
 <p>Sai mỡ thì hiếm hơn nhưng hại không kém: các loại mỡ có chất làm đặc khác nhau có thể phá tính chất của nhau, vì vậy đừng bao giờ trộn hai loại mỡ. Nếu số hiệu trên vòng bi không đọc được, hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-measure-a-bearing">cách đo vòng bi</a> của chúng tôi chỉ cách đo mẫu. 5 kích thước dưới đây bao phủ hầu hết nhu cầu thay thế — hãy đối chiếu với vòng bi hỏng trước khi đặt hàng.</p>
-<table><thead><tr><th>Vòng bi</th><th>Lỗ × đường kính ngoài × chiều rộng (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Vòng bi</th><th>Lỗ × đường kính ngoài × chiều rộng (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. Lệch trục và lắp đặt sai</h2>
+</tbody></table></div>
+<h2 id="lệch-trục-và-lắp-đặt-sai">4. Lệch trục và lắp đặt sai</h2>
 <p>Trục không vuông góc với vỏ ổ sẽ dồn tải lên một mép vòng bi, và mòn xuất hiện ở mép đó trước tiên. Vòng bi kêu, nóng một phía và hỏng sớm — và vòng bi thay thế cũng hỏng y hệt cho đến khi sửa xong độ đồng trục. Hãy kiểm tra vai trục, lỗ vỏ ổ và độ lắp trước khi đổ lỗi cho vòng bi.</p>
 <p>Hỏng do lắp đặt xảy ra ngay ngày 1 và trả giá sau nhiều tháng. Đập vòng bi bằng búa, hoặc ép qua vòng sai để lực đi qua viên bi, sẽ để lại vết lõm trên rãnh lăn — đó là brinelling. Vòng bi chỉ lắc qua một cung ngắn khi máy đứng yên có thể bị brinelling giả, khi rung động đẩy mỡ ra và để lại vết tương ứng. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-install-a-ball-bearing">cách lắp vòng bi cầu</a> của chúng tôi trình bày cách lắp không để lực qua con lăn, và hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-read-a-bearing-number">cách đọc số hiệu vòng bi</a> giải thích số hiệu trên vòng.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Dây chuyền mài — rãnh lăn được mài theo cấp chính xác đã công bố trước khi lắp ráp"></p>
-<h2>5. Ăn mòn: độ ẩm và thời gian đứng yên</h2>
+<h2 id="ăn-mòn-độ-ẩm-và-thời-gian-đứng-yên">5. Ăn mòn: độ ẩm và thời gian đứng yên</h2>
 <p>Gỉ chỉ cần độ ẩm và thời gian. Vòng bi để trong kho ẩm, hoặc máy đứng yên nhiều tháng ở nơi ẩm ướt, sẽ gỉ ngay chỗ viên bi chạm rãnh lăn — và lần chạy đầu tiên sau đó sẽ nghiền gỉ vào trong. Vết gỉ dễ thấy: đốm nâu trên vòng, chỗ ráp khi sờ, và vòng bi quay tay thấy sạn.</p>
 <p>Phòng ngừa là bảo quản, không phải sửa chữa: giữ vòng bi trong bao bì gốc, ở nơi khô, và xoay tay máy đứng yên vài tuần một lần để viên bi tựa vào điểm mới. <a href="https://huosidun.com.cn/vi/news-bearing-storage-and-handling-guide">hướng dẫn bảo quản và xử lý vòng bi</a> của chúng tôi nêu quy trình bảo quản. Vòng bi đã gỉ là vòng bi đã hỏng — lau gỉ không khôi phục được rãnh lăn, vì vậy hãy thay nó.</p>
-<h2>6. Gửi gì kèm yêu cầu báo giá</h2>
+<h2 id="gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</h2>
 <p>Một yêu cầu đầy đủ có 6 dòng: số hiệu vòng bi kèm chữ cái — hở, có nắp chắn hoặc kín — không chỉ số hiệu; 3 kích thước nếu số hiệu không đọc được (lỗ, đường kính ngoài, chiều rộng); số lượng — đơn hàng tối thiểu 50 chiếc; ứng dụng, bằng lời đơn giản (máy làm gì và làm việc ở đâu); ảnh vòng bi hỏng, nhất là rãnh lăn và mỡ; và điều kiện chạy — nhiệt độ, số giờ mỗi ngày, nơi sạch, bụi hay ẩm.</p>
 <p>Với những thông tin đó, nguyên nhân thường rõ chỉ sau một cái nhìn, và vòng bi thay thế được báo giá theo cùng số hiệu. <a href="https://huosidun.com.cn/vi/deep-groove-ball-bearings">vòng bi cầu rãnh sâu</a> của chúng tôi có lỗ từ 10 đến 400 mm, và <a href="https://huosidun.com.cn/vi/self-aligning-ball-bearings">vòng bi cầu tự lựa</a> có lỗ 10–200 mm, đường kính ngoài 30–420 mm và chiều rộng 9–138 mm. Cấp chính xác là P0 theo tiêu chuẩn, P6 và P5 theo đơn đặt hàng, vật liệu là thép GCr15 cacbon cao chứa crôm. Nguyên nhân chính xác và mẫu mã được xác nhận khi yêu cầu.</p>
-<h2>Câu hỏi thường gặp</h2>
+<h2 id="câu-hỏi-thường-gặp">Câu hỏi thường gặp</h2>
 <p><strong>Nguyên nhân phổ biến nhất khiến vòng bi cầu hỏng là gì?</strong> Mỏi, nhiễm bẩn và sự cố bôi trơn chiếm đa số hỏng hóc trong vận hành. Mỏi là kết thúc bình thường của tuổi thọ dài; hỏng do nhiễm bẩn và bôi trơn thường nghĩa là vỏ ổ, phớt hoặc quy trình tra mỡ cần sửa, không chỉ vòng bi.</p>
 <p><strong>Làm sao biết vòng bi hỏng do nhiễm bẩn?</strong> Mở vỏ ổ và nhìn mỡ: mỡ xám lẫn hạt, rãnh lăn ráp và tiếng mài là dấu hiệu nhiễm bẩn. Nếu mỡ sạch mà rãnh lăn bong tróc thì nguyên nhân là mỏi.</p>
 <p><strong>Vòng bi kêu có chạy tiếp được không?</strong> Vòng bi mới bắt đầu kêu có thể chạy thêm một thời gian ngắn trong khi chờ hàng thay thế, nhưng hãy lên kế hoạch thay trong vài ngày, không phải vài tháng — kiểm tra trong 24 giờ nếu tiếng mài, trong 168 giờ nếu chỉ kêu nhẹ. Vòng bi chạy nóng hoặc ráp thì nên dừng, đừng cố chạy.</p>
 <p><strong>Bong tróc trông như thế nào?</strong> Bong tróc trông như những mảnh thép nhỏ mất khỏi rãnh lăn, để lại hố ráp sờ thấy bằng ngón tay. Nó bắt đầu nhỏ rồi lớn dần: tiếng ồn tăng trong nhiều ngày hoặc nhiều tuần khi càng nhiều mảnh bong ra.</p>
 <p><strong>Vòng bi cầu nên dùng được bao lâu?</strong> Tuổi thọ định mức được đặt theo tải trọng danh định cho 1.000.000 vòng quay, và vòng bi trung bình sống gấp khoảng 5 lần tuổi thọ định mức. Tuổi thọ thực tế phụ thuộc vào tải trọng — tăng gấp đôi tải trọng thì tuổi thọ giảm còn khoảng một phần tám — và nhiễm bẩn, bôi trơn. Tuổi thọ chính xác của một vòng bi cụ thể được xác nhận khi yêu cầu.</p>
 <p><strong>Cần thông tin gì để thay vòng bi hỏng?</strong> Số hiệu vòng bi kèm chữ cái, 3 kích thước nếu số hiệu không đọc được, số lượng (đơn hàng tối thiểu 50 chiếc), ứng dụng, và ảnh vòng bi hỏng cho thấy rãnh lăn và mỡ. Với những thông tin đó, vòng bi thay thế thường được báo giá theo cùng số hiệu.</p>
-<h2>Các lỗi vòng bi thường gặp trong nháy mắt</h2>
-<table><thead><tr><th>Dạng hỏng</th><th>Dấu hiệu đầu tiên</th><th>Kiểm tra đầu tiên</th></tr></thead><tbody>
+<h2 id="các-lỗi-vòng-bi-thường-gặp-trong-nháy-mắt">Các lỗi vòng bi thường gặp trong nháy mắt</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Dạng hỏng</th><th>Dấu hiệu đầu tiên</th><th>Kiểm tra đầu tiên</th></tr></thead><tbody>
 <tr><td>Mỏi</td><td>Bong tróc trên rãnh lăn</td><td>Số giờ chạy so với tuổi thọ định mức</td></tr>
 <tr><td>Nhiễm bẩn</td><td>Mỡ xám lẫn hạt</td><td>Phớt và vỏ ổ</td></tr>
 <tr><td>Bôi trơn kém</td><td>Chạy nóng, mỡ khô</td><td>Loại và lượng mỡ</td></tr>
 <tr><td>Lệch trục</td><td>Mòn một mép</td><td>Độ đồng trục của trục và vỏ ổ</td></tr>
 <tr><td>Hỏng do lắp đặt</td><td>Vết lõm đều đặn</td><td>Cách vòng bi được lắp</td></tr>
 <tr><td>Ăn mòn</td><td>Vết gỉ</td><td>Bảo quản và độ ẩm</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Nguồn: Vòng bi cầu, tuổi thọ mỏi và các dạng hỏng: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Điều hướng bài viết"><span class="pn-prev">&larr; <a href="/vi/news-bearing-noise-and-vibration-diagnosis">Bài viết trước: Chẩn đoán tiếng ồn và rung động vòng bi: mỗi âm thanh có ý…</a></span><span class="pn-next"><a href="/vi/news-deep-groove-ball-bearings-for-conveyors">Bài viết tiếp theo: Vòng bi cầu rãnh sâu cho băng tải</a> &rarr;</span><span class="pn-index"><a href="/vi/news">Tất cả tin tức</a> &middot; <a href="/vi/deep-groove-ball-bearings">Xem sản phẩm</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

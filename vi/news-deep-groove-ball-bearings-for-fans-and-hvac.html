@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Trang chủ</a></li><li><a href="products">Sản phẩm</a></li><li><a href="selection">Tìm kiếm model</a></li><li class="active"><a href="news">Tin tức</a></li><li><a href="about">Về chúng tôi</a></li><li><a href="factory">Nhà máy của chúng tôi</a></li><li><a href="contact">Liên hệ</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Không có kết quả"><input type="search" placeholder="Tìm sản phẩm &amp; hướng dẫn, vd: vòng bi cầu" data-root="" data-index="../en/assets/search-index-vi.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Tiếng Việt ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Hầu hết quạt và thiết bị HVAC chạy bằng vòng bi cầu rãnh sâu: một vòng bi ở mỗi đầu trục quạt, thường kín hoặc có chắn, tra mỡ trọn đời. Vòng bi không thay đổi theo quạt — thứ thay đổi là phớt, mỡ, và tần suất bạn kiểm tra nó. Thiết bị xử lý không khí sạch dùng vòng bi có chắn kiểm tra mỗi 168 giờ; quạt hút bụi dùng vòng bi kín kiểm tra mỗi 720 giờ. Đơn hàng tối thiểu là 50 chiếc.</p>
 
-<h2>1. Vì sao quạt cần vòng bi đúng</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Mục lục bài viết"><p class="article-toc-title">Trên trang này</p><ul><li><a href="#vì-sao-quạt-cần-vòng-bi-đúng">1. Vì sao quạt cần vòng bi đúng</a></li><li><a href="#quạt-nào-khoảng-kiểm-tra-nào">2. Quạt nào, khoảng kiểm tra nào</a></li><li><a href="#mỡ-cho-vòng-bi-quạt">3. Mỡ cho vòng bi quạt</a></li><li><a href="#kín-hay-có-chắn">4. Kín hay có chắn</a></li><li><a href="#thứ-gì-giết-vòng-bi-quạt">5. Thứ gì giết vòng bi quạt</a></li><li><a href="#gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</a></li><li><a href="#câu-hỏi-thường-gặp">Câu hỏi thường gặp</a></li><li><a href="#vòng-bi-quạt-nhìn-nhanh">Vòng bi quạt nhìn nhanh</a></li></ul></nav>
+<h2 id="vì-sao-quạt-cần-vòng-bi-đúng">1. Vì sao quạt cần vòng bi đúng</h2>
 <p>Vòng bi quạt làm việc ở nơi tệ nhất trong tòa nhà: nó nằm trong luồng không khí, chạy cả ngày lẫn đêm, và không ai nhìn tới cho đến khi quạt dừng. Tải nhẹ — trục quạt mang ít trọng lượng — nên vòng bi được chọn theo phớt và mỡ, không phải theo tải trọng định mức. Thứ giết vòng bi quạt hầu như không bao giờ là tải: đó là bụi trong mỡ, nước trong vỏ, hoặc mỡ đã khô.</p>
 <p>Vì vậy vòng bi cầu rãnh sâu là vòng bi quạt tiêu chuẩn: rẻ, êm, chịu được chút lệch trục, và được làm với mọi kích thước quạt cần — lỗ 10–200 mm, đường kính ngoài 30–420 mm, chiều rộng 9–138 mm. <a href="https://huosidun.com.cn/vi/deep-groove-ball-bearings">vòng bi cầu rãnh sâu</a> của chúng tôi phủ lỗ từ 10 đến 400 mm, và cùng vòng bi phục vụ quạt phòng nhỏ và thiết bị xử lý không khí lớn — chỉ kích thước thay đổi.</p>
-<h2>2. Quạt nào, khoảng kiểm tra nào</h2>
+<h2 id="quạt-nào-khoảng-kiểm-tra-nào">2. Quạt nào, khoảng kiểm tra nào</h2>
 <p>Không phải quạt nào cũng cần chú ý như nhau. Quạt tháp giải nhiệt và quạt thiết bị xử lý không khí chạy trong không khí ẩm hoặc bụi và được kiểm tra mỗi 168 giờ — khoảng một lần một tuần. Quạt ly tâm, quạt hướng trục và quạt hút trong không khí thường được kiểm tra mỗi 720 giờ — khoảng một lần một tháng. Bảng cho quy trình gợi ý cho 5 loại quạt người mua gặp nhiều nhất; khoảng chính xác cho một quạt cụ thể được xác nhận khi hỏi hàng.</p>
 <p>Việc kiểm tra ngắn gọn: nghe tiếng ồn, sờ nhiệt, và nhìn mỡ rò ra khỏi phớt. Vòng bi kêu vo vo, chạy nóng, hoặc rò rỉ là vòng bi cần thay — đừng đợi nó kẹt, vì vòng bi quạt kẹt sẽ dừng toàn bộ thiết bị. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-install-a-ball-bearing">cách lắp vòng bi cầu</a> của chúng tôi giải thích cách lắp vòng bi thay thế mà không làm hỏng nó.</p>
-<table><thead><tr><th>Loại quạt</th><th>Kiểm tra mỗi (giờ)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Loại quạt</th><th>Kiểm tra mỗi (giờ)</th></tr></thead><tbody>
 <tr><td>Quạt ly tâm</td><td>720</td></tr>
 <tr><td>Quạt hướng trục</td><td>720</td></tr>
 <tr><td>Quạt thiết bị xử lý không khí</td><td>168</td></tr>
 <tr><td>Quạt hút</td><td>720</td></tr>
 <tr><td>Quạt tháp giải nhiệt</td><td>168</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="Vòng bi cầu rãnh sâu có chắn — vòng bi tiêu chuẩn cho hầu hết quạt"></p>
-<h2>3. Mỡ cho vòng bi quạt</h2>
+<h2 id="mỡ-cho-vòng-bi-quạt">3. Mỡ cho vòng bi quạt</h2>
 <p>Mỡ được dùng trong khoảng 80% vòng bi lăn, và vòng bi quạt là trường hợp điển hình: kín trọn đời, không tra mỡ lại, không cần chú ý. Mỡ phải khớp với nhiệt: mỡ dùng chung, dầu khoáng, phủ -10 đến 110 °C, phù hợp hầu hết quạt; mỡ nhiệt độ rộng, dầu tổng hợp, phủ -40 đến 130 °C, phù hợp quạt chạy nóng hoặc đứng trong lạnh. Chọn mỡ theo mức nóng nhất vòng bi đạt tới, không phải theo trung bình.</p>
 <p>Vòng bi kín giữ mỡ bên trong và bụi bên ngoài, nên phù hợp phòng quạt bụi; vòng bi có chắn để chút mỡ thoát ra và chút không khí vào, nên phù hợp thiết bị xử lý không khí sạch. Vòng bi hở cần tra mỡ lại và là lựa chọn sai cho quạt không ai nhìn tới. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-sealed-vs-shielded-bearings-2rs-vs-zz">vòng bi kín so với vòng bi có nắp chắn (2RS và ZZ)</a> của chúng tôi giải thích phớt đi kèm mỗi quạt, và <a href="https://huosidun.com.cn/vi/self-aligning-ball-bearings">vòng bi cầu tự lựa</a> của chúng tôi phủ các kích thước mà trục cong chút ít.</p>
-<h2>4. Kín hay có chắn</h2>
+<h2 id="kín-hay-có-chắn">4. Kín hay có chắn</h2>
 <p>Kín nghĩa là vòng bi đóng cả hai mặt bằng phớt cao su: không bụi vào, không mỡ ra, và vòng bi chạy cho đến khi mỡ dùng hết. Có chắn nghĩa là tấm chắn kim loại với khe nhỏ: chút mỡ thoát ra, chút bụi vào, nhưng vòng bi chạy mát hơn và tự do hơn. Với quạt, lựa chọn đơn giản: không khí bụi hoặc ẩm, kín; không khí sạch, có chắn.</p>
 <p>Đừng rửa vòng bi kín bằng vòi và đừng mở nó để thêm mỡ — phớt là sự bảo vệ của vòng bi, và một khi vỡ, vòng bi trở thành vòng bi hở với mỡ bẩn. Nếu vòng bi kín ồn, hãy thay nó: mỡ bên trong đã hết và không thể châm thêm. <a href="https://huosidun.com.cn/vi/angular-contact-ball-bearings">vòng bi cầu tiếp xúc góc</a> của chúng tôi dùng cùng phớt, và hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-read-a-bearing-number">cách đọc số hiệu vòng bi</a> của chúng tôi giải thích các chữ cho biết vòng bi có phớt nào.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="Vòng bi cầu rãnh sâu hở — vòng bi hở phù hợp thiết bị xử lý không khí sạch"></p>
-<h2>5. Thứ gì giết vòng bi quạt</h2>
+<h2 id="thứ-gì-giết-vòng-bi-quạt">5. Thứ gì giết vòng bi quạt</h2>
 <p>3 kẻ giết là bụi, nước và nhiệt. Bụi lọt qua phớt mòn và mài rãnh; nước vào qua tháp giải nhiệt hoặc rò rỉ mái nhà và làm gỉ các viên bi; nhiệt làm khô mỡ cho đến khi vòng bi chạy kim loại trên kim loại. Cả 3 đều cảnh báo trước giống nhau: tiếng ồn. Vòng bi quạt tháng trước còn êm mà tháng này kêu vo vo đang báo nó sắp hỏng.</p>
 <p>Cách sửa giống nhau trong cả 3 trường hợp: thay vòng bi, và sửa nguyên nhân — phớt tốt hơn cho bụi, nắp che cho nước, mỡ mát hơn cho nhiệt. Đừng lắp cùng vòng bi vào cùng điều kiện và mong kết quả khác. 5 kích thước dưới đây phủ hầu hết thay thế quạt, nên phụ tùng trên kệ thường là một trong số đó — kiểm tra số trên vòng bi cũ trước khi đặt hàng:</p>
-<table><thead><tr><th>Vòng bi</th><th>Lỗ × đường kính ngoài × chiều rộng (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Vòng bi</th><th>Lỗ × đường kính ngoài × chiều rộng (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. Gửi gì kèm yêu cầu báo giá</h2>
+</tbody></table></div>
+<h2 id="gửi-gì-kèm-yêu-cầu-báo-giá">6. Gửi gì kèm yêu cầu báo giá</h2>
 <p>Một yêu cầu đầy đủ có 5 dòng: số vòng bi kèm các chữ; 3 kích thước nếu số không đọc được (lỗ, đường kính ngoài, chiều rộng); số lượng — đơn hàng tối thiểu 50 chiếc; loại quạt, bằng lời đơn giản (ly tâm, hướng trục, thiết bị xử lý không khí, hút, hoặc tháp giải nhiệt); và không khí sạch, bụi hay ẩm, và quạt có chạy nóng không.</p>
 <p>Với đó, phớt và mỡ được khớp với quạt, và vòng bi thay thế được báo giá theo cùng số đó. Cấp chính xác là P0 tiêu chuẩn, với P6 và P5 đặt hàng, và vật liệu là thép GCr15 cacbon cao crom. Hướng dẫn <a href="https://huosidun.com.cn/vi/news-how-to-measure-a-bearing">cách đo vòng bi</a> của chúng tôi bao quát 3 kích thước nếu số không đọc được — và L10 của vòng bi bạn đang mua tuân theo cùng quy tắc như mọi vòng bi cầu.</p>
-<h2>Câu hỏi thường gặp</h2>
+<h2 id="câu-hỏi-thường-gặp">Câu hỏi thường gặp</h2>
 <p><strong>Quạt dùng vòng bi nào?</strong> Vòng bi cầu rãnh sâu, thường kín hoặc có chắn, tra mỡ trọn đời. Một vòng bi ở mỗi đầu trục quạt. Kích thước phụ thuộc vào trục — lỗ 10–200 mm, đường kính ngoài 30–420 mm, chiều rộng 9–138 mm.</p>
 <p><strong>Kín hay có chắn cho vòng bi quạt?</strong> Kín cho không khí bụi hoặc ẩm, có chắn cho không khí sạch. Vòng bi kín giữ bụi ngoài và mỡ trong; vòng bi có chắn chạy mát hơn nhưng để chút bụi vào. Với quạt không ai nhìn tới, kín là lựa chọn an toàn hơn.</p>
 <p><strong>Nên kiểm tra vòng bi quạt bao lâu một lần?</strong> Theo quy trình gợi ý: quạt thiết bị xử lý không khí và tháp giải nhiệt mỗi 168 giờ, quạt ly tâm, hướng trục và hút mỗi 720 giờ. Khoảng chính xác cho một quạt cụ thể được xác nhận khi hỏi hàng.</p>
 <p><strong>Mỡ nào phù hợp vòng bi quạt?</strong> Mỡ dùng chung, dầu khoáng, phủ -10 đến 110 °C và phù hợp hầu hết quạt. Mỡ nhiệt độ rộng, dầu tổng hợp, phủ -40 đến 130 °C và phù hợp quạt chạy nóng hoặc đứng trong lạnh. Chọn theo mức nóng nhất vòng bi đạt tới.</p>
 <p><strong>Vì sao vòng bi quạt của tôi hỏng?</strong> Bụi, nước hoặc nhiệt — 3 kẻ giết. Bụi mài rãnh, nước làm gỉ các viên bi, nhiệt làm khô mỡ. Cả 3 đều cảnh báo trước bằng tiếng ồn: vòng bi tháng trước còn êm mà tháng này kêu vo vo đang hỏng.</p>
 <p><strong>Bạn cần thông tin gì cho vòng bi quạt thay thế?</strong> Số vòng bi kèm các chữ, 3 kích thước nếu số không đọc được, số lượng (đơn hàng tối thiểu 50 chiếc), loại quạt bằng lời đơn giản, và không khí sạch, bụi hay ẩm.</p>
-<h2>Vòng bi quạt nhìn nhanh</h2>
-<table><thead><tr><th>Gì</th><th>Con số</th></tr></thead><tbody>
+<h2 id="vòng-bi-quạt-nhìn-nhanh">Vòng bi quạt nhìn nhanh</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Gì</th><th>Con số</th></tr></thead><tbody>
 <tr><td>Mỡ dùng chung</td><td>-10 đến 110 °C</td></tr>
 <tr><td>Mỡ nhiệt độ rộng</td><td>-40 đến 130 °C</td></tr>
 <tr><td>Khoảng kiểm tra</td><td>168–720 giờ</td></tr>
 <tr><td>Đơn hàng tối thiểu</td><td>50 chiếc</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Nguồn: Vòng bi cầu, tuổi thọ và dạng hỏng: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -233,6 +250,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Điều hướng bài viết"><span class="pn-prev">&larr; <a href="/vi/news-deep-groove-ball-bearings-for-conveyors">Bài viết trước: Vòng bi cầu rãnh sâu cho băng tải</a></span><span class="pn-next"><a href="/vi/news-how-to-lubricate-a-ball-bearing">Bài viết tiếp theo: Cách Bôi Trơn Vòng Bi: Mỡ, Dầu và Chu Kỳ Bôi Trơn Lại</a> &rarr;</span><span class="pn-index"><a href="/vi/news">Tất cả tin tức</a> &middot; <a href="/vi/deep-groove-ball-bearings">Xem sản phẩm</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -396,5 +415,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
