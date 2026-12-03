@@ -899,3 +899,28 @@ img { max-width: 100%; height: auto; }
 
 /* Audit 2026-11-22 #19: LINE icon same size as WhatsApp (40px circle) */
 .social-links a.social-line span{width:40px!important;height:40px!important;border-radius:50%!important;font-size:11px!important;}
+
+/* Site search styles (nav-package, 2026-12-03).
+ * Copied from the Korea stations (cmgloves.cn / cmvest.cn assets/site.css),
+ * which already ship these rules. Append to the site CSS once; the injector
+ * skips the append when `.search{` is already present.
+ * Shoe/towel: append to assets/site.css (mobile breakpoint 1024px, same as
+ * their nav.main collapse). Bearing: append to en/assets/css/style.css
+ * (mobile breakpoint 768px, same as its .nav-menu collapse) and use the
+ * bearing-only rules at the end (li.search reset).
+ */
+.search{position:relative;flex:none}
+.search input{width:180px;padding:8px 12px;border:1px solid #d3dce6;border-radius:999px;font-size:13.5px;font-family:inherit}
+.search input:focus{outline:none;border-color:#1565d8;box-shadow:0 0 0 3px rgba(21,101,216,.15)}
+.search-results{position:absolute;top:42px;right:0;width:300px;background:#fff;border:1px solid #dde5ec;border-radius:12px;box-shadow:0 12px 30px rgba(15,42,74,.16);overflow:hidden;display:none;z-index:70}
+.search-results.open{display:block}
+.search-results a{display:block;padding:10px 14px;font-size:14px;color:#1c2b39;border-bottom:1px solid #eef2f6;text-decoration:none}
+.search-results a:last-child{border-bottom:0}
+.search-results a:hover{background:#e8f1f8;text-decoration:none}
+.search-results a span{display:block;font-size:12px;color:#6b7a88}
+.search-results .none{padding:12px 14px;font-size:14px;color:#6b7a88}
+/* Shoe / towel: nav collapses at 1024px (nav.main.open is the burger menu). */
+@media (max-width:1024px){.search{width:100%;margin:6px 0}.search input{width:100%}.search-results{left:0;right:0;width:auto}}
+/* Bearing only: search lives in a <li> inside ul.nav-menu; nav collapses at 768px. */
+.nav-menu li.search{list-style:none}
+@media (max-width:768px){.nav-menu li.search{padding:10px 20px}.nav-menu li.search .search-results{left:20px;right:20px;width:auto}}
