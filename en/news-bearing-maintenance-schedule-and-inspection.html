@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">Home</a></li><li><a href="products">Products</a></li><li><a href="selection">Model Search</a></li><li class="active"><a href="news">News</a></li><li><a href="about">About Us</a></li><li><a href="factory">Our Factory</a></li><li><a href="contact">Contact</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="No results found"><input type="search" placeholder="Search products &amp; guides, e.g. ball bearings" data-root="" data-index="assets/search-index-en.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">English ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>A bearing maintenance schedule is 6 checks on a clock: listen every 24 hours, feel the heat every 168 hours, look at the grease and the seals every 720 hours, run a full inspection every 2160 hours, and review the log once a year — 8760 hours of round-the-clock running. The routine costs minutes and catches most failures while the bearing can still be saved. Minimum order is 50 pieces, so keep spares on the shelf, not on order.</p>
 
-<h2>1. Every 24 hours: listen</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Article contents"><p class="article-toc-title">On this page</p><ul><li><a href="#every-24-hours-listen">1. Every 24 hours: listen</a></li><li><a href="#every-168-hours-feel-the-heat">2. Every 168 hours: feel the heat</a></li><li><a href="#every-720-hours-look-at-the-grease-and-the-seals">3. Every 720 hours: look at the grease and the seals</a></li><li><a href="#every-2160-hours-full-inspection">4. Every 2160 hours: full inspection</a></li><li><a href="#heat-and-grease-the-two-adjustments">5. Heat and grease: the two adjustments</a></li><li><a href="#what-to-send-with-your-inquiry">6. What to send with your inquiry</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#bearing-maintenance-at-a-glance">Bearing maintenance at a glance</a></li></ul></nav>
+<h2 id="every-24-hours-listen">1. Every 24 hours: listen</h2>
 <p>Listening is the cheapest check there is, and it is the one that catches failures first. Walk past the machine once a day and listen at the housing for a new sound — grinding, clicking, squealing, humming, knocking, rattling. A sound that was not there yesterday is a work order today, not a note for next week. The crew member who walks past the machine every day knows its normal sound better than any meter.</p>
 <p>Write the sound down in plain words and the date. A log that says "grinding started 3 December" is worth more than a memory that says "it has been noisy for a while". If the sound is grinding or squealing, act within 24 hours; if it is a light hum, you have about 720 hours to plan. Our <a href="https://huosidun.com.cn/en/deep-groove-ball-bearings">deep groove ball bearings</a> cover bores from 10 to 400 mm, so the replacement is usually the same number.</p>
-<h2>2. Every 168 hours: feel the heat</h2>
+<h2 id="every-168-hours-feel-the-heat">2. Every 168 hours: feel the heat</h2>
 <p>Once a week, feel the housing with the back of your hand and compare the 2 sides of the same machine. A bearing that runs hotter than its neighbours has a problem — too little grease, too much grease, or a load on one edge. A difference you can feel is a difference worth chasing, and it costs nothing to find.</p>
 <p>Heat is also the first sign that the grease is ageing out: the bearing runs a little hotter each week until the film breaks. Do not wait for smoke. If one bearing is clearly hotter than the rest, check the grease and the alignment that week. The table below is the whole routine — 6 checks, 6 intervals, and nothing else to remember.</p>
-<table><thead><tr><th>Check</th><th>Every (hours)</th><th>What to look for</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Check</th><th>Every (hours)</th><th>What to look for</th></tr></thead><tbody>
 <tr><td>Listen for a new noise</td><td>Any new sound, any change</td><td>24</td></tr>
 <tr><td>Feel the housing heat</td><td>One side hotter than the other</td><td>168</td></tr>
 <tr><td>Look at the grease</td><td>Grey, gritty, dry or black grease</td><td>720</td></tr>
 <tr><td>Check seals and housing</td><td>Cracked seals, loose bolts, leaks</td><td>720</td></tr>
 <tr><td>Full inspection, turn by hand</td><td>Rough spots, catching, play</td><td>2160</td></tr>
 <tr><td>Yearly review of the log</td><td>Sounds growing, heat rising</td><td>8760</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="Sealed deep groove ball bearing — sealed bearings are checked, never greased"></p>
-<h2>3. Every 720 hours: look at the grease and the seals</h2>
+<h2 id="every-720-hours-look-at-the-grease-and-the-seals">3. Every 720 hours: look at the grease and the seals</h2>
 <p>Once a month, open the housing and look at the grease and the seals. Good grease is smooth and the colour it started; grey or gritty grease means contamination, black and dry grease means the film broke long ago. Check the seals for cracks and the housing bolts for looseness — a cracked seal lets dirt in, and dirt is the fastest killer after fatigue.</p>
 <p>Sealed bearings get a look, never grease: a bearing sealed on both sides is greased for life at the factory, and forcing grease past the seal only damages it. Open bearings take a counted amount of fresh grease — fill 1/2–2/3 of the housing free space at lower speeds and 1/3–1/2 at higher speeds. Grease is used in about 80% of rolling bearings, and the exact grease and interval for a given bearing are confirmed at inquiry.</p>
-<h2>4. Every 2160 hours: full inspection</h2>
+<h2 id="every-2160-hours-full-inspection">4. Every 2160 hours: full inspection</h2>
 <p>Every 3 months of round-the-clock running — 2160 hours — stop the machine and inspect properly. Turn the shaft by hand: a good bearing turns smooth and quiet, a failed one feels rough or catches at one point in the turn. Look at the raceway for flaking and at the grease for grit. Check the shaft shoulder and the housing bore for wear, because a worn fit kills the replacement too.</p>
 <p>This is also the moment to check the numbers: the bearing number with its letters, and the 3 sizes if the number is not readable — bore, outside diameter, width. Our <a href="https://huosidun.com.cn/en/news-how-to-measure-a-bearing">how to measure a bearing</a> guide shows how to measure a sample. The 5 sizes below cover most replacements, so the spare on the shelf is usually one of these:</p>
-<table><thead><tr><th>Bearing</th><th>Bore × outside diameter × width (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Bearing</th><th>Bore × outside diameter × width (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="Warehouse — spares kept dry in their original packing stay good until needed"></p>
-<h2>5. Heat and grease: the two adjustments</h2>
+<h2 id="heat-and-grease-the-two-adjustments">5. Heat and grease: the two adjustments</h2>
 <p>Two conditions move every interval in the table. Heat first: above 70 °C, halve the replenishment interval for every 15 °C increase — a bearing at 85 °C needs grease twice as often as the same bearing at 70 °C. Sealing second: a shielded bearing or good external seals keep the interval at 0.8 of the base, an open bearing with moderate seals at 0.5, and an open bearing with poor seals at 0.3. A vertical shaft halves the interval again.</p>
 <p>Match the grease to the temperature as well: a general-purpose grease, mineral oil based, covers -10 to 110 °C, while a wide-temperature grease, synthetic oil based, covers -40 to 130 °C. After greasing, run the machine 10 to 30 minutes so excess grease vents out, then refit the drain plug. Our <a href="https://huosidun.com.cn/en/news-sealed-vs-shielded-bearings-2rs-vs-zz">sealed vs shielded bearings (2RS vs ZZ)</a> guide explains which sealing fits which place.</p>
-<h2>6. What to send with your inquiry</h2>
+<h2 id="what-to-send-with-your-inquiry">6. What to send with your inquiry</h2>
 <p>A complete inquiry has 6 lines: the bearing number with the letters — open, shielded, or sealed — not the number alone; the 3 sizes if the number is not readable (bore, outside diameter, width); the quantity — minimum order 50 pieces; the application, in plain words (what the machine does and where it works); the maintenance log, in short (what sound, what heat, what the grease looked like, and when); and the running conditions — temperature, hours per day, and whether the place is clean, dusty or wet.</p>
 <p>With that, the cause is usually clear in one look, and the replacement is quoted from the same number. Our <a href="https://huosidun.com.cn/en/self-aligning-ball-bearings">self-aligning ball bearings</a> cover bore 10–200 mm, outside diameter 30–420 mm and width 9–138 mm, with 253 models — 129 open and 124 sealed on both sides. Precision class is P0 as standard, with P6 and P5 to order, and the material is GCr15 high-carbon chromium steel. Exact grease, interval and model are confirmed at inquiry.</p>
-<h2>Frequently asked questions</h2>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <p><strong>How often should I check a ball bearing?</strong> Listen every 24 hours, feel the heat every 168 hours, look at the grease and seals every 720 hours, and run a full inspection every 2160 hours. Review the log once a year — 8760 hours of round-the-clock running.</p>
 <p><strong>What does grey grease mean?</strong> Grey or gritty grease means contamination: dirt or water got in. Check the seals and the housing, and fit a sealed bearing next time if the place is dusty or wet.</p>
 <p><strong>Can I grease a sealed bearing?</strong> No. A bearing sealed on both sides is greased at the factory for its life. Check it like any other bearing, but do not force grease past the seal — replace it at the end of its life.</p>
 <p><strong>How often should I relubricate an open bearing?</strong> It depends on temperature and sealing. Above 70 °C, halve the interval for every 15 °C increase; a shielded bearing keeps 0.8 of the base interval, an open bearing with poor seals only 0.3. The exact interval for a given bearing is confirmed at inquiry.</p>
 <p><strong>What temperature grease do I need?</strong> A general-purpose grease, mineral oil based, covers -10 to 110 °C; a wide-temperature grease, synthetic oil based, covers -40 to 130 °C. Match the grease to the hottest temperature the bearing reaches.</p>
 <p><strong>What information do you need for a replacement bearing?</strong> The bearing number with its letters, the 3 sizes if the number is not readable, the quantity (minimum order 50 pieces), the application, and the maintenance log in short — sound, heat, grease, and when it started.</p>
-<h2>Bearing maintenance at a glance</h2>
-<table><thead><tr><th>Task</th><th>Every</th><th>Tool</th></tr></thead><tbody>
+<h2 id="bearing-maintenance-at-a-glance">Bearing maintenance at a glance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Task</th><th>Every</th><th>Tool</th></tr></thead><tbody>
 <tr><td>Listen</td><td>24 hours</td><td>Ears</td></tr>
 <tr><td>Feel the heat</td><td>168 hours</td><td>Back of the hand</td></tr>
 <tr><td>Check the grease</td><td>720 hours</td><td>Eyes</td></tr>
 <tr><td>Check seals</td><td>720 hours</td><td>Eyes and wrench</td></tr>
 <tr><td>Full inspection</td><td>2160 hours</td><td>Hands and log</td></tr>
 <tr><td>Yearly review</td><td>8760 hours</td><td>The log</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -248,6 +265,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Article navigation"><span class="pn-prev">&larr; <a href="/en/news-bearing-life-basics-l10-rating-life">Previous article: Bearing Life Basics: What L10 Rating Life Means</a></span><span class="pn-next"><a href="/en/news-bearing-material-gcr15-steel-explained">Next article: GCr15 Bearing Steel Explained: Composition, Hardness and…</a> &rarr;</span><span class="pn-index"><a href="/en/news">All news</a> &middot; <a href="/en/deep-groove-ball-bearings">Browse products</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -411,5 +430,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

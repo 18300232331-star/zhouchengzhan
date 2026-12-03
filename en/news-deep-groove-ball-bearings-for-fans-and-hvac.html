@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">Home</a></li><li><a href="products">Products</a></li><li><a href="selection">Model Search</a></li><li class="active"><a href="news">News</a></li><li><a href="about">About Us</a></li><li><a href="factory">Our Factory</a></li><li><a href="contact">Contact</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="No results found"><input type="search" placeholder="Search products &amp; guides, e.g. ball bearings" data-root="" data-index="assets/search-index-en.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">English ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Most fans and HVAC units run on deep groove ball bearings: one bearing at each end of the fan shaft, usually sealed or shielded, greased for life. The bearing does not change with the fan — what changes is the sealing, the grease, and how often you check it. A clean air-handling unit takes a shielded bearing checked every 168 hours; a dusty exhaust fan takes a sealed bearing checked every 720 hours. Minimum order is 50 pieces.</p>
 
-<h2>1. Why fans need the right bearing</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Article contents"><p class="article-toc-title">On this page</p><ul><li><a href="#why-fans-need-the-right-bearing">1. Why fans need the right bearing</a></li><li><a href="#which-fan-which-check-interval">2. Which fan, which check interval</a></li><li><a href="#grease-for-fan-bearings">3. Grease for fan bearings</a></li><li><a href="#sealed-or-shielded">4. Sealed or shielded</a></li><li><a href="#what-kills-a-fan-bearing">5. What kills a fan bearing</a></li><li><a href="#what-to-send-with-your-inquiry">6. What to send with your inquiry</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#fan-bearings-at-a-glance">Fan bearings at a glance</a></li></ul></nav>
+<h2 id="why-fans-need-the-right-bearing">1. Why fans need the right bearing</h2>
 <p>A fan bearing works in the worst place in the building: it sits in the air stream, it runs all day and all night, and nobody looks at it until the fan stops. The load is light — a fan shaft carries little weight — so the bearing is chosen for its sealing and its grease, not for its load rating. What kills a fan bearing is almost never load: it is dirt in the grease, water in the housing, or grease that has dried out.</p>
 <p>That is why the deep groove ball bearing is the standard fan bearing: it is cheap, it is quiet, it takes a little misalignment, and it is made in every size a fan needs — bore 10–200 mm, outside diameter 30–420 mm, width 9–138 mm. Our <a href="https://huosidun.com.cn/en/deep-groove-ball-bearings">deep groove ball bearings</a> cover bores from 10 to 400 mm, and the same bearing serves a small room fan and a big air-handling unit — only the size changes.</p>
-<h2>2. Which fan, which check interval</h2>
+<h2 id="which-fan-which-check-interval">2. Which fan, which check interval</h2>
 <p>Not every fan needs the same attention. A cooling tower fan and an air-handling unit fan run in wet or dusty air and are checked every 168 hours — about once a week. A centrifugal fan, an axial fan and an exhaust fan in ordinary air are checked every 720 hours — about once a month. The table gives the suggested routine for the 5 fan types a buyer meets most; the exact interval for a given fan is confirmed at inquiry.</p>
 <p>The check itself is short: listen for noise, feel for heat, and look for grease leaking from the seal. A bearing that hums, runs hot, or leaks is a bearing to replace — do not wait for it to seize, because a seized fan bearing stops the whole unit. Our <a href="https://huosidun.com.cn/en/news-how-to-install-a-ball-bearing">how to install a ball bearing</a> guide explains how to fit a replacement without damaging it.</p>
-<table><thead><tr><th>Fan type</th><th>Check every (hours)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Fan type</th><th>Check every (hours)</th></tr></thead><tbody>
 <tr><td>Centrifugal fan</td><td>720</td></tr>
 <tr><td>Axial fan</td><td>720</td></tr>
 <tr><td>Air-handling unit fan</td><td>168</td></tr>
 <tr><td>Exhaust fan</td><td>720</td></tr>
 <tr><td>Cooling tower fan</td><td>168</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="Shielded deep groove ball bearing — the standard bearing for most fans"></p>
-<h2>3. Grease for fan bearings</h2>
+<h2 id="grease-for-fan-bearings">3. Grease for fan bearings</h2>
 <p>Grease is used in about 80% of rolling bearings, and a fan bearing is the classic case: sealed for life, no re-greasing, no attention. The grease has to match the heat: general-purpose grease, mineral oil, covers -10 to 110 °C, which suits most fans; wide-temperature grease, synthetic oil, covers -40 to 130 °C, which suits a fan that runs hot or stands in the cold. Pick the grease by the hottest the bearing gets, not by the average.</p>
 <p>A sealed bearing keeps its grease in and the dirt out, so it suits a dusty fan room; a shielded bearing lets a little grease out and a little air in, so it suits a clean air-handling unit. An open bearing needs re-greasing and is the wrong choice for a fan nobody looks at. Our <a href="https://huosidun.com.cn/en/news-sealed-vs-shielded-bearings-2rs-vs-zz">sealed vs shielded bearings (2RS vs ZZ)</a> guide explains the sealing that goes with each fan, and our <a href="https://huosidun.com.cn/en/self-aligning-ball-bearings">self-aligning ball bearings</a> cover the sizes where the shaft bends a little.</p>
-<h2>4. Sealed or shielded</h2>
+<h2 id="sealed-or-shielded">4. Sealed or shielded</h2>
 <p>Sealed means the bearing is closed on both sides with rubber seals: no dirt gets in, no grease gets out, and the bearing runs until its grease is used up. Shielded means metal shields with a small gap: a little grease escapes, a little dirt gets in, but the bearing runs cooler and freer. For a fan, the choice is simple: dusty or wet air, sealed; clean air, shielded.</p>
 <p>Do not wash a sealed bearing with a hose and do not open it to add grease — the seal is the bearing's protection, and once it is broken the bearing is an open bearing with dirty grease. If a sealed bearing is noisy, replace it: the grease inside is finished and cannot be topped up. Our <a href="https://huosidun.com.cn/en/angular-contact-ball-bearings">angular contact ball bearings</a> use the same sealing, and our <a href="https://huosidun.com.cn/en/news-how-to-read-a-bearing-number">how to read a bearing number</a> guide explains the letters that tell you which sealing a bearing has.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="Open deep groove ball bearing — open bearings suit clean air-handling units"></p>
-<h2>5. What kills a fan bearing</h2>
+<h2 id="what-kills-a-fan-bearing">5. What kills a fan bearing</h2>
 <p>The 3 killers are dirt, water and heat. Dirt gets past a worn seal and grinds the raceways; water gets in through a cooling tower or a roof leak and rusts the balls; heat dries the grease out until the bearing runs metal on metal. All 3 show the same warning first: noise. A fan bearing that was quiet last month and hums this month is telling you it is failing.</p>
 <p>The fix is the same in all 3 cases: replace the bearing, and fix the cause — a better seal for dirt, a cover for water, a cooler grease for heat. Do not fit the same bearing into the same conditions and expect a different result. The 5 sizes below cover most fan replacements, so the spare on the shelf is usually one of these — check the number on the old bearing before you order:</p>
-<table><thead><tr><th>Bearing</th><th>Bore × outside diameter × width (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Bearing</th><th>Bore × outside diameter × width (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. What to send with your inquiry</h2>
+</tbody></table></div>
+<h2 id="what-to-send-with-your-inquiry">6. What to send with your inquiry</h2>
 <p>A complete inquiry has 5 lines: the bearing number with its letters; the 3 sizes if the number is not readable (bore, outside diameter, width); the quantity — minimum order 50 pieces; the fan type, in plain words (centrifugal, axial, air-handling unit, exhaust, or cooling tower); and whether the air is clean, dusty or wet, and whether the fan runs hot.</p>
 <p>With that, the sealing and the grease are matched to the fan, and the replacement is quoted from the same number. Precision class is P0 as standard, with P6 and P5 to order, and the material is GCr15 high-carbon chromium steel. Our <a href="https://huosidun.com.cn/en/news-how-to-measure-a-bearing">how to measure a bearing</a> guide covers the 3 sizes if the number is not readable — and the L10 of the bearing you are buying follows the same rule as every ball bearing.</p>
-<h2>Frequently asked questions</h2>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <p><strong>Which bearing is used in a fan?</strong> A deep groove ball bearing, usually sealed or shielded, greased for life. One bearing at each end of the fan shaft. The size depends on the shaft — bore 10–200 mm, outside diameter 30–420 mm, width 9–138 mm.</p>
 <p><strong>Sealed or shielded for a fan bearing?</strong> Sealed for dusty or wet air, shielded for clean air. A sealed bearing keeps dirt out and grease in; a shielded bearing runs cooler but lets a little dirt in. For a fan nobody looks at, sealed is the safer choice.</p>
 <p><strong>How often should a fan bearing be checked?</strong> As a suggested routine: air-handling unit and cooling tower fans every 168 hours, centrifugal, axial and exhaust fans every 720 hours. The exact interval for a given fan is confirmed at inquiry.</p>
 <p><strong>What grease suits a fan bearing?</strong> General-purpose grease, mineral oil, covers -10 to 110 °C and suits most fans. Wide-temperature grease, synthetic oil, covers -40 to 130 °C and suits a fan that runs hot or stands in the cold. Pick by the hottest the bearing gets.</p>
 <p><strong>Why did my fan bearing fail?</strong> Dirt, water or heat — the 3 killers. Dirt grinds the raceways, water rusts the balls, heat dries the grease out. All 3 warn first with noise: a bearing that was quiet last month and hums this month is failing.</p>
 <p><strong>What information do you need for a replacement fan bearing?</strong> The bearing number with its letters, the 3 sizes if the number is not readable, the quantity (minimum order 50 pieces), the fan type in plain words, and whether the air is clean, dusty or wet.</p>
-<h2>Fan bearings at a glance</h2>
-<table><thead><tr><th>What</th><th>Figure</th></tr></thead><tbody>
+<h2 id="fan-bearings-at-a-glance">Fan bearings at a glance</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>What</th><th>Figure</th></tr></thead><tbody>
 <tr><td>Grease, general purpose</td><td>-10 to 110 °C</td></tr>
 <tr><td>Grease, wide temperature</td><td>-40 to 130 °C</td></tr>
 <tr><td>Check interval</td><td>168–720 hours</td></tr>
 <tr><td>Minimum order</td><td>50 pieces</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Ball bearing, life and failure modes: https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -245,6 +262,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Article navigation"><span class="pn-prev">&larr; <a href="/en/news-deep-groove-ball-bearings-for-conveyors">Previous article: Deep Groove Ball Bearings for Conveyors</a></span><span class="pn-next"><a href="/en/news-how-to-lubricate-a-ball-bearing">Next article: How to Lubricate a Ball Bearing: Grease, Oil and…</a> &rarr;</span><span class="pn-index"><a href="/en/news">All news</a> &middot; <a href="/en/deep-groove-ball-bearings">Browse products</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -408,5 +427,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
