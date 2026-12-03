@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                     <span></span><span></span><span></span>
                 </button>
             </div>
-            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li></ul>
+            <ul class="nav-menu" id="navMenu"><li><a href="./">Laman Utama</a></li><li><a href="products">Produk</a></li><li><a href="selection">Carian Model</a></li><li class="active"><a href="news">Berita</a></li><li><a href="about">Tentang Kami</a></li><li><a href="factory">Kilang Kami</a></li><li><a href="contact">Hubungi</a></li><li class="search"><form class="search" action="#" onsubmit="return false" data-none="Tiada hasil"><input type="search" placeholder="Cari produk &amp; panduan, cth: galas bebola" data-root="" data-index="../en/assets/search-index-ms.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
 <button class="lang-btn" type="button" aria-expanded="false">Bahasa Melayu ▾</button>
@@ -141,53 +141,70 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>Tanggalkan galas bebola dengan menarik atau menekan gelang yang dipasang ketat — jangan sekali-kali melalui bebola. Penarik dua atau tiga rahang menanggalkan galas kecil dari aci, penekan dengan sarung menanggalkannya lurus, dan haba melonggarkan gelang dalam yang ketat: panaskan gelang hingga kira-kira 80 °C dan jangan sekali-kali melebihi 120 °C. Galas yang ditanggalkan dengan cara yang salah ialah sekerap, dan aci yang tercalar akibat penanggalan yang buruk perlu dikisar semula. Pesanan minimum ialah 50 keping.</p>
 
-<h2>1. Sebelum menarik: kenal pasti galasnya</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="Kandungan artikel"><p class="article-toc-title">Di halaman ini</p><ul><li><a href="#sebelum-menarik-kenal-pasti-galasnya">1. Sebelum menarik: kenal pasti galasnya</a></li><li><a href="#3-kaedah-dan-bila-menggunakan-setiap-satunya">2. 3 kaedah, dan bila menggunakan setiap satunya</a></li><li><a href="#haba-cara-selamat-melonggarkan-kesesuaian-yang-ketat">3. Haba: cara selamat melonggarkan kesesuaian yang ketat</a></li><li><a href="#4-kesilapan-yang-merosakkan-aci">4. 4 kesilapan yang merosakkan aci</a></li><li><a href="#selepas-penanggalan-periksa-aci-dan-perumah">5. Selepas penanggalan: periksa aci dan perumah</a></li><li><a href="#apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</a></li><li><a href="#soalan-lazim">Soalan lazim</a></li><li><a href="#penanggalan-galas-sepintas-lalu">Penanggalan galas sepintas lalu</a></li></ul></nav>
+<h2 id="sebelum-menarik-kenal-pasti-galasnya">1. Sebelum menarik: kenal pasti galasnya</h2>
 <p>Baca dahulu nombor pada gelang — beserta hurufnya. Terbuka, berperisai, atau tertutup tidak mengubah apa-apa tentang penanggalan, tetapi nombor itu memberitahu 3 ukuran dan pengganti yang perlu dipesan sebelum mesin dibuka. Jika nombornya tidak dapat dibaca, ukur sampelnya: lubang, diameter luar, lebar. Panduan <a href="https://huosidun.com.cn/ms/news-how-to-measure-a-bearing">cara mengukur galas</a> kami menunjukkan caranya, dan panduan <a href="https://huosidun.com.cn/ms/news-how-to-read-a-bearing-number">cara membaca nombor galas</a> menerangkan sistem penomboran.</p>
 <p>Kemudian tentukan gelang mana yang dipasang ketat. Pada aci, gelang dalam biasanya yang ketat dan gelang luar longgar dalam perumahnya; di dalam perumah, sebaliknya. Tarik gelang yang ketat. Menarik gelang yang longgar menghantar daya melalui bebola, melukakan landasan — brinelling — dan mengubah galas terpakai yang baik menjadi sekerap. <a href="https://huosidun.com.cn/ms/deep-groove-ball-bearings">galas bebola alur dalam</a> kami meliputi lubang 10 hingga 400 mm, dan 5 ukuran di bawah meliputi kebanyakan penanggalan.</p>
-<table><thead><tr><th>Galas</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Galas</th><th>Lubang × diameter luar × lebar (mm)</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>2. 3 kaedah, dan bila menggunakan setiap satunya</h2>
+</tbody></table></div>
+<h2 id="3-kaedah-dan-bila-menggunakan-setiap-satunya">2. 3 kaedah, dan bila menggunakan setiap satunya</h2>
 <p>Penarik ialah alat harian: kaitkan rahang di belakang gelang yang ketat, kekalkan tarikan lurus, dan putar skru perlahan-lahan. Jika penarik tergelincir atau galas tidak bergerak, berhentilah — daya yang lebih besar membengkokkan rahang dan mencalar aci. Penekan lebih baik untuk galas yang mesti keluar lurus: sokong gelang yang ketat pada sarung dan tekan aci keluar melaluinya, jangan sekali-kali sebaliknya.</p>
 <p>Haba untuk kesesuaian ketat yang tidak mahu bergerak. Pemanas aruhan memanaskan gelang secara sekata; minyak panas juga boleh, tetapi kotor dan perlahan. Sejuk juga berfungsi ke arah bertentangan: menyejukkan aci mengecutkannya sedikit dan mematahkan cengkamannya. Jadual memberikan keempat-empat kaedah, termasuk tukul — yang merupakan jalan terakhir, bukan pilihan pertama.</p>
-<table><thead><tr><th>Kaedah</th><th>Terbaik untuk</th><th>Jangan sekali-kali buat ini</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Kaedah</th><th>Terbaik untuk</th><th>Jangan sekali-kali buat ini</th></tr></thead><tbody>
 <tr><td>Penarik dua atau tiga rahang</td><td>Galas kecil pada aci</td><td>Mengait gelang longgar atau sangkar</td></tr>
 <tr><td>Penekan dengan sarung</td><td>Galas yang mesti keluar lurus</td><td>Menekan melalui bebola</td></tr>
 <tr><td>Pemanas aruhan atau minyak panas</td><td>Gelang dalam yang ketat pada aci</td><td>Panaskan melebihi 120 °C atau panaskan bebola</td></tr>
 <tr><td>Tukul dan penebuk lembut</td><td>Hanya sebagai jalan terakhir, dengan berhati-hati</td><td>Memukul gelang, sangkar atau bebola</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-angular-single-row.webp" alt="Galas bebola sentuhan sudut sebaris — penarik hanya mengait gelang yang ketat"></p>
-<h2>3. Haba: cara selamat melonggarkan kesesuaian yang ketat</h2>
+<h2 id="haba-cara-selamat-melonggarkan-kesesuaian-yang-ketat">3. Haba: cara selamat melonggarkan kesesuaian yang ketat</h2>
 <p>Panaskan gelang hingga kira-kira 80 °C — panas apabila disentuh, tetapi tidak berpijar, tidak berasap. Jangan sekali-kali panaskan melebihi 120 °C: melebihi itu keluli boleh berubah, gris terbakar, dan galas tertutup boleh meletupkan pengedapnya. Panaskan hanya gelangnya, bukan bebola dan bukan sangkar; pemanas yang memanaskan seluruh galas juga memanaskan aci, dan tiada apa yang longgar.</p>
 <p>Bekerjalah cepat sebaik sahaja gelang panas: haba merebak ke aci dalam masa beberapa minit, dan peluangnya tertutup. Pasang penarik sebelum memanaskan, supaya tarikan bermula sebaik sahaja gelang mencapai suhu. Selepas penanggalan, biarkan galas sejuk di permukaan yang bersih — jangan sekali-kali mencelupkannya ke dalam air, yang boleh memecahkan gelang. Panduan <a href="https://huosidun.com.cn/ms/news-how-to-install-a-ball-bearing">cara memasang galas bebola</a> kami menerangkan pemasangan pengganti tanpa daya melalui elemen gelinding.</p>
-<h2>4. 4 kesilapan yang merosakkan aci</h2>
+<h2 id="4-kesilapan-yang-merosakkan-aci">4. 4 kesilapan yang merosakkan aci</h2>
 <p>Pertama, menarik melalui bebola: daya yang melalui elemen gelinding melukakan landasan, dan lukanya kekal sama ada anda menggunakan semula galas itu atau tidak. Kedua, memukul galas dengan tukul: setiap pukulan ialah lekuk, dan landasan yang berlekuk ialah galas yang rosak. Ketiga, memanaskan dengan obor: api memanaskan satu titik hingga ratusan darjah dalam beberapa saat, mengubah keluli di sana dan membiarkan selebihnya sejuk — gelang retak atau berubah bentuk.</p>
 <p>Keempat, menarik senget: penarik yang tidak bersegi menyengetkan galas pada aci, mencalar lingkaran pada aci, dan tersekat di tengah jalan. Aci yang tercalar perlu dikisar semula sebelum galas baharu dipasang, dan aci yang dikisar lebih kecil memerlukan kesesuaian yang berbeza. Periksa aci selepas penanggalan: usap jari di sepanjangnya — calar yang terasa ialah calar yang mesti dibaiki. <a href="https://huosidun.com.cn/ms/news-bearing-storage-and-handling-guide">panduan penyimpanan dan pengendalian galas</a> kami memberikan rutin penyimpanan supaya alat ganti di rak masih baik apabila anda memerlukannya.</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="Barisan pengisaran — aci yang tercalar akibat penanggalan yang buruk perlu dikisar semula sebelum galas baharu dipasang"></p>
-<h2>5. Selepas penanggalan: periksa aci dan perumah</h2>
+<h2 id="selepas-penanggalan-periksa-aci-dan-perumah">5. Selepas penanggalan: periksa aci dan perumah</h2>
 <p>Galas yang ditanggalkan telah melakukan tugasnya dua kali: ia menggerakkan mesin, dan kini ia menunjukkan keadaan aci dan perumah. Lihat dahulu galas lama — pengelupasan bermakna keletihan, gris kelabu bermakna pencemaran — kemudian lihat aci: calar, kehausan, atau anak tangga tempat galas duduk. Ukur aci dan lubang perumah sebelum memesan, kerana kesesuaian yang haus memerlukan jawapan yang berbeza daripada galas baharu dengan nombor yang sama.</p>
 <p>Bersihkan kedua-dua tempat duduk sebelum galas baharu dipasang: lap aci, lap lubang, dan periksa gerinda dengan jari. Gerinda yang tertinggal pada aci mencalar galas baharu pada putaran pertama. Jika kesesuaiannya haus, katakan dalam pertanyaan — penyelesaiannya mungkin kesesuaian yang berbeza, sarung, atau pengisaran semula, dan lebih murah memutuskannya sebelum galas baharu tiba.</p>
-<h2>6. Apa yang dihantar bersama pertanyaan anda</h2>
+<h2 id="apa-yang-dihantar-bersama-pertanyaan-anda">6. Apa yang dihantar bersama pertanyaan anda</h2>
 <p>Pertanyaan yang lengkap mempunyai 6 baris: nombor galas beserta hurufnya — terbuka, berperisai, atau tertutup — bukan nombor sahaja; 3 ukuran jika nombornya tidak dapat dibaca (lubang, diameter luar, lebar); kuantiti — pesanan minimum 50 keping; aplikasi, dengan kata-kata mudah (apa yang dilakukan mesin dan di mana ia bekerja); bagaimana galas lama ditanggalkan (penarik, penekan, haba, dan sama ada aci tercalar); dan keadaan aci dan perumah — ukuran yang diukur, jika ada.</p>
 <p>Dengan itu, penggantinya disebut harga dengan nombor yang sama, dan kesesuaiannya disahkan pada masa yang sama. <a href="https://huosidun.com.cn/ms/self-aligning-ball-bearings">galas bebola menjajarkan sendiri</a> kami meliputi lubang 10–200 mm, diameter luar 30–420 mm dan lebar 9–138 mm, dengan 253 model — 129 terbuka dan 124 tertutup di kedua-dua belah. Kelas ketepatan ialah P0 sebagai piawai, dengan P6 dan P5 atas tempahan, dan bahannya keluli GCr15 karbon tinggi dan kromium. Kaedah yang tepat dan model disahkan semasa pertanyaan.</p>
-<h2>Soalan lazim</h2>
+<h2 id="soalan-lazim">Soalan lazim</h2>
 <p><strong>Bolehkah saya menggunakan semula galas selepas menanggalkannya?</strong> Hanya jika ia keluar dengan bersih, tanpa daya melalui bebola dan tanpa pukulan tukul. Pusing dengan tangan: jika terasa kasar atau tersangkut, ia sekerap. Galas yang ditanggalkan dengan daya melalui elemen gelinding sentiasa sekerap.</p>
 <p><strong>Berapa panas saya boleh memanaskan galas untuk menanggalkannya?</strong> Panaskan gelang hingga kira-kira 80 °C dan jangan sekali-kali melebihi 120 °C. Melebihi itu keluli boleh berubah, gris terbakar, dan galas tertutup boleh meletupkan pengedapnya. Panaskan hanya gelangnya, bukan bebola dan bukan sangkar.</p>
 <p><strong>Apakah alat terbaik untuk menanggalkan galas bebola kecil?</strong> Penarik dua atau tiga rahang, dikaitkan di belakang gelang yang ketat, dengan tarikan lurus. Jika ia tidak bergerak, tambah haba pada gelang — kira-kira 80 °C — bukannya daya yang lebih besar.</p>
 <p><strong>Mengapa saya tidak boleh menarik melalui bebola?</strong> Kerana daya melukakan landasan — brinelling — dan lukanya kekal. Galas berjalan kasar sejak putaran pertama, dan acinya juga boleh tercalar.</p>
 <p><strong>Bolehkah saya menggunakan tukul untuk menanggalkan galas?</strong> Hanya sebagai jalan terakhir, dengan penebuk lembut, dan jangan sekali-kali pada gelang, sangkar, atau bebola. Pukulan tukul ialah lekuk pada landasan. Penarik atau penekan lebih murah daripada aci baharu.</p>
 <p><strong>Maklumat apa yang anda perlukan untuk galas pengganti?</strong> Nombor galas beserta hurufnya, 3 ukuran jika nombornya tidak dapat dibaca, kuantiti (pesanan minimum 50 keping), aplikasi, dan bagaimana galas lama ditanggalkan serta keadaan aci dan perumahnya.</p>
-<h2>Penanggalan galas sepintas lalu</h2>
-<table><thead><tr><th>Kaedah</th><th>Langkah pertama</th><th>Periksa selepas itu</th></tr></thead><tbody>
+<h2 id="penanggalan-galas-sepintas-lalu">Penanggalan galas sepintas lalu</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>Kaedah</th><th>Langkah pertama</th><th>Periksa selepas itu</th></tr></thead><tbody>
 <tr><td>Penarik</td><td>Kait gelang yang ketat</td><td>Aci sama ada tercalar</td></tr>
 <tr><td>Penekan</td><td>Sokong gelang yang ketat</td><td>Lubang perumah sama ada haus</td></tr>
 <tr><td>Haba</td><td>Panaskan gelang hingga kira-kira 80 °C</td><td>Gelang sama ada berubah warna</td></tr>
 <tr><td>Tukul dan penebuk</td><td>Hanya jika tiada cara lain berhasil</td><td>Landasan sama ada berlekuk</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sumber: Galas (mekanikal), latar belakang umum tentang apa itu galas dan cara ia berfungsi: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
                         <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -232,6 +249,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="Navigasi artikel"><span class="pn-prev">&larr; <a href="/ms/news-how-to-lubricate-a-ball-bearing">Artikel sebelumnya: Cara Melincirkan Galas Bebola: Gris, Minyak dan Selang…</a></span><span class="pn-next"><a href="/ms/news-how-to-install-a-ball-bearing">Artikel seterusnya: Cara Memasang Galas Bebola: Kaedah Pemasangan, Alat dan…</a> &rarr;</span><span class="pn-index"><a href="/ms/news">Semua berita</a> &middot; <a href="/ms/deep-groove-ball-bearings">Lihat produk</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -395,5 +414,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
