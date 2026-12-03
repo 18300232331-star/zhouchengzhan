@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,31 +141,48 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>大多数情况下用润滑脂润滑球轴承——约 80% 的滚动轴承使用润滑脂——只有在需要散热或持续供油时才用润滑油。低速时轴承座自由空间填 1/2–2/3，高速时填 1/3–1/2，每次再润滑按 0.005 × 外径 × 宽度（克）加脂，温度每 15 °C 超过 70 °C，周期减半。出厂已终身润滑的密封轴承完全不需要再润滑。最小起订量为 50 件。</p>
 
-<h2>1. 用脂还是用油——您的轴承适合哪一种</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#用脂还是用油-您的轴承适合哪一种">1. 用脂还是用油——您的轴承适合哪一种</a></li><li><a href="#加多少脂-填轴承座-而不是填轴承">2. 加多少脂：填轴承座，而不是填轴承</a></li><li><a href="#每次再润滑加多少">3. 每次再润滑加多少</a></li><li><a href="#多久一次-再润滑周期">4. 多久一次：再润滑周期</a></li><li><a href="#密封-防尘盖与开式-哪些能再润滑-哪些不能">5. 密封、防尘盖与开式：哪些能再润滑，哪些不能</a></li><li><a href="#询价时要发什么">6. 询价时要发什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#润滑脂与润滑油一览">润滑脂与润滑油一览</a></li></ul></nav>
+<h2 id="用脂还是用油-您的轴承适合哪一种">1. 用脂还是用油——您的轴承适合哪一种</h2>
 <p>润滑脂是被稠化剂固定住的油。油缓慢渗出，在滚珠与套圈之间保持一层油膜，随着时间和温度，润滑脂老化直至失效——再润滑就是在失效之前补充新脂。润滑脂是默认选择，因为它不需要油泵、冷却器或循环设备，加在哪里就留在哪里，而且配简单的密封就能用。正因如此，纺织机械、风机、农业机械、食品包装线、制浆造纸机械和工程机械中的大多数球轴承都用脂润滑。</p>
 <p>润滑油适用于润滑脂覆盖不了的情况：需要把热量从轴承带走，或需要持续供油。润滑油要求更严密的密封和供油设备——油浴、滴油或循环系统——安装和保持清洁的成本更高。所以这是一个实际选择，而不是哪种"更好"的问题：一般情况用脂，需要散热或持续供油时用油。我们的<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>内径覆盖 10 至 400 mm，用脂还是用油要结合轴承本身确认，不能只看样本猜。</p>
-<h2>2. 加多少脂：填轴承座，而不是填轴承</h2>
+<h2 id="加多少脂-填轴承座-而不是填轴承">2. 加多少脂：填轴承座，而不是填轴承</h2>
 <p>第一个错误是把轴承塞满。塞满的轴承会发热：多余的脂被搅动，温度上升，润滑脂老化更快。加得太少则是相反的毛病——油膜破裂，金属碰金属，轴承磨损。正确的量是一个填充水平，取决于转速。先填满轴承内部，再把轴承座的自由空间——不计轴和轴承的空间——填到表中的水平：</p>
-<table><thead><tr><th>转速范围</th><th>轴承座自由空间填充量</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>转速范围</th><th>轴承座自由空间填充量</th></tr></thead><tbody>
 <tr><td>不超过极限转速的 50%</td><td>1/2–2/3</td></tr>
 <tr><td>超过极限转速的 50%</td><td>1/3–1/2</td></tr>
 <tr><td>极低速，以防尘为首要任务</td><td>70–100%</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>转速越高，轴承座里需要的脂越少，因为滚珠会把脂甩起来，搅动产生热量。极低速时正好相反：轴承几乎不动，灰尘和水才是危险，填得满一些能把它们挡在外面。我们的 <a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6200-series-sizes">6200系列尺寸表</a>和 <a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6000-series-sizes">6000系列尺寸表</a>列出了尺寸，决定填充量之前可以先看您的轴承座装的是哪些尺寸。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="带防尘盖的深沟球轴承——按表中油位给轴承座加脂，切勿加满"></p>
-<h2>3. 每次再润滑加多少</h2>
+<h2 id="每次再润滑加多少">3. 每次再润滑加多少</h2>
 <p>每次再润滑加的是一个算好的小量——不是"打几下"。从轴承侧面加脂的通用公式是：</p>
 <p>Gp = 0.005 × D × B</p>
 <p>Gp 是应加的脂量，单位克；D 是外径，单位毫米；B 是宽度，单位毫米。通过外圈或内圈中部的孔加脂时，系数用 0.002 而不是 0.005。下面是三个计算实例，尺寸全部来自我们已发布的系列：</p>
-<table><thead><tr><th>轴承</th><th>尺寸（内径 × 外径 × 宽度）</th><th>应加脂量</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>尺寸（内径 × 外径 × 宽度）</th><th>应加脂量</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15 mm</td><td>3.9 g</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17 mm</td><td>6.1 g</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25 mm</td><td>12.5 g</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>克数在黄油枪嘴上没有意义，而且每把黄油枪都不一样，所以先称一次您的枪：在秤上打 10 下，除以 10，再把每个轴承的打枪次数写在表上和油嘴旁的标签上。一只 6309 需要 12.5 g，用每下约 1.4 g 的枪就是 9 下——要数，不要估。如果不知道轴承上的型号，我们的<a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">轴承怎么测量</a>指南讲了如何测量样品，<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">轴承型号怎么读</a>指南解释了型号编制规则。</p>
-<h2>4. 多久一次：再润滑周期</h2>
+<h2 id="多久一次-再润滑周期">4. 多久一次：再润滑周期</h2>
 <p>没有一个周期适合所有工况。基础周期来自轴承的转速和尺寸，再由工况调整。下面的调整是公开润滑指南中的通用做法——每一项都乘以基础周期：</p>
-<table><thead><tr><th>工况</th><th>基础周期的调整</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>工况</th><th>基础周期的调整</th></tr></thead><tbody>
 <tr><td>每 15 °C 超过 70 °C</td><td>× 0.5</td></tr>
 <tr><td>15 °C 低于 70 °C</td><td>× 2，仅一次</td></tr>
 <tr><td>立轴</td><td>× 0.5</td></tr>
@@ -174,29 +191,29 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <tr><td>开式轴承，密封较差</td><td>× 0.3</td></tr>
 <tr><td>开式轴承，环境非常脏</td><td>持续润滑</td></tr>
 <tr><td>周期超过 30,000 小时</td><td>不可靠——润滑脂先老化</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>一个算好的周期表能看出周期变化有多快。取一只 6309，全天候运转，卧轴，空气洁净，轴承温度约 70 °C：周期读数约为 12,000 小时——约 16 个月——排程时向下取整为每年一次。把同一只轴承装在立轴上，放在多尘的房间里，85 °C，三个减半把它砍到 1,875 小时——每 8 周一次。同一只轴承，同样的转速，只剩约六分之一的周期。每个周期都要向下取整到一个班组能遵守的日历日期：提前一点做只多花几下脂。加脂后让机器运转 10 至 30 分钟，使多余的脂排出来，再装回放油塞；之后还发热的轴承需要开维修单，而不是再打一枪脂。我们的<a href="https://huosidun.com.cn/zh/news-how-to-install-a-ball-bearing">球轴承怎么安装</a>指南讲安装，那是在第一次润滑之前。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="开式调心球轴承——开式轴承按周期补充新脂"></p>
-<h2>5. 密封、防尘盖与开式：哪些能再润滑，哪些不能</h2>
+<h2 id="密封-防尘盖与开式-哪些能再润滑-哪些不能">5. 密封、防尘盖与开式：哪些能再润滑，哪些不能</h2>
 <p>密封形式决定了再润滑是否可能。双面密封的轴承在出厂时已终身润滑：没有黄油嘴就不要动它，到寿命末期直接换轴承。在润滑表上把它记为不加脂，免得有人把脂硬挤过密封。带防尘盖的轴承脂寿命长，只有在制造商允许时才通过轴承座上的油嘴再润滑。开式轴承按第 4 节的周期补充新脂，轴承座有放油口时打开它，让旧脂有地方排出。</p>
 <p>我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>分类列有 253 个型号——129 个开式、124 个双面密封——内径 10 至 200 mm，外径 30 至 420 mm，宽度 9 至 138 mm。精度等级标准为 P0，P6 和 P5 可订，材料为 GCr15 高碳铬钢。还有两条规则：绝不要混合不同稠化剂的润滑脂——它们会破坏彼此的性能，即使稠化剂相同，添加剂也可能冲突。如果必须换脂，先把旧脂排干净。另外要按温度选脂：通用脂为矿物油基，适用 -10 至 110 °C；宽温脂为合成油基，适用 -40 至 130 °C。</p>
-<h2>6. 询价时要发什么</h2>
+<h2 id="询价时要发什么">6. 询价时要发什么</h2>
 <p>一份完整的询价有六行：轴承型号加字母——开式、K 或密封——不能只有数字；型号看不清时给三个尺寸（内径、外径、宽度）；数量——最小起订量 50 件；应用，用简单的话说明（纺织机、输送机、风机、农机，机器是做什么的、在哪里工作）；轴承是密封、防尘盖还是开式，轴承座有没有黄油嘴；以及决定周期的运行条件——轴承温度、轴是卧式还是立式、环境是干净、多尘还是潮湿。本文的润滑数字是公开指南中的通用做法；具体某个轴承的脂和周期在询价时确认。公差、游隙、载荷、转速和价格不在本文中——它们随设计和精度等级而异，按型号确认。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>球轴承应该加多少脂？</strong> 先填满轴承内部，再把轴承座自由空间填到极限转速 50% 以下时 1/2–2/3，超过时 1/3–1/2。每次再润滑按 0.005 × 外径 × 宽度（克）加脂——6205 加 3.9 g，6207 加 6.1 g，6309 加 12.5 g。切勿把轴承座加满：塞满的轴承会发热。</p>
 <p><strong>球轴承多久再润滑一次？</strong> 取决于温度、密封形式和轴的位置。温度每 15 °C 超过 70 °C 周期减半，立轴也减半，开式轴承密封较差时再缩短。算好的例子：一只 6309 全天候运转、洁净卧轴、70 °C，约 12,000 小时——排程为每年一次——而同一只轴承立轴多尘、85 °C 时只有 1,875 小时，每 8 周一次。</p>
 <p><strong>密封轴承能再润滑吗？</strong> 不能。双面密封的轴承在出厂时已终身润滑。没有黄油嘴就不要动它，到寿命末期直接换轴承。在润滑表上把它记为不加脂，免得有人把脂硬挤过密封。</p>
 <p><strong>脂加多了会怎样？</strong> 轴承会发热：多余的脂被搅动，温度上升。加脂后让机器运转 10 至 30 分钟，使多余的脂排出来，再装回放油塞。之后还发热的轴承需要开维修单，而不是再打一枪脂。</p>
 <p><strong>两种不同的脂能混用吗？</strong> 不能。不同稠化剂的脂会破坏彼此的性能，即使稠化剂相同，添加剂也可能冲突。每次都用同一种脂；如果必须换，先把旧脂排干净。</p>
 <p><strong>最小起订量是多少？</strong> 50 件。样品订单从 50 件起，非标轴承按图纸或样品制造，价格、交期和付款条件先书面确认。</p>
-<h2>润滑脂与润滑油一览</h2>
-<table><thead><tr><th></th><th>润滑脂</th><th>润滑油</th></tr></thead><tbody>
+<h2 id="润滑脂与润滑油一览">润滑脂与润滑油一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th></th><th>润滑脂</th><th>润滑油</th></tr></thead><tbody>
 <tr><td>最适合</td><td>通用场合，大多数球轴承</td><td>散热、持续供油</td></tr>
 <tr><td>所需设备</td><td>无——不用油泵和冷却器</td><td>油浴、滴油或循环系统</td></tr>
 <tr><td>密封</td><td>简单密封</td><td>需要更严密的密封</td></tr>
 <tr><td>再润滑</td><td>按周期，加算好的克数</td><td>补充或循环</td></tr>
 <tr><td>终身密封轴承</td><td>出厂已润滑，无需再润滑</td><td>不适用</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -253,6 +270,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-deep-groove-ball-bearings-for-fans-and-hvac">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-how-to-remove-a-ball-bearing">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -416,5 +435,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,53 +141,70 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>拆卸球轴承时，要拉或压紧配合的那个套圈——绝不要通过钢球传力。两爪或三爪拉拔器把小型轴承从轴上拉下来，套筒压力机把轴承平直地压下来，加热则松开紧配合的内圈：把套圈加热到约 80 °C，绝不要超过 120 °C。拆错了的轴承就是废品，拆卸不当划伤的轴需要重新磨削。最小起订量为 50 件。</p>
 
-<h2>1. 拉之前：先确认轴承</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#拉之前-先确认轴承">1. 拉之前：先确认轴承</a></li><li><a href="#3-种方法-各用于何时">2. 3 种方法，各用于何时</a></li><li><a href="#加热-松开紧配合的安全方法">3. 加热：松开紧配合的安全方法</a></li><li><a href="#毁掉轴的-4-个错误">4. 毁掉轴的 4 个错误</a></li><li><a href="#拆下后-检查轴和轴承座">5. 拆下后：检查轴和轴承座</a></li><li><a href="#询价时要发什么">6. 询价时要发什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#轴承拆卸一览">轴承拆卸一览</a></li></ul></nav>
+<h2 id="拉之前-先确认轴承">1. 拉之前：先确认轴承</h2>
 <p>先读套圈上的型号——连同字母。开式、带防尘盖还是密封，对拆卸没有区别，但型号告诉你 3 个尺寸和拆机前就该订好的替换件。如果型号看不清，就测量样品：内径、外径、宽度。我们的 <a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">轴承怎么测量</a> 指南讲了如何测量，<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">轴承型号怎么读</a> 指南解释了编号规则。</p>
 <p>然后判断哪个套圈是紧配合。在轴上，内圈通常是紧的、外圈在轴承座里是松的；在轴承座里则相反。拉紧配合的那个套圈。拉松配合的套圈会把力传过钢球、压伤滚道——压痕损伤——把一个还能用的旧轴承变成废品。我们的 <a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a> 内径覆盖 10 到 400 毫米，下面 5 个尺寸覆盖大多数拆卸需求：</p>
-<table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>2. 3 种方法，各用于何时</h2>
+</tbody></table></div>
+<h2 id="3-种方法-各用于何时">2. 3 种方法，各用于何时</h2>
 <p>拉拔器是日常工具：把爪钩在紧配合套圈后面，保持拉力平直，慢慢转动螺杆。如果拉拔器打滑或轴承不动，就停下——更大的力会拉弯爪子、划伤轴。压力机更适合必须平直拆下的轴承：用套筒支撑紧配合的套圈，把轴从里面压出来，绝不要反过来。</p>
 <p>加热用于纹丝不动的紧配合。感应加热器均匀加热套圈；热油也可以，但又脏又慢。冷也反向起作用：冷却轴会让它收缩一点、打破抱紧。表格列出全部 4 种方法，包括锤子——那是最后手段，不是首选。</p>
-<table><thead><tr><th>方法</th><th>最适合</th><th>绝不要这样做</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>最适合</th><th>绝不要这样做</th></tr></thead><tbody>
 <tr><td>两爪或三爪拉拔器</td><td>轴上的小型轴承</td><td>钩松配合的套圈或保持架</td></tr>
 <tr><td>套筒压力机</td><td>必须平直拆下的轴承</td><td>通过钢球传力</td></tr>
 <tr><td>感应加热器或热油</td><td>轴上紧配合的内圈</td><td>加热超过 120 °C 或加热钢球</td></tr>
 <tr><td>锤子加软冲头</td><td>仅作为最后手段，且要小心</td><td>敲击套圈、保持架或钢球</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-angular-single-row.webp" alt="单列角接触球轴承——拉拔器只钩紧配合的套圈"></p>
-<h2>3. 加热：松开紧配合的安全方法</h2>
+<h2 id="加热-松开紧配合的安全方法">3. 加热：松开紧配合的安全方法</h2>
 <p>把套圈加热到约 80 °C——摸着烫手，但不发红、不冒烟。绝不要加热超过 120 °C：超过这个温度，钢材可能发生变化、润滑脂会烧焦、密封轴承可能胀破密封。只加热套圈，不加热钢球和保持架；把整个轴承都加热的加热器也会加热轴，那就什么也松不开了。</p>
 <p>套圈一热就要快干：热量几分钟内就传进轴里，窗口就关上了。加热前就把拉拔器装好，让套圈一到温度就开始拉。拆下后把轴承放在干净的表面上冷却——绝不要用水淬火，那可能震裂套圈。我们的 <a href="https://huosidun.com.cn/zh/news-how-to-install-a-ball-bearing">球轴承怎么安装</a> 指南讲了不让力经过滚动体的替换件安装方法。</p>
-<h2>4. 毁掉轴的 4 个错误</h2>
+<h2 id="毁掉轴的-4-个错误">4. 毁掉轴的 4 个错误</h2>
 <p>第一，通过钢球传力：经过滚动体的力会压伤滚道，不管轴承还用不用，压痕都在。第二，用锤子敲轴承：每一锤都是一个压痕，有压痕的滚道就是失效的轴承。第三，用火炬加热：火焰几秒内把一个点加热到几百度，改变那里的钢材、其余部分却还是冷的——套圈开裂或变形。</p>
 <p>第四，拉歪了：不垂直的拉拔器会把轴承在轴上拉斜，在轴上划出一道螺旋纹、卡在半路。划伤的轴装新轴承前需要重新磨削，而磨小了的轴需要不同的配合。拆下后检查轴：手指沿着轴摸一遍——能摸到的划伤就是必须修的划伤。我们的 <a href="https://huosidun.com.cn/zh/news-bearing-storage-and-handling-guide">轴承储存与搬运指南</a> 给出了储存方法，让架子上的备件在需要时仍然完好。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-grinding-line.webp" alt="磨削生产线——拆卸不当划伤的轴，装新轴承前需要重新磨削"></p>
-<h2>5. 拆下后：检查轴和轴承座</h2>
+<h2 id="拆下后-检查轴和轴承座">5. 拆下后：检查轴和轴承座</h2>
 <p>拆下的轴承完成了两次工作：它驱动了机器，现在又告诉你轴和轴承座的状态。先看旧轴承——剥落是疲劳、润滑脂发灰是污染——再看轴：划伤、磨损，或轴承坐过的台阶。下单前测量轴和轴承座孔，因为磨损的配合需要的答案，和同一型号的新轴承不一样。</p>
 <p>装新轴承前清洁两个安装面：擦轴、擦孔、手指摸一摸有无毛刺。留在轴上的毛刺会在第一转就划伤新轴承。如果配合磨损了，在询价里说明——解决办法可能是不同的配合、套筒或重新磨削，在新轴承到货前决定更便宜。</p>
-<h2>6. 询价时要发什么</h2>
+<h2 id="询价时要发什么">6. 询价时要发什么</h2>
 <p>完整的询价有 6 行：轴承型号加字母——开式、带防尘盖或密封——不只是型号；型号看不清时的 3 个尺寸（内径、外径、宽度）；数量——最小起订量 50 件；应用，用简单的话说明（机器是做什么的、在哪里工作）；旧轴承是怎么拆下来的（拉拔器、压力机、加热，轴有没有划伤）；轴和轴承座的状态——测过的尺寸，如果有的话。</p>
 <p>有了这些，替换件按同一型号报价，配合也同时确认。我们的 <a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a> 内径 10–200 毫米、外径 30–420 毫米、宽度 9–138 毫米，共有 253 款——开式 129 款、双面密封 124 款。精度等级标准为 P0，P6 和 P5 可订做，材料为 GCr15 高碳铬钢。具体方法与型号在询价时确认。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>拆下的轴承还能再用吗？</strong> 只有拆得干净、没有通过钢球传力、没有锤击时才能再用。用手转一转：摸着粗糙或卡住就是废品。通过滚动体用力拆下的轴承永远是废品。</p>
 <p><strong>拆轴承时能加热到多热？</strong> 把套圈加热到约 80 °C，绝不要超过 120 °C。超过这个温度，钢材可能发生变化、润滑脂会烧焦、密封轴承可能胀破密封。只加热套圈，不加热钢球和保持架。</p>
 <p><strong>拆小型球轴承最好的工具是什么？</strong> 两爪或三爪拉拔器，钩在紧配合套圈后面，平直地拉。如果不动，给套圈加热——约 80 °C——而不是加更大的力。</p>
 <p><strong>为什么绝不要通过钢球拉？</strong> 因为力会压伤滚道——压痕损伤——而且压痕是永久的。轴承从第一转就运转粗糙，轴也可能被划伤。</p>
 <p><strong>能用锤子拆轴承吗？</strong> 只能作为最后手段，用软冲头，而且绝不要敲套圈、保持架或钢球。一锤就是滚道上的一个压痕。拉拔器或压力机比一根新轴便宜。</p>
 <p><strong>替换轴承需要提供什么信息？</strong> 轴承型号加字母、型号看不清时的 3 个尺寸、数量（最小起订量 50 件）、应用，以及旧轴承是怎么拆下来的和轴与轴承座的状态。</p>
-<h2>轴承拆卸一览</h2>
-<table><thead><tr><th>方法</th><th>第一步</th><th>之后检查</th></tr></thead><tbody>
+<h2 id="轴承拆卸一览">轴承拆卸一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>第一步</th><th>之后检查</th></tr></thead><tbody>
 <tr><td>拉拔器</td><td>钩住紧配合的套圈</td><td>轴有无划伤</td></tr>
 <tr><td>压力机</td><td>支撑紧配合的套圈</td><td>轴承座孔有无磨损</td></tr>
 <tr><td>加热</td><td>把套圈加热到约 80 °C</td><td>套圈有无变色</td></tr>
 <tr><td>锤子加冲头</td><td>只有其他方法都不行时</td><td>滚道有无压痕</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>来源：轴承（机械），关于轴承是什么、如何工作的一般背景：https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -244,6 +261,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-how-to-lubricate-a-ball-bearing">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-how-to-install-a-ball-bearing">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -407,5 +426,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

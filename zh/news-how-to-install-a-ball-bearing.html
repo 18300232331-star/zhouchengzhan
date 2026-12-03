@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,44 +141,61 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>安装球轴承时，应压入或加热内圈装到轴上——切勿敲击外圈或通过滚珠敲击。孔径约60 mm以下的小轴承通常用套筒冷装，大轴承用感应加热器热装，工作温度为90–110 °C，上限为120 °C。起订量为50件。</p>
 
-<h2>1. 开始之前：准备好轴、轴承座和轴承</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#开始之前-准备好轴-轴承座和轴承">1. 开始之前：准备好轴、轴承座和轴承</a></li><li><a href="#按孔径分的安装方法">2. 按孔径分的安装方法</a></li><li><a href="#正确加热轴承的方法">3. 正确加热轴承的方法</a></li><li><a href="#用紧定套安装锥孔轴承">4. 用紧定套安装锥孔轴承</a></li><li><a href="#会损坏新轴承的错误">5. 会损坏新轴承的错误</a></li><li><a href="#询价时应提供的信息">6. 询价时应提供的信息</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#冷压-感应加热器或油浴一览">冷压、感应加热器或油浴一览</a></li></ul></nav>
+<h2 id="开始之前-准备好轴-轴承座和轴承">1. 开始之前：准备好轴、轴承座和轴承</h2>
 <p>如果灰尘、毛刺或损坏的轴进入轴承下方，新轴承会过早损坏，因此准备工作要先做。清洁轴和轴承座，去除毛刺和旧润滑脂，检查轴承将靠住的轴肩——受损的轴肩会使套圈倾斜，轴承运转不均。轴承在安装那一刻之前应一直留在包装里，拿取时手要干净干燥；一个指纹就足以让裸露的钢面开始生锈。</p>
 <p>安装前先核对轴承上的型号。我们的<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">如何读轴承型号</a>指南讲解了型号体系，<a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">如何测量轴承</a>指南说明型号磨损时如何测量样品。三个尺寸——内径、外径和宽度——决定适用哪种安装方法：1205为25 × 52 × 15 mm，冷装即可；而孔径超过120 mm的轴承则热装。如果内径与轴不匹配，请停下来——强行装错尺寸是新轴承在机器运转前就报废的最常见原因。</p>
-<h2>2. 按孔径分的安装方法</h2>
+<h2 id="按孔径分的安装方法">2. 按孔径分的安装方法</h2>
 <p>规则很简单：力必须只通过正在安装的那个套圈。当轴承滑入轴上时，压内圈；当轴承压入轴承座时，压外圈。通过滚珠传递的力会在滚道上压出凹坑——这种损伤叫压痕——轴承从第一圈起就运转粗糙。下表按孔径给出通用做法：</p>
-<table><thead><tr><th>内径 d</th><th>安装方法</th><th>加热目标</th><th>不得超过</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>内径 d</th><th>安装方法</th><th>加热目标</th><th>不得超过</th></tr></thead><tbody>
 <tr><td>10–60 mm</td><td>用套筒冷压</td><td>不加热</td><td>—</td></tr>
 <tr><td>60–120 mm</td><td>感应加热器或油浴</td><td>90–100 °C</td><td>120 °C</td></tr>
 <tr><td>超过 120 mm</td><td>感应加热器</td><td>100–110 °C</td><td>120 °C</td></tr>
 <tr><td>密封或已注脂，任何孔径</td><td>冷压，或仅轻微加热</td><td>80 °C</td><td>80 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>孔径约60 mm以下的小轴承冷装：用套筒工具，只接触内圈，用压力机压入，或用软锤均匀轻敲工具，绝不能直接敲轴承。孔径约60 mm起，加热是常规方法——内圈受热膨胀，无需用力即可滑到轴上，冷却后抱紧轴。在约20 °C的车间里把轴承加热到90–100 °C，比轴高出约70–80 °C，膨胀量对大多数配合已经足够。密封或已注脂轴承是例外：加热会使润滑脂和密封件损坏，因此最高80 °C，冷装对它们是更安全的选择。我们的<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>内径为10–400 mm，<a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6200-series-sizes">6200系列尺寸表</a>和<a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6000-series-sizes">6000系列尺寸表</a>列出了尺寸，可查看您的轴承属于哪个区间。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="带防尘盖的深沟球轴承——小尺寸用套筒冷装，大尺寸用热装"></p>
-<h2>3. 正确加热轴承的方法</h2>
+<h2 id="正确加热轴承的方法">3. 正确加热轴承的方法</h2>
 <p>感应加热器是热装的最佳工具：它均匀加热套圈，用内圈上的探头保持设定温度，到达目标后自动停止。把探头放在内圈上，按上表设定目标温度，趁热立即安装轴承——在工作台上冷却后再装的轴承就得加热第二次。加热后如果加热器要求消磁，请对轴承消磁。</p>
 <p>油浴和烘箱也可以，但速度较慢——油浴需要20–40分钟，烘箱需要30–60分钟，而且油必须干净，否则污物会直接进入轴承。切勿在油浴中加热密封或已注脂轴承。切勿使用明火：明火会使局部远远超过120 °C，而其余部分仍是冷的，套圈会变形。任何轴承的加热都不得超过120 °C——超过上限，钢材有尺寸变化的风险，已注脂轴承的润滑脂在远低于上限时就已损坏。装好的轴承应自然冷却，不要用水或冷风急冷。</p>
-<h2>4. 用紧定套安装锥孔轴承</h2>
+<h2 id="用紧定套安装锥孔轴承">4. 用紧定套安装锥孔轴承</h2>
 <p>有些轴承是锥孔——K型，锥度1:12——用紧定套装在光轴上，而不是直接滑到阶梯轴上。先把紧定套装到轴上，再把轴承滑到套上，用锁紧螺母把轴承沿锥面推进，直到内孔抱紧紧定套。我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>分类共有253个型号——129个开式、124个双面密封——内径10–200 mm，外径30–420 mm，宽度9–138 mm，包括锥孔K型。K型适用于难以加工阶梯轴的长轴，同一尺寸也有直孔型——1205K为25 × 52 × 15 mm，与1205相同——因此订购时请连同字母一起提供型号，因为两者是不同的零件。精度等级标准为P0，P6和P5可订做，材料为GCr15高碳铬钢。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="开式调心球轴承——锥孔型号用紧定套装在光轴上"></p>
-<h2>5. 会损坏新轴承的错误</h2>
+<h2 id="会损坏新轴承的错误">5. 会损坏新轴承的错误</h2>
 <p>头几周内失效的轴承，大多是在安装时损坏的，而不是在使用中。应避免的五个错误：</p>
 <ul><li><strong>直接用锤敲轴承。</strong> 锤击外圈或滚珠会在滚道上留下凹坑。应使用套筒工具，只压正在安装的套圈。</li><li><strong>通过滚珠传力。</strong> 推外圈来装内圈——或反过来——会把全部力传到滚珠上。支撑正在安装的套圈，只压该套圈。</li><li><strong>用明火加热，或超过120 °C。</strong> 明火会使局部过热；超过120 °C钢材有尺寸变化的风险。应使用带探头的感应加热器，并把120 °C作为上限。</li><li><strong>安装脏污或损坏的轴承。</strong> 灰尘、轴上的毛刺或受损的轴肩会使套圈倾斜。先清洁一切并检查轴肩。</li><li><strong>像开式轴承一样加热密封轴承。</strong> 密封和已注脂轴承最高80 °C。像开式轴承那样加热，润滑脂和密封件在机器运转前就已损坏。</li></ul>
 <p>装错的轴承往往看起来没问题，几周后才失效，那时机器已经投入使用。如果轴承不能以轻而均匀的力滑入，请停下来检查尺寸——强行安装会掩盖真正的问题。</p>
-<h2>6. 询价时应提供的信息</h2>
+<h2 id="询价时应提供的信息">6. 询价时应提供的信息</h2>
 <p>一份完整的询价包含五行：轴承型号连同字母——开式、K型或密封——而不只是型号；如果型号看不清，提供三个尺寸（内径、外径、宽度）；数量——起订量50件；应用，用通俗的话说明（纺织机械、输送机、风机、农机，机器做什么、在哪里工作）；以及是否为替换件，如果是，提供样品或旧轴承上型号的照片即可确定型号，包括字母。安装方法、加热上限、载荷、转速、游隙和公差不在本文中——它们因设计和精度等级而异，需按型号确认。面向转售订购的<a href="https://huosidun.com.cn/zh/distributor">经销商</a>，请列出当地市场需要的尺寸和客户已有的安装工具，以便随订单发出合适的型号。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>可以用锤子把球轴承敲到轴上吗？</strong> 不可以。锤击轴承会在滚道上留下凹坑。应使用只压内圈的套筒工具，或加热轴承使其无需用力即可滑入。如果必须轻敲，应均匀轻敲套筒工具，绝不能直接敲轴承本身。</p>
 <p><strong>安装时应把轴承加热到多热？</strong> 工作温度为90–110 °C，取决于孔径——孔径60–120 mm为90–100 °C，孔径超过120 mm为100–110 °C。切勿超过120 °C。密封或已注脂轴承最高80 °C。</p>
 <p><strong>可以加热密封轴承吗？</strong> 只能轻微加热，最高80 °C——加热会损坏润滑脂和密封件。对密封轴承来说，用套筒工具冷装是更安全的选择，切勿在油浴中加热。</p>
 <p><strong>安装球轴承需要哪些工具？</strong> 需要一个套筒工具，只接触正在安装的套圈，以及用于小轴承的压力机或软锤。大轴承需要带内圈温度探头的感应加热器。还需要干净的布、去毛刺工具和温度计。</p>
 <p><strong>如何安装锥孔轴承？</strong> 锥孔K型，锥度1:12，用紧定套装在光轴上。先把紧定套装到轴上，再把轴承滑到套上，用锁紧螺母把它沿锥面推进，直到内孔抱紧。订购时请连同K字母一起提供型号。</p>
 <p><strong>起订量是多少？</strong> 50件。样品订单从50件起，非标轴承按图纸或样品制造，价格、交期和付款条件先书面确认。</p>
-<h2>冷压、感应加热器或油浴一览</h2>
-<table><thead><tr><th>方法</th><th>最适用</th><th>加热</th><th>主要风险</th></tr></thead><tbody>
+<h2 id="冷压-感应加热器或油浴一览">冷压、感应加热器或油浴一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>方法</th><th>最适用</th><th>加热</th><th>主要风险</th></tr></thead><tbody>
 <tr><td>冷压</td><td>孔径至 60 mm</td><td>无</td><td>通过滚珠传力会在滚道上压出凹坑</td></tr>
 <tr><td>感应加热器</td><td>孔径 60–120 mm 及超过 120 mm</td><td>90–110 °C</td><td>加热超过 120 °C</td></tr>
 <tr><td>油浴</td><td>孔径 60–120 mm</td><td>90–100 °C</td><td>油污染与火灾风险</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -235,6 +252,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-how-to-remove-a-ball-bearing">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-self-aligning-ball-bearing-sizes">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -398,5 +417,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

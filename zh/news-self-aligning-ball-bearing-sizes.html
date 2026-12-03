@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,13 +141,30 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>调心球轴承有双列钢球在外圈的球面滚道内运转，因此内圈可以倾斜，补偿轴的弯曲和轴承座的不对中，约2–3度。下表中的1200系列覆盖轴径20至50毫米——1204是20×47×14毫米，1210是50×90×20毫米。起订量为50件。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-sealed.webp" alt="密封球轴承——内径、外径和宽度是确定尺寸的三个数字"></p>
-<h2>1. “调心”是什么意思</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#调心-是什么意思">1. “调心”是什么意思</a></li><li><a href="#1200系列尺寸表">2. 1200系列尺寸表</a></li><li><a href="#如何读型号">3. 如何读型号</a></li><li><a href="#用在哪里">4. 用在哪里</a></li><li><a href="#询价时发送什么">5. 询价时发送什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#1300或2200系列一览">1200、1300或2200系列一览</a></li></ul></nav>
+<h2 id="调心-是什么意思">1. “调心”是什么意思</h2>
 <p>外圈滚道是一个球面，而不是平直的沟道。双列钢球和内圈都位于这个球面滚道内，像一个整体一样一起倾斜，因此轴稍有弯曲或轴承座没有完全对中时，轴承仍能继续运转。这就是它与深沟球轴承的全部区别——深沟球轴承的钢球在固定沟道内运转，内外圈必须保持对中。</p>
 <p>我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>分类列有253个型号——129个开式、124个双面密封——内径10至200毫米，外径30至420毫米，宽度9至138毫米。精度等级标准为P0，可订P6和P5，材料为GCr15高碳铬钢。锥孔型号可直接用紧定套安装在光轴上，双面密封型号适用于多尘的工作场所。</p>
 <p>买家最常犯的错误，是在轴会弯曲的地方订深沟球轴承。深沟球轴承装在弯曲的轴上会单边磨损、提前失效。在无法保证完全对中的地方——长轴、难以对中的轴承座、会挠曲的机架——调心型才是正确的选择，哪怕三个尺寸完全相同。</p>
-<h2>2. 1200系列尺寸表</h2>
+<h2 id="1200系列尺寸表">2. 1200系列尺寸表</h2>
 <p>确定尺寸的三个数字与任何球轴承相同：内径d、外径D和宽度B，单位均为毫米。下表给出轴径20至50毫米的1200系列尺寸：</p>
-<table><thead><tr><th>轴承</th><th>内径 d</th><th>外径 D</th><th>宽度 B</th><th>内径 × 外径 × 宽度</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>内径 d</th><th>外径 D</th><th>宽度 B</th><th>内径 × 外径 × 宽度</th></tr></thead><tbody>
 <tr><td>1204</td><td>20 mm</td><td>47 mm</td><td>14 mm</td><td>20 × 47 × 14 mm</td></tr>
 <tr><td>1205</td><td>25 mm</td><td>52 mm</td><td>15 mm</td><td>25 × 52 × 15 mm</td></tr>
 <tr><td>1206</td><td>30 mm</td><td>62 mm</td><td>16 mm</td><td>30 × 62 × 16 mm</td></tr>
@@ -155,31 +172,31 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <tr><td>1208</td><td>40 mm</td><td>80 mm</td><td>18 mm</td><td>40 × 80 × 18 mm</td></tr>
 <tr><td>1209</td><td>45 mm</td><td>85 mm</td><td>19 mm</td><td>45 × 85 × 19 mm</td></tr>
 <tr><td>1210</td><td>50 mm</td><td>90 mm</td><td>20 mm</td><td>50 × 90 × 20 mm</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>同一系列更小的尺寸可小到内径10毫米：1200是10×30×9毫米，1201是12×32×10毫米，1202是15×35×11毫米，1203是17×40×12毫米。1200系列与<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>的6200系列具有相同的边界尺寸——1204和6204都是20×47×14毫米——因此调心轴承与同号深沟轴承装在同一根轴、同一个轴承座上。我们的<a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6200-series-sizes">6200系列尺寸表</a>和<a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6000-series-sizes">6000系列尺寸表</a>列出了深沟尺寸。如果旧轴承上的型号已磨掉，请测量样品——我们的<a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">如何测量轴承</a>指南介绍了方法——型号还能看清时，我们的<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">如何读轴承型号</a>指南解释了编号规则。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-shielded.webp" alt="带防尘盖的深沟球轴承——内径、外径和宽度是确定尺寸的三个数字"></p>
-<h2>3. 如何读型号</h2>
+<h2 id="如何读型号">3. 如何读型号</h2>
 <p>型号包含系列和内径尺寸。前两位数字是系列：12是轻型调心系列，13是中型系列，22和23是宽系列。后两位数字给出内径：乘以5即得内径毫米数，因此1205的内径为25毫米，1210的内径为50毫米。</p>
 <p>型号后面的字母表示内径类型。K表示锥孔，锥度1:12，用紧定套安装在光轴上——1205K与1205尺寸相同，都是25×52×15毫米，只是内孔为锥形。双面密封型号带有密封后缀，出厂时已注脂；开式型号没有字母，需要轴承座供油或供脂。请连同字母一起发送型号，因为1205和1205K是不同的零件。</p>
-<h2>4. 用在哪里</h2>
+<h2 id="用在哪里">4. 用在哪里</h2>
 <p>调心球轴承适用于轴会弯曲或轴承座无法精确对中的地方。本站分类页列出的工作场所包括纺织机械——纺纱、织造和染色设备——农业机械如播种机、收割机和输送机、风机和空气处理机组、食品和包装生产线、制浆造纸机械，以及工程机械上的辅助传动。它们也适用于细长柔性轴和轴在自重下挠曲的一般工业应用。</p>
 <p>它们适用于轻至中载，不适用于重载。轴短、刚性好、对中良好的地方，深沟球轴承是更简单、更便宜的选择——只有在不对中确实存在时，调心型才有其价值。而在多尘的工作场所，应选用双面密封型，它能挡住灰尘，使用中无需维护。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="开式调心球轴承——双列钢球在球面外圈内补偿轴的弯曲和不对中"></p>
-<h2>5. 询价时发送什么</h2>
+<h2 id="询价时发送什么">5. 询价时发送什么</h2>
 <p>一份完整的询价有五行：轴承型号连同字母——开式、K或密封——而不是只有型号；型号看不清时提供三个尺寸（内径、外径、宽度）；数量——起订量50件；应用，用通俗的话写（纺织机、输送机、风机、农机，机器做什么、在哪里工作）；以及是否为替换件，如果是，旧轴承上的型号样品或照片可以确定型号，包括字母。额定载荷、转速、游隙和公差不在本文中——它们随设计和精度等级而异，按型号确认。交期在询价时确认。</p>
 <p>对于转售订货的<a href="https://huosidun.com.cn/zh/distributor">经销商</a>，请列出当地市场需要的尺寸。1200系列从1204到1210覆盖了大多数中小轴径，有开式和密封两种，锥孔K型配紧定套可用于光轴。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>什么是调心球轴承？</strong> 一种双列钢球在外圈球面滚道内运转的球轴承。内圈可以在滚道内倾斜，因此轴承能补偿轴的弯曲和轴承座的不对中，约2–3度，而不是单边磨损。</p>
 <p><strong>1200系列覆盖哪些尺寸？</strong> 上表覆盖轴径20至50毫米：1204是20×47×14毫米，1210是50×90×20毫米。更小的尺寸可小到内径10毫米——1200是10×30×9毫米——本站完整的调心分类内径从10毫米到200毫米。</p>
 <p><strong>1205K中的K是什么意思？</strong> K表示锥孔，锥度1:12。1205K与1205尺寸相同——25×52×15毫米——但内孔为锥形，因此用紧定套安装在光轴上，而不是直接滑到阶梯轴上。</p>
 <p><strong>1204与6204尺寸相同吗？</strong> 是的。两者都是20×47×14毫米，因此调心轴承与深沟轴承装在同一根轴、同一个轴承座上。但它们是不同类型的轴承——1204能补偿不对中，6204不能——所以询价时请确认类型，而不只是尺寸。</p>
 <p><strong>起订量是多少？</strong> 50件。样品订单从50件起，非标轴承按图纸或样品制造，价格、交期和付款条件先书面确认。</p>
-<h2>1200、1300或2200系列一览</h2>
-<table><thead><tr><th>系列</th><th>示例</th><th>内径 × 外径 × 宽度</th><th>变化之处</th></tr></thead><tbody>
+<h2 id="1300或2200系列一览">1200、1300或2200系列一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>系列</th><th>示例</th><th>内径 × 外径 × 宽度</th><th>变化之处</th></tr></thead><tbody>
 <tr><td>1200，轻型</td><td>1205</td><td>25 × 52 × 15 mm</td><td>宽度窄，轻型系列</td></tr>
 <tr><td>1300，中型</td><td>1305</td><td>25 × 62 × 17 mm</td><td>外径更大</td></tr>
 <tr><td>2200，宽型</td><td>2205</td><td>25 × 52 × 18 mm</td><td>外径相同，宽度更大</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Sources: Bearing (mechanical), general background on what a bearing is and how it works: https://en.wikipedia.org/wiki/Bearing_(mechanical)</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -236,6 +253,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-how-to-install-a-ball-bearing">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-sealed-vs-shielded-bearings-2rs-vs-zz">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -399,5 +418,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,54 +141,71 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>输送机使用深沟球轴承：每个滚筒里一只，通常为密封型，终身润滑，直到整条线停机才被想起。轴承不随输送机而变——变的是工况、密封与检查频率。轻载洁净的线每 2,160 小时检查一次；重载或多尘的线每 168 小时检查一次。起订量为 50 件。</p>
 
-<h2>1. 为什么输送机对轴承很苛刻</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#为什么输送机对轴承很苛刻">1. 为什么输送机对轴承很苛刻</a></li><li><a href="#工况与检查周期">2. 工况与检查周期</a></li><li><a href="#输送机轴承的润滑脂">3. 输送机轴承的润滑脂</a></li><li><a href="#密封还是防尘盖">4. 密封还是防尘盖</a></li><li><a href="#什么会杀死输送机轴承">5. 什么会杀死输送机轴承</a></li><li><a href="#询盘时附上什么">6. 询盘时附上什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#输送机轴承一览">输送机轴承一览</a></li></ul></nav>
+<h2 id="为什么输送机对轴承很苛刻">1. 为什么输送机对轴承很苛刻</h2>
 <p>输送机轴承工作在厂里最恶劣的地方：处在皮带下方，日夜不停运转，上面盖满了线体输送的东西——粉尘、砂砾、水，或三者都有。载荷很轻——滚筒承重不大——所以轴承按密封与润滑脂来选，而不是按额定载荷。杀死输送机轴承的几乎从来不是载荷：而是润滑脂里的脏污、座孔里的水，或干掉的润滑脂。</p>
 <p>所以深沟球轴承是标准的输送机轴承：便宜、安静、能承受一点不对中，而且有输送机需要的每种尺寸——内径 10–200 毫米，外径 30–420 毫米，宽度 9–138 毫米。我们的<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>覆盖内径 10 至 400 毫米，同一只轴承既能用于短包装线，也能用于长采石场输送机——变的只是尺寸。</p>
-<h2>2. 工况与检查周期</h2>
+<h2 id="工况与检查周期">2. 工况与检查周期</h2>
 <p>不是每条输送机都需要同样的关注。轻载洁净的线每 2,160 小时检查一次——大约每 3 个月一次。中载线每 720 小时检查一次——大约每月一次。重载、多尘或潮湿的线每 168 小时检查一次——大约每周一次。表格给出买家最常遇到的 5 种工况的建议周期；具体某条输送机的确切周期在询盘时确认。</p>
 <p>检查本身很短：听噪声、摸温度、看密封处有无润滑脂泄漏。发出嗡嗡声、运转发热或泄漏的滚筒就该换了——不要等它卡死，因为一只卡死的滚筒会让整条线停机。我们的<a href="https://huosidun.com.cn/zh/news-how-to-install-a-ball-bearing">球轴承怎么安装</a>指南解释了如何安装替换件而不损坏它。</p>
-<table><thead><tr><th>工况</th><th>每隔（小时）检查</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>工况</th><th>每隔（小时）检查</th></tr></thead><tbody>
 <tr><td>轻载</td><td>2,160</td></tr>
 <tr><td>中载</td><td>720</td></tr>
 <tr><td>重载</td><td>168</td></tr>
 <tr><td>多尘</td><td>168</td></tr>
 <tr><td>潮湿</td><td>720</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/insert_a.webp" alt="带座外球面轴承单元——同一只深沟球轴承装在座内，用于输送机滚筒"></p>
-<h2>3. 输送机轴承的润滑脂</h2>
+<h2 id="输送机轴承的润滑脂">3. 输送机轴承的润滑脂</h2>
 <p>约 80% 的滚动轴承使用润滑脂，输送机轴承就是典型：终身密封，无需补脂，无需照料。润滑脂要与温度匹配：通用润滑脂（矿物油）覆盖 -10 至 110 °C，适合大多数输送机；宽温润滑脂（合成油）覆盖 -40 至 130 °C，适合运转发热或处在寒冷环境的线体。按轴承达到的最高温度选脂，而不是按平均温度。</p>
 <p>密封轴承把润滑脂留在里面、把脏污挡在外面，适合多尘的线；防尘盖轴承让少量润滑脂出来、少量空气进去，适合洁净的线。开式轴承需要补脂，不适合没人照看的滚筒。我们的<a href="https://huosidun.com.cn/zh/news-sealed-vs-shielded-bearings-2rs-vs-zz">密封轴承与防尘盖轴承（2RS 与 ZZ）</a>指南解释了每种工况配套的密封，我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>覆盖轴略有弯曲时的尺寸。</p>
-<h2>4. 密封还是防尘盖</h2>
+<h2 id="密封还是防尘盖">4. 密封还是防尘盖</h2>
 <p>密封是指轴承两侧用橡胶密封圈封闭：没有脏污进入、没有润滑脂出来，轴承一直运转到润滑脂耗尽。防尘盖是指带小间隙的金属盖：少量润滑脂逸出、少量脏污进入，但轴承运转更凉、更自由。对输送机来说，选择很简单：多尘或潮湿的线用密封；洁净的线用防尘盖。</p>
 <p>不要用水管冲洗密封轴承，也不要打开它加脂——密封圈就是轴承的保护，一旦破损，轴承就变成带着脏润滑脂的开式轴承。如果密封轴承有噪声，就换掉它：里面的润滑脂已经耗尽，无法补充。我们的<a href="https://huosidun.com.cn/zh/angular-contact-ball-bearings">角接触球轴承</a>使用同样的密封，我们的<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">轴承型号怎么读</a>指南解释了字母所表示的轴承密封类型。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="轴承仓库——同样的尺寸、同样的钢、同样的输送机工况"></p>
-<h2>5. 什么会杀死输送机轴承</h2>
+<h2 id="什么会杀死输送机轴承">5. 什么会杀死输送机轴承</h2>
 <p>3 个杀手是脏污、水与热。脏污穿过磨损的密封圈，磨削滚道；水通过冲洗或屋顶漏水进入，使钢球生锈；热使润滑脂干掉，直到轴承金属对金属运转。3 者首先给出同样的警告：噪声。上个月还安静、本月发出嗡嗡声的滚筒，是在告诉您它正在失效。</p>
 <p>3 种情况的修复方法相同：换轴承，并修复原因——脏污用更好的密封、水用罩子、热用更耐低温的润滑脂。不要把同一只轴承装进同样的工况却期待不同的结果。下面 5 个尺寸覆盖了大多数输送机替换需求，所以货架上的备件通常就是其中之一——下单前先核对旧轴承上的编号：</p>
-<table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. 询盘时附上什么</h2>
+</tbody></table></div>
+<h2 id="询盘时附上什么">6. 询盘时附上什么</h2>
 <p>一份完整的询盘有 5 行：轴承编号连同字母；编号看不清时的 3 个尺寸（内径、外径、宽度）；数量——起订量 50 件；工况，用通俗的话写（轻载、中载、重载、多尘或潮湿）；以及线体每天运行多长时间，用通俗的话写。</p>
 <p>有了这些，密封与润滑脂就能与工况匹配，替换件按同一编号报价。精度等级标准为 P0，P6 与 P5 可订制，材料为 GCr15 高碳铬钢。我们的<a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">轴承怎么测量</a>指南涵盖了编号看不清时的 3 个尺寸——所购轴承的 L10 遵循与每只球轴承相同的规律。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>输送机用什么轴承？</strong> 深沟球轴承，通常为密封型，终身润滑。每个滚筒里一只。尺寸取决于轴——内径 10–200 毫米，外径 30–420 毫米，宽度 9–138 毫米。</p>
 <p><strong>输送机轴承用密封还是防尘盖？</strong> 多尘或潮湿的线用密封，洁净的线用防尘盖。密封轴承把脏污挡在外面、润滑脂留在里面；防尘盖轴承运转更凉，但会让少量脏污进入。对没人照看的滚筒，密封是更安全的选择。</p>
 <p><strong>输送机轴承多久检查一次？</strong> 按建议周期：轻载洁净的线每 2,160 小时，中载线每 720 小时，重载、多尘或潮湿的线每 168 小时。具体某条输送机的确切周期在询盘时确认。</p>
 <p><strong>输送机轴承用什么润滑脂？</strong> 通用润滑脂（矿物油）覆盖 -10 至 110 °C，适合大多数输送机。宽温润滑脂（合成油）覆盖 -40 至 130 °C，适合运转发热或处在寒冷环境的线体。按轴承达到的最高温度选。</p>
 <p><strong>我的输送机轴承为什么失效了？</strong> 脏污、水或热——3 个杀手。脏污磨削滚道，水使钢球生锈，热使润滑脂干掉。3 者首先以噪声警告：上个月还安静、本月发出嗡嗡声的滚筒正在失效。</p>
 <p><strong>替换输送机轴承需要提供哪些信息？</strong> 轴承编号连同字母；编号看不清时的 3 个尺寸；数量（起订量 50 件）；用通俗的话写的工况；以及线体每天运行多长时间。</p>
-<h2>输送机轴承一览</h2>
-<table><thead><tr><th>项目</th><th>数值</th></tr></thead><tbody>
+<h2 id="输送机轴承一览">输送机轴承一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>项目</th><th>数值</th></tr></thead><tbody>
 <tr><td>通用润滑脂</td><td>-10 至 110 °C</td></tr>
 <tr><td>宽温润滑脂</td><td>-40 至 130 °C</td></tr>
 <tr><td>检查周期</td><td>168–2,160 小时</td></tr>
 <tr><td>起订量</td><td>50 件</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>来源：球轴承、寿命与失效模式：https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -245,6 +262,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-common-ball-bearing-failure-causes-and-diagnosis">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-deep-groove-ball-bearings-for-fans-and-hvac">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -408,5 +427,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

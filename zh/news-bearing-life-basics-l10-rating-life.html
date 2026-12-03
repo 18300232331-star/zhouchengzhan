@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,52 +141,69 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>L10 是球轴承的额定寿命：在 100 只相同轴承中，90 只仍在运转、10 只已因疲劳失效时的转数。公式是 L10 = (C/P) 的立方 × 1,000,000 转，其中 C 是基本额定动载荷，P 是轴承承受的载荷。C/P = 1 时，L10 为 100 万转；C/P = 2 时为 800 万转；载荷减半，轴承寿命长 8 倍。中位寿命——一半轴承超过的寿命——约为 L10 的 5 倍。</p>
 
-<h2>1. L10 是什么意思</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#l10-是什么意思">1. L10 是什么意思</a></li><li><a href="#公式-一步步算">2. 公式，一步步算</a></li><li><a href="#以小时计的-l10">3. 以小时计的 L10</a></li><li><a href="#l10-不意味着什么">4. L10 不意味着什么</a></li><li><a href="#购买时如何使用-l10">5. 购买时如何使用 L10</a></li><li><a href="#询盘时附上什么">6. 询盘时附上什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#l10-一览">L10 一览</a></li></ul></nav>
+<h2 id="l10-是什么意思">1. L10 是什么意思</h2>
 <p>L10 是对一批轴承的承诺，不是对一只轴承的承诺。取 100 只相同轴承，在相同载荷下运转，L10 就是其中 10 只因疲劳失效、90 只仍在运转的那个点。它是额定寿命，不是保证：您的轴承可能在 L10 之前失效，也可能远超 L10 运行。L10 给您的是在相同载荷下公平比较两只轴承的方法。</p>
 <p>这个数字来自疲劳：钢球在同一滚道上滚动数百万次，每一次通过都给钢材一点应力。足够多次之后，裂纹从表面下开始，扩展到表面，一片钢材剥落——剥落。这就是 L10 衡量的失效。它不包括脏污、安装不当、缺脂或进水：那些会在 L10 之前很久就毁掉轴承。我们的<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>覆盖内径 10 至 400 毫米，同一条 L10 规律适用于其中每一只。</p>
-<h2>2. 公式，一步步算</h2>
+<h2 id="公式-一步步算">2. 公式，一步步算</h2>
 <p>公式是 L10 = (C/P) 的立方 × 1,000,000 转。C 是轴承的基本额定动载荷——随型号给出的数字——P 是轴承实际承受的载荷。C 除以 P，结果取立方，再乘以 1,000,000：这就是以转数计的 L10。立方使这张表如此陡峭：比值翻倍，寿命变成 8 倍，因为 2 的立方是 8。</p>
 <p>表格给出买家最常遇到的 4 个比值：C/P 为 2 时是 800 万转，3 时是 2,700 万转，4 时是 6,400 万转，5 时是 1 亿 2,500 万转。反过来读，道理很明白：承受另一只轴承一半载荷的轴承，寿命长 8 倍。所以延长轴承寿命最便宜的办法往往是换一只更大的轴承，而不是更好的轴承——询盘时确认。</p>
-<table><thead><tr><th>载荷比 C/P</th><th>L10（百万转）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>载荷比 C/P</th><th>L10（百万转）</th></tr></thead><tbody>
 <tr><td>2</td><td>8</td></tr>
 <tr><td>3</td><td>27</td></tr>
 <tr><td>4</td><td>64</td></tr>
 <tr><td>5</td><td>125</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-open.webp" alt="开式调心球轴承——同一条 L10 规律适用于每只球轴承"></p>
-<h2>3. 以小时计的 L10</h2>
+<h2 id="以小时计的-l10">3. 以小时计的 L10</h2>
 <p>转数难以想象，所以换算成小时：除以转速。在 1,500 转/分时，轴承每小时转 90,000 次，所以以小时计的 L10 就是以百万计的 L10 × 1,000,000 / 90,000。表格算出来了：C/P = 2 时，L10h 是 89 小时；3 时是 300 小时；4 时是 711 小时；5 时是 1,389 小时。这些是在 1,500 转/分下的算例，不是任何型号的规格。</p>
 <p>在 3,000 转/分时，小时数减半：同样 4 个比值约为 44、150、356 和 694 小时。这是大多数买家忽略的一点——以小时计的寿命既取决于转速，也取决于载荷，在 1,500 转/分下能用几年的轴承，在 3,000 转/分下可能只能用几个月。请按您的转速与载荷索要所购轴承的 L10h，答案在询盘时确认。我们的<a href="https://huosidun.com.cn/zh/news-how-to-install-a-ball-bearing">球轴承怎么安装</a>指南解释了如何安装轴承以达到额定寿命而不是提前失效。</p>
-<table><thead><tr><th>载荷比 C/P</th><th>L10h 在 1,500 转/分时（小时）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>载荷比 C/P</th><th>L10h 在 1,500 转/分时（小时）</th></tr></thead><tbody>
 <tr><td>2</td><td>89</td></tr>
 <tr><td>3</td><td>300</td></tr>
 <tr><td>4</td><td>711</td></tr>
 <tr><td>5</td><td>1389</td></tr>
-</tbody></table>
-<h2>4. L10 不意味着什么</h2>
+</tbody></table></div>
+<h2 id="l10-不意味着什么">4. L10 不意味着什么</h2>
 <p>L10 并不意味着您的轴承能用那么久。它是 90% 存活率的数字：100 只中有 10 只在它之前失效，而中位轴承——居中的那只——寿命约为 L10 的 5 倍。所以一只 L10 为 300 小时的轴承，平均会比 300 小时运行得久得多——如果安装正确、润滑正确、保持清洁。而如果安装错误、脏污或缺油，它可能几天就失效。</p>
 <p>L10 对噪声、振动或发热也只字未提：一只轴承可以在 L10 之内，却因为安装错误或润滑脂错误而运转发热、噪声大。所以我们的指南在寿命之外还涵盖失效原因、噪声诊断、维护与拆卸：L10 是起点，不是全部。我们的<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">轴承型号怎么读</a>指南解释了套圈上的编号，<a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">轴承怎么测量</a>指南涵盖了编号看不清时的 3 个尺寸。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/factory-warehouse.webp" alt="轴承仓库——同样的尺寸、同样的钢、同样的 L10 规律"></p>
-<h2>5. 购买时如何使用 L10</h2>
+<h2 id="购买时如何使用-l10">5. 购买时如何使用 L10</h2>
 <p>用 L10 来比较，而不是预测。如果两只轴承装在同一根轴、同一个座孔里，C 更高的那只——基本额定动载荷更高——在相同载荷下 L10 更长，因为比值 C/P 更高。同一系列中更大的轴承通常 C 更高，所以加大一个尺寸是最便宜的寿命升级。</p>
 <p>不要只凭 L10 购买。检查安装、密封、润滑脂与保持架——这些决定轴承是否能达到它的 L10。一只 L10 很长但安装错误的轴承，会比一只 L10 较短但安装正确的轴承先失效。我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>覆盖内径 10–200 毫米、外径 30–420 毫米、宽度 9–138 毫米，共有 253 个型号——129 个开式、124 个双面密封。</p>
-<h2>6. 询盘时附上什么</h2>
+<h2 id="询盘时附上什么">6. 询盘时附上什么</h2>
 <p>一份完整的询盘有 5 行：轴承编号连同字母；编号看不清时的 3 个尺寸（内径、外径、宽度）；数量——起订量 50 件；应用，用通俗的话写（机器做什么、在哪里工作、轴转多快）；以及载荷，用通俗的话写（轻、中、重，或您有的实测载荷）。</p>
 <p>有了这些，所购轴承的 L10 就按您的转速与载荷算出，替换件按同一编号报价。精度等级标准为 P0，P6 与 P5 可订制，材料为 GCr15 高碳铬钢。我们的<a href="https://huosidun.com.cn/zh/angular-contact-ball-bearings">角接触球轴承</a>与<a href="https://huosidun.com.cn/zh/news-sealed-vs-shielded-bearings-2rs-vs-zz">密封轴承与防尘盖轴承（2RS 与 ZZ）</a>指南涵盖其余系列——整个系列的 L10 规律相同。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>轴承 L10 寿命是什么？</strong> L10 是额定寿命：100 只相同轴承中 90 只仍在运转、10 只已因疲劳失效时的转数。它是对一批轴承的额定值，不是对一只轴承的保证。</p>
 <p><strong>L10 公式是什么？</strong> L10 = (C/P) 的立方 × 1,000,000 转，其中 C 是基本额定动载荷，P 是轴承承受的载荷。C/P = 2 时，L10 为 800 万转；C/P = 5 时为 1 亿 2,500 万转。</p>
 <p><strong>为什么载荷减半会让轴承寿命长 8 倍？</strong> 因为寿命遵循载荷比的立方：载荷减半意味着比值 C/P 翻倍，而 2 的立方是 8。所以更大的轴承往往是延长寿命最便宜的办法。</p>
 <p><strong>轴承的中位寿命是多少？</strong> 约为 L10 的 5 倍。一批轴承中一半比这更长，一半在这之前失效。L10 是 90% 存活点；中位是 50% 点。</p>
 <p><strong>L10 能告诉我轴承能用多少小时吗？</strong> 只有知道转速才行：L10 转数除以每小时转数。在 1,500 转/分时，C/P = 3 对应 300 小时；在 3,000 转/分时，同一只轴承约为 150 小时。请按您的转速与载荷索要 L10h——询盘时确认。</p>
 <p><strong>替换轴承需要提供哪些信息？</strong> 轴承编号连同字母；编号看不清时的 3 个尺寸；数量（起订量 50 件）；应用与转速；以及用通俗的话写的载荷。</p>
-<h2>L10 一览</h2>
-<table><thead><tr><th>项目</th><th>数值</th></tr></thead><tbody>
+<h2 id="l10-一览">L10 一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>项目</th><th>数值</th></tr></thead><tbody>
 <tr><td>额定寿命 L10</td><td>C/P = 1 时 1 百万转</td></tr>
 <tr><td>中位寿命</td><td>约为 5 倍 L10</td></tr>
 <tr><td>寿命规律</td><td>与载荷的立方成反比</td></tr>
 <tr><td>首次发表</td><td>1947 年（Lundberg–Palmgren）</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>来源：球轴承、寿命与失效模式：https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -243,6 +260,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-bearing-cage-types-steel-brass-and-polyamide">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-bearing-maintenance-schedule-and-inspection">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -406,5 +425,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,51 +141,68 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>轴承保持架使钢球彼此分开、本身不承受载荷——没有它，钢球会挤到一起，轴承随之失效。常用保持架有 3 种：冲压钢，通用场合的标准选择；机加工黄铜，用于高速与振动场合；聚酰胺，最安静的一种，止于 120 °C。保持架不改变尺寸：内径 10–200 毫米，外径 30–420 毫米，宽度 9–138 毫米。起订量为 50 件。</p>
 
-<h2>1. 保持架的作用</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#保持架的作用">1. 保持架的作用</a></li><li><a href="#3-种保持架一览">2. 3 种保持架一览</a></li><li><a href="#冲压钢-标准选择">3. 冲压钢：标准选择</a></li><li><a href="#机加工黄铜与聚酰胺">4. 机加工黄铜与聚酰胺</a></li><li><a href="#如何选择保持架">5. 如何选择保持架</a></li><li><a href="#询盘时附上什么">6. 询盘时附上什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#轴承保持架一览">轴承保持架一览</a></li></ul></nav>
+<h2 id="保持架的作用">1. 保持架的作用</h2>
 <p>钢球从装填口装入，然后均匀分布在轴承周围，保持架把它们固定在这个间距上。没有保持架，钢球会在运转中移位，轴承失效——不是因为载荷，因为保持架完全不承受载荷，而是因为钢球挤在一起互相摩擦。破裂的保持架会让钢球挤到一侧，轴承在几小时内就运转粗糙、发热。</p>
 <p>所以保持架失效就是轴承失效：打开一只有噪声的轴承，发现保持架开裂或破损，就换轴承——不要尝试继续用。保持架对润滑脂也很重要：开放式保持架让新脂到达钢球，紧凑的保持架则把旧脂留在里面。我们的<a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a>覆盖内径 10 至 400 毫米，保持架类型是型号的一部分，询盘时确认。</p>
-<h2>2. 3 种保持架一览</h2>
+<h2 id="3-种保持架一览">2. 3 种保持架一览</h2>
 <p>冲压钢是默认选择：钢板冲压成型的保持架，成本低，强度足以胜任大多数工作。机加工黄铜由实心黄铜切削而成：更重、更贵，但光滑、坚固，适合高速或强振动场合。聚酰胺是模塑塑料——PA66 玻纤增强——轻、安静、滑溜，钢球滚动时的摩擦更小。</p>
 <p>表格给出简版：材料、每种保持架的适用场合，以及唯一一条硬性限制——120 °C 以上，聚酰胺出局，选择钢或黄铜。这一限制是公开保持架指南中的通用做法，不是某一型号的规格；具体轴承的确切保持架在询盘时确认。</p>
-<table><thead><tr><th>保持架</th><th>材料</th><th>适用场合</th><th>120 °C 以上</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>保持架</th><th>材料</th><th>适用场合</th><th>120 °C 以上</th></tr></thead><tbody>
 <tr><td>冲压钢</td><td>冲压钢板</td><td>通用、大批量</td><td>可以——标准选择</td></tr>
 <tr><td>机加工黄铜</td><td>机加工黄铜</td><td>高速、振动</td><td>可以——标准选择</td></tr>
 <tr><td>聚酰胺</td><td>PA66 玻纤增强</td><td>运转安静、轻载荷</td><td>不行——用钢或黄铜</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-double-angular-4200-4300.webp" alt="双列角接触球轴承——机加工黄铜保持架适合高速与振动场合"></p>
-<h2>3. 冲压钢：标准选择</h2>
+<h2 id="冲压钢-标准选择">3. 冲压钢：标准选择</h2>
 <p>大多数深沟球轴承出厂时装的是冲压钢保持架，对大多数买家来说这就是正确答案。它是 3 种里成本最低的，强度够，而且本身没有温度上限——轴承的润滑脂远在钢之前就耗尽了。它以正常噪声运转：不是最安静的，但从来不是问题。</p>
 <p>冲压钢适合一般场合：风机、电机、输送机、农机、纺织机械。工况普通、温度普通，就没有理由多花钱买黄铜或冒聚酰胺的风险。我们的<a href="https://huosidun.com.cn/zh/news-deep-groove-ball-bearing-6200-series-sizes">6200系列尺寸表</a>指南列出了尺寸，<a href="https://huosidun.com.cn/zh/news-how-to-read-a-bearing-number">轴承型号怎么读</a>指南解释了套圈上的编号——保持架代号就在型号代码里。</p>
-<h2>4. 机加工黄铜与聚酰胺</h2>
+<h2 id="机加工黄铜与聚酰胺">4. 机加工黄铜与聚酰胺</h2>
 <p>机加工黄铜是钢不够用时的选择：高速、强振动，或保持架损坏代价很高的地方。黄铜与钢球接触光滑，减振比钢好，高温下仍保持强度。它是 3 种里最贵的，所以用在工况配得上的地方——不是机器上的每个轴承。</p>
 <p>聚酰胺恰恰相反：3 种里最安静的保持架，轻、对润滑脂温和，因此常见于对噪声有要求的电机和家用机械。它的唯一限制是耐热：连续约 120 °C，超过这个温度塑料会软化、保持架失效。在又热又多尘的地方用聚酰胺保持架，轴承寿命很短——那里要选钢或黄铜。我们的<a href="https://huosidun.com.cn/zh/angular-contact-ball-bearings">角接触球轴承</a>使用与工况匹配的保持架，<a href="https://huosidun.com.cn/zh/news-sealed-vs-shielded-bearings-2rs-vs-zz">密封轴承与防尘盖轴承（2RS 与 ZZ）</a>指南解释了与之配套的密封。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-four-point-contact.webp" alt="四点接触球轴承——聚酰胺保持架运转安静，但止于 120 °C"></p>
-<h2>5. 如何选择保持架</h2>
+<h2 id="如何选择保持架">5. 如何选择保持架</h2>
 <p>分 3 步选择。第一，温度：轴承在 120 °C 以上运转，聚酰胺出局——只能用钢或黄铜。第二，噪声：机器必须安静运转时，在温度允许的地方聚酰胺胜出。第三，工况：高速或强振动指向机加工黄铜，普通工况指向冲压钢，它成本最低。</p>
 <p>不要只按价格选保持架。一个在 130 °C 软化的聚酰胺保持架，一只失效轴承的代价就超过整单黄铜保持架的成本。也不要无缘无故在一台机器里混用保持架：下面 5 个尺寸覆盖了大多数替换需求，所以货架上的备件通常就是其中之一——下单前先核对旧轴承上的保持架代号：</p>
-<table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>6. 询盘时附上什么</h2>
+</tbody></table></div>
+<h2 id="询盘时附上什么">6. 询盘时附上什么</h2>
 <p>一份完整的询盘有 6 行：轴承编号连同字母——包括保持架代号——不只是编号本身；编号看不清时的 3 个尺寸（内径、外径、宽度）；数量——起订量 50 件；应用，用通俗的话写（机器做什么、在哪里工作）；运行温度，用通俗的话写（凉、温、热，或实测度数）；以及场所是否干净、多尘或潮湿，噪声是否重要。</p>
 <p>有了这些，保持架就能与工况匹配，替换件按同一编号报价。我们的<a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a>覆盖内径 10–200 毫米、外径 30–420 毫米、宽度 9–138 毫米，共有 253 个型号——129 个开式、124 个双面密封。精度等级标准为 P0，P6 与 P5 可订制，材料为 GCr15 高碳铬钢。确切的保持架与型号在询盘时确认。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>轴承保持架起什么作用？</strong> 保持架使钢球均匀间隔、本身不承受载荷。没有它，钢球会挤到一起、互相摩擦，轴承失效。保持架开裂或破损意味着必须更换轴承。</p>
 <p><strong>球轴承用哪种保持架最好？</strong> 通用场合用冲压钢——成本最低、强度够。高速或强振动用机加工黄铜。要求安静运转且温度低于 120 °C 时用聚酰胺。</p>
 <p><strong>聚酰胺保持架能耐高温吗？</strong> 不能——连续约 120 °C 是通用做法的上限。超过这个温度，塑料软化、保持架失效。高温轴承要选钢或黄铜。</p>
 <p><strong>黄铜保持架比钢保持架好吗？</strong> 它更坚固、更光滑、减振更好，但也是 3 种里最贵的。用在工况配得上的地方——高速或强振动——而不是每个轴承。</p>
 <p><strong>我怎么知道自己的轴承是什么保持架？</strong> 保持架代号在套圈上的型号代码里。如果编号看不清，拍一张轴承照片并给出 3 个尺寸——内径、外径、宽度——保持架在询盘时确认。</p>
 <p><strong>替换轴承需要提供哪些信息？</strong> 轴承编号连同字母，包括保持架代号；编号看不清时的 3 个尺寸；数量（起订量 50 件）；应用；以及运行温度和噪声是否重要。</p>
-<h2>轴承保持架一览</h2>
-<table><thead><tr><th>保持架</th><th>成本</th><th>噪声</th><th>耐热</th></tr></thead><tbody>
+<h2 id="轴承保持架一览">轴承保持架一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>保持架</th><th>成本</th><th>噪声</th><th>耐热</th></tr></thead><tbody>
 <tr><td>冲压钢</td><td>最低</td><td>正常</td><td>无聚合物上限</td></tr>
 <tr><td>机加工黄铜</td><td>最高</td><td>正常</td><td>无聚合物上限</td></tr>
 <tr><td>聚酰胺</td><td>中等</td><td>最安静</td><td>止于 120 °C</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>来源：球轴承、保持架及其作用：https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -242,6 +259,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-next"><a href="/zh/news-bearing-life-basics-l10-rating-life">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -405,5 +424,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>

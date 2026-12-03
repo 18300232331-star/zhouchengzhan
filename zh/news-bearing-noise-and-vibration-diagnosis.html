@@ -98,7 +98,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 </button>
             </div>
             <ul class="nav-menu" id="navMenu"><li><a href="./">首页</a></li><li><a href="products">产品</a></li><li><a href="selection">型号查询</a></li><li class="active"><a href="news">新闻</a></li><li><a href="about">关于我们</a></li><li><a href="factory">工厂</a></li><li><a href="contact">联系我们</a></li>
-            </ul>
+            <li class="search"><form class="search" action="#" onsubmit="return false" data-none="未找到相关结果"><input type="search" placeholder="搜索产品与指南，例如深沟球轴承" data-root="" data-index="../en/assets/search-index-zh.json" aria-label="search"><div class="search-results"></div></form></li></ul>
             <div class="lang-switch">
                 <div class="lang-dropdown">
                     <button class="lang-btn" type="button" aria-expanded="false">中文 ▾</button>
@@ -141,57 +141,74 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="article-body">
 <p>球轴承在失效前会先发出声音。磨擦声表示有灰尘或润滑脂干了——24 小时内处理。尖啸声表示金属碰金属、油膜已断——同样 24 小时内处理。咔哒声、敲击声和哐啷声表示有开裂、压痕或松动——24 至 168 小时内检查。轻微的嗡嗡声是唯一可以等的声音：通常是早期疲劳，你有约 720 小时来安排更换。最小起订量为 50 件。</p>
 
-<h2>1. 先听：声音从哪里来</h2>
+<!-- nav-pkg-article-v1 -->
+<style>
+.article-toc{margin:0 0 24px;padding:16px 18px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.article-toc-title{margin:0 0 8px;font-weight:700;font-size:15px}
+.article-toc ul{margin:0;padding-left:20px}
+.article-toc li{margin:4px 0}
+.article-toc a{color:#0e4d7a;text-decoration:none}
+.article-toc a:hover{text-decoration:underline}
+h2[id]{scroll-margin-top:84px}
+.article-prevnext{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin:28px 0 8px;padding:18px 0 0;border-top:1px solid #e3e8ee}
+.article-prevnext a{color:#0e4d7a;text-decoration:none}
+.article-prevnext a:hover{text-decoration:underline}
+.article-prevnext .pn-index{flex-basis:100%}
+.cm-to-top{display:none}
+@media(max-width:760px){.cm-to-top{display:flex;position:fixed;right:16px;bottom:120px;z-index:90;width:56px;height:56px;border-radius:50%;align-items:center;justify-content:center;font-size:24px;border:0;cursor:pointer;background:#0e4d7a;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.30),0 0 0 2px rgba(255,255,255,.85)}}
+</style>
+<nav class="article-toc" aria-label="文章目录"><p class="article-toc-title">本页目录</p><ul><li><a href="#先听-声音从哪里来">1. 先听：声音从哪里来</a></li><li><a href="#6-种声音及其含义">2. 6 种声音及其含义</a></li><li><a href="#摸温度-用手转">3. 摸温度、用手转</a></li><li><a href="#振动-没有仪器时查什么">4. 振动：没有仪器时查什么</a></li><li><a href="#异响轴承不要做的事">5. 异响轴承不要做的事</a></li><li><a href="#询价时要发什么">6. 询价时要发什么</a></li><li><a href="#常见问题">常见问题</a></li><li><a href="#轴承声音一览">轴承声音一览</a></li></ul></nav>
+<h2 id="先听-声音从哪里来">1. 先听：声音从哪里来</h2>
 <p>机器运转时站在旁边，贴着轴承座听，而不是贴着电机听。轴承的声音随轴每转一圈重复一次；电机的声音跟着电机，皮带的声音跟着皮带。把长螺丝刀抵在轴承座上、耳朵贴在刀柄上——声音沿着钢材传上来，告诉你是哪一个轴承在响。如果两个轴承并排，响的那个就是嫌疑对象。</p>
 <p>停机前记下 3 件事：声音什么时候开始的、是否随转速增大、是否随载荷变化。随转速增大的声音跟着轴承；只在有载荷时出现的声音指向配合或对中。写下来——记错了声音，就会把错的轴承扔进废品箱。我们的 <a href="https://huosidun.com.cn/zh/deep-groove-ball-bearings">深沟球轴承</a> 内径覆盖 10 到 400 毫米，所以替换件通常是同一型号。</p>
-<h2>2. 6 种声音及其含义</h2>
+<h2 id="6-种声音及其含义">2. 6 种声音及其含义</h2>
 <p>6 种声音几乎涵盖所有异响轴承。磨擦声是润滑脂里有灰尘或润滑脂干了的声音——钢球碾过颗粒，滚道磨损。咔哒声每转重复一次，表示钢球每次经过的裂纹或压痕。尖啸声是金属碰金属：油膜没了。嗡嗡声是平缓上升的音调，通常是早期疲劳。敲击声是配合松动或套圈开裂在载荷下移动。哐啷声是间隙——游隙过大或轴承座松动。</p>
 <p>表格给出可能原因和处理速度。小时数是维修经验建议的响应时间，不是技术指标——多尘车间里磨擦的轴承，比同样声音在干净车间里的轴承更需要尽快处理。声音刚出现时先查润滑脂：润滑脂发灰有颗粒确认是污染，润滑脂干净又有嗡嗡声则指向疲劳。</p>
-<table><thead><tr><th>声音</th><th>可能原因</th><th>多长时间内处理（小时）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>声音</th><th>可能原因</th><th>多长时间内处理（小时）</th></tr></thead><tbody>
 <tr><td>磨擦声</td><td>污染或润滑脂干硬</td><td>24</td></tr>
 <tr><td>咔哒声</td><td>钢球开裂或滚道压痕</td><td>168</td></tr>
 <tr><td>尖啸声</td><td>金属碰金属、油膜已断</td><td>24</td></tr>
 <tr><td>嗡嗡声</td><td>早期疲劳或滚道磨损</td><td>720</td></tr>
 <tr><td>敲击声</td><td>配合松动或套圈开裂</td><td>24</td></tr>
 <tr><td>哐啷声</td><td>游隙过大或轴承座松动</td><td>168</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-self-aligning-sealed.webp" alt="密封调心球轴承——发出嗡嗡声的密封轴承没有加脂嘴可以补救"></p>
-<h2>3. 摸温度、用手转</h2>
+<h2 id="摸温度-用手转">3. 摸温度、用手转</h2>
 <p>停机后用手背摸轴承座。比邻近轴承热的那个有问题——润滑脂太少、太多，或单边受载。比较同一台机器的两侧：能摸出来的差别就是值得追查的差别。然后用手转动轴。好的轴承转动平滑安静；失效的轴承摸着粗糙、在转动的某一点卡住，或在同一位置重复发出咔哒声。</p>
 <p>每转都在同一点卡住的轴承，在那个点有压痕或裂纹——这就是第 2 节的咔哒声，是用手找到的。整圈都粗糙的轴承，滚道磨损或润滑脂脏了。如果型号看不清，我们的 <a href="https://huosidun.com.cn/zh/news-how-to-measure-a-bearing">轴承怎么测量</a> 指南讲了如何测量样品，下面 5 个尺寸覆盖大多数替换需求：</p>
-<table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>轴承</th><th>内径 × 外径 × 宽度（毫米）</th></tr></thead><tbody>
 <tr><td>6205</td><td>25 × 52 × 15</td></tr>
 <tr><td>6207</td><td>35 × 72 × 17</td></tr>
 <tr><td>6309</td><td>45 × 100 × 25</td></tr>
 <tr><td>6210</td><td>50 × 90 × 20</td></tr>
 <tr><td>6310</td><td>50 × 110 × 27</td></tr>
-</tbody></table>
-<h2>4. 振动：没有仪器时查什么</h2>
+</tbody></table></div>
+<h2 id="振动-没有仪器时查什么">4. 振动：没有仪器时查什么</h2>
 <p>振动仪是正确的工具，但大多数小作坊没有。没有它时用 3 个办法。第一，看机器：快坏的轴承会让轴承座比周围机架抖得更厉害。第二，在 2 个点摸轴承座——轴承端和远端：轴承处振动强、远处弱，振动就来自轴承。第三，加脂后听：如果新脂让轴承安静一天、噪声又回来了，问题不是脂——是滚道。</p>
 <p>不要只信任何一次读数。今天比昨天振得更厉害的轴承正在恶化，哪怕单个数值本身没有意义。记个简单的日志：日期、声音、温度、做了什么。当日志显示声音在 2 或 3 次检查中不断增大，就订替换件——最小起订量 50 件——并在轴承自己决定日期之前安排更换。我们的 <a href="https://huosidun.com.cn/zh/news-how-to-install-a-ball-bearing">球轴承怎么安装</a> 指南讲了不让力经过滚动体的替换件安装方法。</p>
 <p><img loading="lazy" decoding="async" src="https://huosidun.com.cn/en/assets/img/photo/bearing-deep-groove-open.webp" alt="开式深沟球轴承——机器运转时贴着轴承座听，然后停机摸温度"></p>
-<h2>5. 异响轴承不要做的事</h2>
+<h2 id="异响轴承不要做的事">5. 异响轴承不要做的事</h2>
 <p>不要给尖啸的轴承加了脂就走开。如果油膜消失是因为润滑脂老化，新脂能管一阵子；如果是因为密封失效进了灰尘，新脂只能把声音藏一天。不要靠拧紧松动的轴承座来止住敲击声——敲击是症状，拧紧磨损的配合可能震裂套圈。也不要用溶剂洗异响的轴承再装回去：溶剂会洗掉润滑脂，干转的轴承几小时内就坏。</p>
 <p>不要让在载荷下敲击的轴承继续运转。开裂的套圈可能断裂，断裂的套圈可能毁掉轴和轴承座——一单 50 件的轴承比一根新轴便宜得多。停机、上锁、换轴承。我们的 <a href="https://huosidun.com.cn/zh/news-bearing-storage-and-handling-guide">轴承储存与搬运指南</a> 给出了储存方法，让架子上的备件在需要时仍然完好。</p>
-<h2>6. 询价时要发什么</h2>
+<h2 id="询价时要发什么">6. 询价时要发什么</h2>
 <p>完整的询价有 6 行：轴承型号加字母——开式、带防尘盖或密封——不只是型号；型号看不清时的 3 个尺寸（内径、外径、宽度）；数量——最小起订量 50 件；应用，用简单的话说明（机器是做什么的、在哪里工作）；它发出的声音，用简单的话说明（磨擦声、咔哒声、尖啸声、嗡嗡声、敲击声、哐啷声）以及什么时候开始的；运行条件——温度、每天小时数，以及场所是干净、多尘还是潮湿。</p>
 <p>有了这些，原因通常一眼就能看清，替换件按同一型号报价。我们的 <a href="https://huosidun.com.cn/zh/self-aligning-ball-bearings">调心球轴承</a> 内径 10–200 毫米、外径 30–420 毫米、宽度 9–138 毫米，共有 253 款——开式 129 款、双面密封 124 款。精度等级标准为 P0，P6 和 P5 可订做，材料为 GCr15 高碳铬钢。具体原因与型号在询价时确认。</p>
-<h2>常见问题</h2>
+<h2 id="常见问题">常见问题</h2>
 <p><strong>轴承发出磨擦声是什么意思？</strong> 磨擦声通常表示润滑脂里有灰尘或润滑脂干了。打开轴承座看润滑脂：润滑脂发灰有颗粒确认是污染。24 小时内处理——磨擦的轴承磨损滚道很快。</p>
 <p><strong>轴承发出咔哒声是什么意思？</strong> 每转重复一次的咔哒声通常表示钢球每次经过的裂纹或压痕。用手转轴：如果每转都在同一点卡住，压痕或裂纹就在那里。168 小时内检查并安排更换。</p>
 <p><strong>给异响的轴承加点脂就行了吗？</strong> 只有润滑脂老化时才行。新脂能让干涩的轴承安静一阵子，但如果灰尘从失效的密封进了轴承，噪声一天内就会回来。先查润滑脂——润滑脂发灰有颗粒是污染，不是缺脂。</p>
 <p><strong>轴承发出嗡嗡声是什么意思？</strong> 平缓上升的嗡嗡声通常是早期疲劳——滚道开始剥落。这是唯一可以等的声音：你有约 720 小时来安排更换，但要继续听，因为嗡嗡声会发展成磨擦声。</p>
 <p><strong>怎么找到是哪个轴承在响？</strong> 把长螺丝刀抵在轴承座上、耳朵贴在刀柄上听。最响的轴承就是嫌疑对象。然后摸温度：异响的轴承通常比邻近轴承热。</p>
 <p><strong>替换异响轴承需要提供什么信息？</strong> 轴承型号加字母、型号看不清时的 3 个尺寸、数量（最小起订量 50 件）、应用，以及用简单的话描述的声音和开始时间。有了这些，替换件通常按同一型号报价。</p>
-<h2>轴承声音一览</h2>
-<table><thead><tr><th>声音</th><th>可能原因</th><th>首先检查</th></tr></thead><tbody>
+<h2 id="轴承声音一览">轴承声音一览</h2>
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table><thead><tr><th>声音</th><th>可能原因</th><th>首先检查</th></tr></thead><tbody>
 <tr><td>磨擦声</td><td>污染</td><td>润滑脂的颜色与颗粒</td></tr>
 <tr><td>咔哒声</td><td>开裂或压痕</td><td>用手转动轴承</td></tr>
 <tr><td>尖啸声</td><td>油膜已断</td><td>润滑脂用量与种类</td></tr>
 <tr><td>嗡嗡声</td><td>早期疲劳</td><td>运转小时数</td></tr>
 <tr><td>敲击声</td><td>配合松动</td><td>轴与轴承座的配合</td></tr>
 <tr><td>哐啷声</td><td>游隙过大</td><td>轴承座螺栓与配合</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>来源：球轴承、疲劳寿命与失效形式：https://en.wikipedia.org/wiki/Ball_bearing</p>
 </div>
             <div style="background:#f6f9fd;border-left:4px solid var(--primary-color);padding:16px 20px;border-radius:6px;font-size:14px;color:var(--text-light);line-height:1.9;margin-top:26px">
@@ -248,6 +265,8 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
         </div>
     </div>
 </section>
+<nav class="article-prevnext" aria-label="文章导航"><span class="pn-prev">&larr; <a href="/zh/news-bearing-material-gcr15-steel-explained">上一篇: 定制轴承：从小批量试制到批量供货</a></span><span class="pn-next"><a href="/zh/news-common-ball-bearing-failure-causes-and-diagnosis">下一篇: 定制轴承：从小批量试制到批量供货</a> &rarr;</span><span class="pn-index"><a href="/zh/news">全部新闻</a> &middot; <a href="/zh/deep-groove-ball-bearings">浏览产品</a></span></nav>
+
 
 <footer class="site-footer">
     <div class="container">
@@ -411,5 +430,6 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 });
 })();
 </script>
+<script src="../en/assets/js/search.js?v=20261203" defer></script>
 </body>
 </html>
