@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://huosidun.com.cn/en/tools/bearing-number-decoder">
+<link rel="alternate" hreflang="en" href="https://huosidun.com.cn/en/tools/bearing-number-decoder">
+<link rel="alternate" hreflang="x-default" href="https://huosidun.com.cn/en/tools/bearing-number-decoder">
+<title>How to Read a Bearing Number — Bearing Number Decoder - Xingtai Hengtuo Transmission</title>
+<meta name="description" content="Decode a bearing number: type, size series, bore code and suffixes. Enter a 4-digit model such as 6205 and see what each part means. Small and medium bearings only, maximum OD 600 mm.">
+<link rel='stylesheet' href='../assets/css/style.css?v=20261114'>
+<link rel='stylesheet' href='../assets/css/responsive.css'>
+<link rel='stylesheet' href='../assets/css/blue-industrial.css'>
+<link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css'>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261102">
+<style>
+.tool-box{margin:0 0 24px;padding:20px;background:#f6f8fa;border:1px solid #e3e8ee;border-radius:12px}
+.tool-box label{display:block;font-weight:700;margin:12px 0 4px}
+.tool-box input{width:100%;max-width:320px;padding:10px;border:1px solid #c8d2dc;border-radius:8px;font-size:16px}
+.tool-box button{margin-top:16px;padding:11px 22px;background:#0e4d7a;color:#fff;border:0;border-radius:8px;font-size:16px;cursor:pointer}
+.tool-result{margin-top:16px;padding:14px 16px;background:#fff;border:1px solid #e3e8ee;border-radius:8px}
+.tool-result .unverified{color:#8a6d00;font-weight:700}
+.tool-result .seg{display:inline-block;padding:2px 8px;border-radius:6px;background:#0e4d7a;color:#fff;font-weight:700;margin:0 2px}
+.notice{padding:14px 16px;background:#fff8e1;border:1px solid #f0d48a;border-radius:8px;margin:0 0 24px}
+table.size-table{width:100%;border-collapse:collapse;margin:12px 0 24px}
+table.size-table th,table.size-table td{border:1px solid #dfe5ea;padding:8px 10px;text-align:center}
+table.size-table th{background:#0e4d7a;color:#fff}
+table.size-table td.unverified{color:#8a6d00}
+.cta-box{margin:28px 0;padding:20px;background:#0e4d7a;color:#fff;border-radius:12px;text-align:center}
+.cta-box a{display:inline-block;margin-top:12px;padding:11px 26px;background:#fff;color:#0e4d7a;border-radius:8px;font-weight:700;text-decoration:none}
+.related{margin:24px 0}
+.related h3{margin:0 0 8px}
+.related ul{margin:0;padding-left:20px}
+.related li{margin:4px 0}
+.related a{color:#0e4d7a}
+</style>
+<script defer src="https://tj.qizhonggj.cn/script.js" data-website-id="c08b6caf-e113-43e9-a12d-0769407ab3f3"></script>
+<script async src="https://tj.qizhonggj.cn/recorder.js" data-website-id="c08b6caf-e113-43e9-a12d-0769407ab3f3"></script>
+</head>
+<body>
+<header class="main-header">
+    <nav class="main-nav">
+        <div class="container">
+            <div class="logo">
+                <a href="../index-en"><i class="fas fa-industry"></i> Xingtai Hengtuo Transmission</a>
+            </div>
+            <div class="nav-links">
+                <a href="../index-en">Home</a>
+                <a href="../products-en">Products</a>
+                <a href="../news-en">News</a>
+                <a href="../about-en">About Us</a>
+                <a href="../factory-en">Our Factory</a>
+                <a href="../contact-en">Contact</a>
+            </div>
+        </div>
+    </nav>
+</header>
+<section class="page-header">
+    <div class="container">
+        <div class="page-kicker">Bearing Tools</div>
+        <h1>How to Read a Bearing Number — Bearing Number Decoder</h1>
+        <div class="breadcrumb"><a href="../index-en">Home</a> / <a href="../news-en">News</a> / Bearing Number Decoder</div>
+    </div>
+</section>
+<section class="news-section">
+    <div class="container">
+        <div class="article-wrap">
+            <div class="article-body">
+
+<p>A bearing number is a short code, not a random string. Read it in three parts: the last two digits usually give the bore size, the digits before them name the type and size series, and letters at the end describe seals, shields and clearance. Read the three parts in that order, then confirm the full designation with the supplier before ordering — because suffix letters differ from one maker to another, and a number copied wrong is a bearing that does not fit.</p>
+
+<div class="notice"><b>Scope:</b> small and medium bearings only — <b>maximum outside diameter 600 mm</b>. Minimum order <b>50 pieces</b>. If the number you enter is outside the verified tables below, the decoder says so instead of guessing.</div>
+
+<h2 id="decoder">1. Bearing number decoder</h2>
+<div class="tool-box">
+  <label for="bearingInput">Enter a bearing number (4 digits, e.g. 6205 — suffixes such as 2RS or ZZ are accepted)</label>
+  <input id="bearingInput" type="text" placeholder="e.g. 6205, 6205-2RS, 6004ZZ" aria-label="Bearing number" maxlength="12"/>
+  <div><button type="button" id="decodeBtn">Decode</button></div>
+  <div class="tool-result" id="decodeResult" aria-live="polite">Enter a number above and press Decode.</div>
+</div>
+
+<h2 id="structure">2. Number structure — diagram table</h2>
+<table class="size-table">
+<thead><tr><th>Part</th><th>Where it sits</th><th>What it tells you</th><th>Example: 6205</th></tr></thead>
+<tbody>
+<tr><td><strong>Type digit</strong></td><td>First digit</td><td>Bearing type. 6 = deep groove ball bearing. Other type digits: Confirm by inquiry.</td><td><span class="seg">6</span> deep groove ball bearing</td></tr>
+<tr><td><strong>Series digit</strong></td><td>Second digit</td><td>Width and diameter series. 0 = extra light (6000 series), 2 = light (6200 series), 3 = medium (6300 series). Other series digits: Confirm by inquiry.</td><td><span class="seg">2</span> light series (6200)</td></tr>
+<tr><td><strong>Bore code</strong></td><td>Last two digits</td><td>Bore diameter. Code × 5 = bore in mm (code 04 and above). Codes 00 / 01 / 02 / 03 are fixed: 10 / 12 / 15 / 17 mm.</td><td><span class="seg">05</span> 05 × 5 = 25 mm bore</td></tr>
+<tr><td><strong>Suffix letters</strong></td><td>After the digits</td><td>Seals, shields and clearance — see §4. Suffix meanings differ from one maker to another; confirm at inquiry.</td><td>— (open type if no letters)</td></tr>
+</tbody>
+</table>
+<p><strong>Bore code exceptions (memorise these four):</strong> 00 = 10 mm, 01 = 12 mm, 02 = 15 mm, 03 = 17 mm. Below 10 mm, and above the range where the multiply-by-5 rule applies, the bore is usually written directly in the designation instead — if a number does not follow the rule above, do not force it. Measure the bore and send the measurement.</p>
+
+<h2 id="quick">3. Quick lookup — common models (verified only)</h2>
+<p>Dimensions below are taken from this site's own 6000 / 6200 / 6300 series size articles (bore 10–55 mm). Every other model is left blank as “Confirm by inquiry” — not copied from generic web tables. A suffix (2RS, ZZ …) does not change these three sizes: a 6205 and a 6205-2RS are both 25 × 52 × 15 mm, but they are different parts and do not swap.</p>
+<h3>6000 series — extra light</h3>
+<table class="size-table">
+<thead><tr><th>Model</th><th>Bore (mm)</th><th>Outside diameter (mm)</th><th>Width (mm)</th></tr></thead>
+<tbody id="table6000"></tbody>
+</table>
+<h3>6200 series — light</h3>
+<table class="size-table">
+<thead><tr><th>Model</th><th>Bore (mm)</th><th>Outside diameter (mm)</th><th>Width (mm)</th></tr></thead>
+<tbody id="table6200"></tbody>
+</table>
+<h3>6300 series — medium</h3>
+<table class="size-table">
+<thead><tr><th>Model</th><th>Bore (mm)</th><th>Outside diameter (mm)</th><th>Width (mm)</th></tr></thead>
+<tbody id="table6300"></tbody>
+</table>
+<p><strong>Not in these tables?</strong> Models outside the 6000 / 6200 / 6300 series, bore codes above 11 in these series, and all other bearing types: <span class="unverified">Confirm by inquiry</span>. Send the old model number — or the three measured sizes (bore, outside diameter, width) — and the model is identified without guessing.</p>
+
+<h2 id="suffixes">4. Suffixes — 2RS / ZZ / C3 and others</h2>
+<table class="size-table">
+<thead><tr><th>Suffix</th><th>Meaning</th><th>When it matters</th></tr></thead>
+<tbody>
+<tr><td><strong>(none — open)</strong></td><td>Open bearing, no seal or shield.</td><td>Clean, oiled housings.</td></tr>
+<tr><td><strong>Z</strong></td><td>Shielded on one side.</td><td>Light dust protection on one side.</td></tr>
+<tr><td><strong>ZZ</strong></td><td>Shielded on both sides.</td><td>Where dust is present.</td></tr>
+<tr><td><strong>RS</strong></td><td>Sealed on one side.</td><td>Sealed, greased for life on one side.</td></tr>
+<tr><td><strong>2RS</strong></td><td>Sealed on both sides.</td><td>Dusty or dirty working places; greased for life, needs no maintenance.</td></tr>
+<tr><td><strong>CN</strong></td><td>Normal internal clearance.</td><td>Most general machinery runs on CN.</td></tr>
+<tr><td><strong>C2</strong></td><td>Clearance tighter than normal.</td><td>Only when the application calls for it — confirm at inquiry.</td></tr>
+<tr><td><strong>C3</strong></td><td>Clearance looser than normal.</td><td>The common choice where the bearing runs hot; many electric motors are ordered C3 as a matter of routine.</td></tr>
+<tr><td><strong>C4</strong></td><td>Clearance looser still.</td><td>Hottest, fastest or tight-fitted machines — confirm at inquiry.</td></tr>
+<tr><td><strong>Other suffixes</strong></td><td class="unverified">Confirm by inquiry</td><td>Suffix letters differ from one maker to another — send the full designation as printed on the old bearing.</td></tr>
+</tbody>
+</table>
+<p>Sealed (2RS) and shielded (ZZ) versions share the same bore, outside diameter and width as the open version of the same number — but they are different parts. Always send the letters as well as the number in your inquiry. And clearance is not a free choice: if the machine runs hot or the fit is tight, say so in the inquiry — do not leave the group to chance.</p>
+
+<h2 id="faq">5. Frequently asked questions</h2>
+<p><strong>How do I find the bore from the bearing number?</strong><br/>Multiply the last two digits by 5. A 6205 has a 25 mm bore, a 6208 has a 40 mm bore, a 6211 has a 55 mm bore. The codes 00, 01, 02 and 03 are fixed at 10, 12, 15 and 17 mm.</p>
+<p><strong>Can I replace a 6205 with a 6005?</strong><br/>Only if the housing bore fits and the load is light enough. Both have a 25 mm bore, so the shaft is the same, and the 6005 needs a smaller 47 mm housing bore where the 6205 needs 52 mm — so it fits the housing, but it is a lighter bearing. If the load is more than the extra-light series can carry, the 6005 will not last — check the load first.</p>
+<p><strong>Can I replace a 6205 with a 6305?</strong><br/>Only if the housing bore fits. Both have a 25 mm bore, so the shaft is the same, but the 6305 needs a 62 mm housing bore where the 6205 needs 52 mm. If the housing cannot take the larger outside diameter, the 6305 does not fit — check the housing first.</p>
+<p><strong>The old number is worn off — what do I do?</strong><br/>Measure the three sizes of the old bearing: bore (shaft diameter), outside diameter (housing bore) and width. Send the three measurements and the decoder's series tables will narrow it down; the exact model is then confirmed at inquiry.</p>
+<p><strong>Can a suffix version replace the open version?</strong><br/>Same sizes, different part. A 6205-2RS fits where a 6205 fits, but it is sealed and greased for life while the open 6205 is not. Send the full designation, letters included, and confirm the version at inquiry before ordering.</p>
+<p><strong>What sizes does this site cover?</strong><br/>Small and medium bearings only, outside diameter up to 600 mm. Minimum order is 50 pieces.</p>
+
+<div class="cta-box">
+<p><strong>Need a quote? Send us your sizes and quantities.</strong><br/>Tell us the old model number (letters included) or the three measured sizes — bore, outside diameter, width — plus quantity. We confirm the exact model and price at inquiry.</p>
+<a href="../contact-en">Send an Inquiry</a>&nbsp;&nbsp;<a href="https://wa.me/8618300232331">WhatsApp: +86 18300232331</a>
+</div>
+
+<div class="related">
+<h3>Related products</h3>
+<ul>
+<li><a href="https://huosidun.com.cn/en/deep-groove-ball-bearings-en">Deep Groove Ball Bearings — 6000 / 6200 / 6300 series</a></li>
+<li><a href="https://huosidun.com.cn/en/cylindrical-roller-bearings-en">Cylindrical Roller Bearings</a></li>
+<li><a href="https://huosidun.com.cn/en/tapered-roller-bearings-en">Tapered Roller Bearings</a></li>
+</ul>
+<h3>Related guides</h3>
+<ul>
+<li><a href="https://huosidun.com.cn/en/news-how-to-read-a-bearing-number">How to Read a Bearing Number: Bore Code, Series and Suffixes</a></li>
+<li><a href="https://huosidun.com.cn/en/news-how-to-measure-a-bearing-en">How to Measure a Bearing — Bore, OD and Width</a></li>
+<li><a href="https://huosidun.com.cn/en/news-bearing-clearance-guide-en">Bearing Clearance Explained: C2, CN, C3 and C4</a></li>
+</ul>
+</div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Xingtai Hengtuo Transmission</h4>
+                <p class="footer-contact-inline">
+                    <span class="contact-line"><i class="fas fa-phone"></i> <a href="tel:8618300232331">8618300232331</a></span>
+                    <span class="contact-line"><i class="fas fa-envelope"></i> <a href="mailto:zzq@huosidun.com.cn">zzq@huosidun.com.cn</a></span>
+                    <span class="contact-line"><i class="fas fa-map-marker-alt"></i> <span>No. 118 Qiyuan Industrial Science &amp; Innovation Park, Chengyang District, Qingdao, Shandong, China</span></span>
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="../index-en">Home</a>
+                <a href="../products-en">Products</a>
+                <a href="../about-en">About Us</a>
+                <a href="../factory-en">Our Factory</a>
+                <a href="../contact-en">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Product Categories</h4>
+                <a href="../deep-groove-ball-bearings-en">Deep Groove Ball Bearings</a><a href="../cylindrical-roller-bearings-en">Cylindrical Roller Bearings</a><a href="../tapered-roller-bearings-en">Tapered Roller Bearings</a><a href="../thrust-bearings-en">Thrust Bearings</a><a href="../spherical-roller-bearings-en">Spherical Roller Bearings</a><a href="../angular-contact-ball-bearings-en">Angular Contact Ball Bearings</a>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>Small and medium bearings only — maximum OD 600 mm. Minimum order 50 pieces.</p></div>
+    </div>
+</footer>
+<script>
+/* Verified dimensions only — copied from this site's own series articles:
+   6000 series (news-deep-groove-ball-bearing-6000-series-sizes),
+   6200 series (news-deep-groove-ball-bearing-6200-series-sizes),
+   6300 series (news-deep-groove-ball-bearing-6300-series-sizes).
+   Format: [model, bore, OD, width]. Anything not in these tables = Confirm by inquiry. */
+var SERIES = {
+  '6000': [[6000,10,26,8],[6001,12,28,8],[6002,15,32,9],[6003,17,35,10],[6004,20,42,12],[6005,25,47,12],[6006,30,55,13],[6007,35,62,14],[6008,40,68,15],[6009,45,75,16],[6010,50,80,16],[6011,55,90,18]],
+  '6200': [[6200,10,30,9],[6201,12,32,10],[6202,15,35,11],[6203,17,40,12],[6204,20,47,14],[6205,25,52,15],[6206,30,62,16],[6207,35,72,17],[6208,40,80,18],[6209,45,85,19],[6210,50,90,20],[6211,55,100,21]],
+  '6300': [[6300,10,35,11],[6301,12,37,12],[6302,15,42,13],[6303,17,47,14],[6304,20,52,15],[6305,25,62,17],[6306,30,72,19],[6307,35,80,21],[6308,40,90,23],[6309,45,100,25],[6310,50,110,27],[6311,55,120,29]]
+};
+var BORE_SPECIAL = {'00':10,'01':12,'02':15,'03':17};
+var SUFFIX_MEANING = {
+  'ZZ':'Shielded on both sides','Z':'Shielded on one side',
+  '2RS':'Sealed on both sides, greased for life','RS':'Sealed on one side',
+  'C3':'Clearance looser than normal','C2':'Clearance tighter than normal',
+  'CN':'Normal clearance','C4':'Clearance looser still'
+};
+var UNVERIFIED = 'Confirm by inquiry';
+function buildTable(id, key){
+  var tb = document.getElementById(id);
+  SERIES[key].forEach(function(r){
+    var tr = document.createElement('tr');
+    tr.innerHTML = '<td><strong>' + r[0] + '</strong></td><td>' + r[1] + '</td><td>' + r[2] + '</td><td>' + r[3] + '</td>';
+    tb.appendChild(tr);
+  });
+}
+buildTable('table6000','6000'); buildTable('table6200','6200'); buildTable('table6300','6300');
+function boreFromCode(code){
+  if (BORE_SPECIAL[code] !== undefined) return BORE_SPECIAL[code] + ' mm (fixed code ' + code + ')';
+  var n = parseInt(code, 10);
+  if (isNaN(n) || n < 4) return null;
+  return (n * 5) + ' mm (' + code + ' × 5)';
+}
+document.getElementById('decodeBtn').addEventListener('click', function(){
+  var raw = document.getElementById('bearingInput').value.trim().toUpperCase().replace(/[\s_]/g,'');
+  var out = document.getElementById('decodeResult');
+  if (!raw) { out.textContent = 'Please enter a bearing number first, e.g. 6205.'; return; }
+  var m = raw.match(/^(\d{4})([A-Z0-9-]*)$/);
+  if (!m) {
+    out.innerHTML = '“' + raw + '” does not look like a 4-digit bearing number. This decoder covers 4-digit deep groove ball bearing numbers (6000 / 6200 / 6300 series). Anything else: <span class="unverified">' + UNVERIFIED + '</span> — send the number as printed on the old bearing.';
+    return;
+  }
+  var num = m[1], suffix = m[2].replace(/-/g,'');
+  var typeDigit = num[0], seriesDigit = num[1], boreCode = num.slice(2);
+  var typeText = typeDigit === '6' ? 'Deep groove ball bearing' : UNVERIFIED + ' (type digit ' + typeDigit + ' not verified on this site)';
+  var seriesKey = typeDigit === '6' ? ('6' + seriesDigit + '00') : null;
+  var seriesText;
+  if (seriesDigit === '0') seriesText = 'Extra light series (6000)';
+  else if (seriesDigit === '2') seriesText = 'Light series (6200)';
+  else if (seriesDigit === '3') seriesText = 'Medium series (6300)';
+  else seriesText = UNVERIFIED + ' (series digit ' + seriesDigit + ' not verified on this site)';
+  var bore = boreFromCode(boreCode);
+  var boreText = bore === null ? UNVERIFIED : bore;
+  var dims = null;
+  if (seriesKey && SERIES[seriesKey]) {
+    SERIES[seriesKey].forEach(function(r){ if (String(r[0]) === num) dims = r; });
+  }
+  var dimsText = dims ? (dims[1] + ' × ' + dims[2] + ' × ' + dims[3] + ' mm (bore × OD × width)') : '<span class="unverified">' + UNVERIFIED + '</span> — this model is not in the verified 6000 / 6200 / 6300 tables on this site';
+  var suffixText = 'Open type (no suffix)';
+  if (suffix) {
+    var rest = suffix, parts = [], known = ['2RS','ZZ','RS','C2','C3','C4','CN','Z'];
+    var matched = true;
+    while (rest.length > 0 && matched) {
+      matched = false;
+      for (var i = 0; i < known.length; i++) {
+        if (rest.indexOf(known[i]) === 0) { parts.push(known[i] + ' — ' + SUFFIX_MEANING[known[i]]); rest = rest.slice(known[i].length); matched = true; break; }
+      }
+    }
+    suffixText = parts.length ? parts.join('<br/>') : '';
+    if (rest.length > 0) suffixText += (suffixText ? '<br/>' : '') + rest + ' — <span class="unverified">' + UNVERIFIED + '</span> (suffix meanings differ from one maker to another)';
+    if (!suffixText) suffixText = suffix + ' — <span class="unverified">' + UNVERIFIED + '</span>';
+  }
+  out.innerHTML = '<strong>' + num + (suffix ? '-' + suffix : '') + '</strong><br/>' +
+    'Type: <span class="seg">' + typeDigit + '</span> ' + typeText + '<br/>' +
+    'Series: <span class="seg">' + seriesDigit + '</span> ' + seriesText + '<br/>' +
+    'Bore code: <span class="seg">' + boreCode + '</span> bore ' + boreText + '<br/>' +
+    'Dimensions: ' + dimsText + '<br/>' +
+    'Suffix: ' + suffixText + '<br/>' +
+    'Confirm the full designation with the supplier before ordering.';
+});
+</script>
+</body>
+</html>
