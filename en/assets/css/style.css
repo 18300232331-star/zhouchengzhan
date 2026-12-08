@@ -194,9 +194,9 @@ img { max-width: 100%; height: auto; }
 .hero-text { flex: 1; min-width: 0; }
 .hero-text h1 { text-align: left; }
 .hero-text p { text-align: left; }
-.hero-img { flex: 0 0 420px; display: flex; justify-content: center; align-items: center; }
+.hero-img { flex: 0 0 360px; display: flex; justify-content: center; align-items: center; }
 .hero-img img { filter: drop-shadow(0 16px 32px rgba(0,0,0,.35)); }
-.hero-content h1 { font-size: 52px; font-weight: 700; margin-bottom: 20px; }
+.hero-content h1 { font-size: 44px; font-weight: 700; margin-bottom: 20px; }
 .hero-content p { font-size: 20px; margin-bottom: 30px; opacity: 0.9; }
 .hero-btn {
     display: inline-block;
