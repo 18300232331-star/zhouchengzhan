@@ -11,14 +11,16 @@
     min: 'Min', max: 'Max', inqH: 'Inquiry', viewTip: 'View product', nores: 'No matching models found. Please contact us for the full catalogue.',
     contact: CONTACT, inqTip: 'Inquiry',
     unit: 'mm', count: 'model(s)', countPrefix: 'Found',
-    prev: 'Prev', next: 'Next', pageOf: 'Page', seriesUnit: 'series'
+    prev: 'Prev', next: 'Next', pageOf: 'Page', seriesUnit: 'series',
+    rowLabel: 'Models in this table', blockLabel: 'Series'
   } : {
     model: '轴承型号', phModel: '请输入型号，如 22205', search: '搜索',
     range: '范围尺寸', bore: '内径 d', od: '外径 D', wid: '宽度 B',
     min: '最小', max: '最大', inqH: '询价', viewTip: '查看产品', nores: '没有找到匹配的型号，请联系客服获取完整产品样本。',
     contact: CONTACT, inqTip: '询价',
     unit: 'mm', count: '个型号', countPrefix: '共找到',
-    prev: '上一页', next: '下一页', pageOf: '第', seriesUnit: '个系列'
+    prev: '上一页', next: '下一页', pageOf: '第', seriesUnit: '个系列',
+    rowLabel: '本表型号', blockLabel: '系列'
   };
 
   function col(fields, title) {
@@ -53,7 +55,14 @@
       '.q-dots{padding:0 2px;color:var(--text-light)}\n' +
       '.q-info{margin-left:6px;color:var(--text-light);font-size:13px}\n' +
       '.q-info b{color:var(--secondary-color)}\n' +
-      '@media (max-width:768px){.q-pg{min-width:30px;height:30px;padding:0 8px}.q-info{width:100%;margin-left:0}}';
+      /* 2026-12-08 两套翻页一眼分清：行翻页紧凑贴表、带分隔线与“本表型号”标签；块翻页为主翻页、更醒目、带“系列”标签 */
+      '.q-pager-label{font-weight:600;color:var(--text-dark);margin-right:2px;white-space:nowrap}\n' +
+      '.q-pager-row{gap:6px;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--border-color);font-size:12px}\n' +
+      '.q-pager-row .q-pg{min-width:26px;height:26px;padding:0 8px;font-size:12px;border-radius:5px}\n' +
+      '.q-pager-row .q-info{font-size:12px}\n' +
+      '.q-pager-block{gap:8px;margin:28px 0 6px;padding-top:16px;border-top:2px solid var(--primary-color)}\n' +
+      '.q-pager-block .q-pager-label{font-size:14px}\n' +
+      '@media (max-width:768px){.q-pg{min-width:30px;height:30px;padding:0 8px}.q-info{width:100%;margin-left:0}.q-pager-row .q-pg{min-width:26px;height:26px;padding:0 7px}}';
     var st = document.createElement('style');
     st.id = 'ht-result-pager-css';
     st.appendChild(document.createTextNode(css));
@@ -85,7 +94,8 @@
         if (e < rpages - 1) nums += '<span class="q-dots">…</span>';
         nums += rb(rpages);
       }
-      html += '<div class="q-pager">' +
+      html += '<div class="q-pager q-pager-row">' +
+        '<span class="q-pager-label">' + T.rowLabel + '：</span>' +
         '<button type="button" class="q-pg" data-b="' + idx + '" data-rp="' + (rp - 1) + '"' + (rp <= 1 ? ' disabled' : '') + '>' + T.prev + '</button>' +
         nums +
         '<button type="button" class="q-pg" data-b="' + idx + '" data-rp="' + (rp + 1) + '"' + (rp >= rpages ? ' disabled' : '') + '>' + T.next + '</button>' +
@@ -123,7 +133,8 @@
         if (e < RPAGES - 1) nums += '<span class="q-dots">…</span>';
         nums += b(RPAGES);
       }
-      pager = '<div class="q-pager">' +
+      pager = '<div class="q-pager q-pager-block">' +
+        '<span class="q-pager-label">' + T.blockLabel + '：</span>' +
         '<button type="button" class="q-pg" data-p="' + (RPAGE - 1) + '"' + (RPAGE <= 1 ? ' disabled' : '') + '>' + T.prev + '</button>' +
         nums +
         '<button type="button" class="q-pg" data-p="' + (RPAGE + 1) + '"' + (RPAGE >= RPAGES ? ' disabled' : '') + '>' + T.next + '</button>' +

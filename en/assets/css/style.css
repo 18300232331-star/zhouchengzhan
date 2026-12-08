@@ -163,7 +163,7 @@ img { max-width: 100%; height: auto; }
 ================================ */
 .hero-section {
     position: relative;
-    height: 600px;
+    min-height: 600px;
     background: linear-gradient(135deg, rgba(192,57,43,0.9) 0%, rgba(44,62,80,0.9) 100%);
    
     background-size: cover;
@@ -401,7 +401,8 @@ img { max-width: 100%; height: auto; }
 ================================ */
 .news-section { padding: 60px 0; }
 .news-section .products-layout { align-items: flex-start; }
-.news-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+.news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.news-section .news-grid { grid-template-columns: repeat(2, 1fr); }
 .news-card { background: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
 .news-image { height: 220px; overflow: hidden; position: relative; }
 .news-image img { width: 100%; height: 100%; object-fit: cover; }
@@ -778,18 +779,22 @@ img { max-width: 100%; height: auto; }
 .products-grid > :nth-child(3n+1):last-child { grid-column: 3 / span 2 !important; }
 /* 最后一行剩 2 张：首卡起于第 2 列，次卡顺延至第 4 列，左右各空 1 列 */
 .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: 2 / span 2 !important; }
-/* ---- 产品网格：侧栏内区域（products 总页）= 2 列 ---- */
-.products-main .products-grid { grid-template-columns: repeat(4, 1fr) !important; }
-/* 抵消上面 3 列居中规则对侧栏网格的误伤（侧栏行首卡位置不同） */
-.products-main .products-grid > :nth-child(3n+1):last-child,
-.products-main .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: span 2 !important; }
-/* 侧栏网格最后一行剩 1 张：居中（第 2–3 列） */
-.products-main .products-grid > :nth-child(2n+1):last-child { grid-column: 2 / span 2 !important; }
-/* ---- 新闻网格 = 2 列 ---- */
-.news-grid { grid-template-columns: repeat(4, 1fr) !important; }
-.news-grid > * { grid-column: span 2 !important; }
-/* 新闻最后一行剩 1 张：居中（第 2–3 列） */
-.news-grid > :nth-child(2n+1):last-child { grid-column: 2 / span 2 !important; }
+/* ---- 产品总页网格 = 3 列 × 3 行（每页 9 个，2026-12-08） ---- */
+.products-main .products-grid { grid-template-columns: repeat(6, 1fr) !important; gap: 20px !important; }
+.products-main .products-grid > * { grid-column: span 2 !important; }
+/* 最后一行剩 1 张居中（第 3–4 列）；剩 2 张起于第 2 列 */
+.products-main .products-grid > :nth-child(3n+1):last-child { grid-column: 3 / span 2 !important; }
+.products-main .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: 2 / span 2 !important; }
+/* ---- 产品总页卡片收紧（2026-12-08）：9 张一页基本一屏 ---- */
+.products-main .product-image { height: 170px; }
+.products-main .product-info { padding: 16px 18px; }
+.products-main .product-info h3 { font-size: 17px; }
+.products-main .product-info p { -webkit-line-clamp: 2; margin-bottom: 10px; }
+/* ---- 新闻网格 = 3 列（2026-12-08：2 列改 3 列；手机端 1 列由上方 media query 控制） ---- */
+@media (min-width: 993px) {
+/* 新闻最后一行剩 1 张：居中（第 2 列） */
+.news-grid > :nth-child(3n+1):last-child { grid-column: 2; }
+}
 /* ---- 优势网格 = 4 列 ---- */
 .features-grid { grid-template-columns: repeat(8, 1fr) !important; }
 .features-grid > * { grid-column: span 2 !important; }
@@ -813,6 +818,10 @@ img { max-width: 100%; height: auto; }
     .products-grid > :nth-child(3n+1):last-child,
     .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: span 2 !important; }
     .products-grid > :nth-child(2n+1):last-child { grid-column: 2 / span 2 !important; }
+    .products-main .products-grid { grid-template-columns: repeat(4, 1fr) !important; }
+    .products-main .products-grid > :nth-child(3n+1):last-child,
+    .products-main .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: span 2 !important; }
+    .products-main .products-grid > :nth-child(2n+1):last-child { grid-column: 2 / span 2 !important; }
     .features-grid { grid-template-columns: repeat(4, 1fr) !important; }
     .features-grid > :nth-child(4n+1):last-child,
     .features-grid > :nth-child(4n+1):nth-last-child(2),
@@ -848,6 +857,7 @@ img { max-width: 100%; height: auto; }
     .products-main .products-grid > :nth-child(3n+1):last-child,
     .products-main .products-grid > :nth-child(3n+1):nth-last-child(2) { grid-column: auto !important; }
     .products-main .products-grid { grid-template-columns: 1fr !important; }
+    .products-main .products-grid > * { grid-column: auto !important; }
     .features-grid { grid-template-columns: 1fr !important; }
     .features-grid > * { grid-column: auto !important; }
     .features-grid > :nth-child(4n+1):last-child,
