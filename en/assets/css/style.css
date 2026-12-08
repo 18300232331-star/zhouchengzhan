@@ -360,8 +360,8 @@ img { max-width: 100%; height: auto; }
    èç³»é¡µ
 ================================ */
 .contact-page-section { padding: 60px 0; }
-.contact-page-layout { display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; }
-.contact-items { display: flex; flex-direction: column; gap: 25px; }
+.contact-page-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.contact-items { display: flex; flex-direction: column; gap: 25px; justify-content: space-between; height: 100%; }
 .contact-item { display: flex; gap: 20px; }
 .contact-icon { width: 50px; height: 50px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 18px; flex-shrink: 0; }
 .contact-form { background: var(--bg-light); padding: 30px; border-radius: 10px; }

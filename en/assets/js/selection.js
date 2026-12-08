@@ -37,6 +37,7 @@
   /* ---- 结果分页：每个系列一个表格块，按页渲染，避免一次铺满整页 ---- */
   var BLOCKS = [], TOTAL = 0, RPAGE = 1, RPAGES = 1;
   var RPER_DESK = 3, RPER_SM = 1;          /* 每页显示的系列数：桌面 3、手机 1 */
+  var RPER_ROW = 10;                        /* 每个系列表格每页显示的行数：10 条/页，超 10 条才显示行翻页 */
 
   function rper() { return (window.innerWidth <= 768) ? RPER_SM : RPER_DESK; }
 
@@ -57,6 +58,41 @@
     st.id = 'ht-result-pager-css';
     st.appendChild(document.createTextNode(css));
     (document.head || document.documentElement).appendChild(st);
+  }
+
+  /* 渲染单个系列块：表内行分页（10 条/页），超 10 行才显示行翻页控件 */
+  function blockHtml(b, idx) {
+    var total = b.rows.length;
+    var rpages = Math.ceil(total / RPER_ROW) || 1;
+    var rp = b.rpage || 1;
+    if (rp > rpages) rp = rpages;
+    if (rp < 1) rp = 1;
+    b.rpage = rp;
+    var from = (rp - 1) * RPER_ROW, to = Math.min(from + RPER_ROW, total);
+    var html = b.open + b.rows.slice(from, to).join('') + b.close;
+    if (rpages > 1) {
+      var nums = '';
+      function rb(n) {
+        return '<button type="button" class="q-pg' + (n === rp ? ' active' : '') + '" data-b="' + idx + '" data-rp="' + n + '">' + n + '</button>';
+      }
+      if (rpages <= 7) {
+        for (var i = 1; i <= rpages; i++) nums += rb(i);
+      } else {
+        var s = Math.max(2, rp - 2), e = Math.min(rpages - 1, rp + 2);
+        nums += rb(1);
+        if (s > 2) nums += '<span class="q-dots">…</span>';
+        for (var j = s; j <= e; j++) nums += rb(j);
+        if (e < rpages - 1) nums += '<span class="q-dots">…</span>';
+        nums += rb(rpages);
+      }
+      html += '<div class="q-pager">' +
+        '<button type="button" class="q-pg" data-b="' + idx + '" data-rp="' + (rp - 1) + '"' + (rp <= 1 ? ' disabled' : '') + '>' + T.prev + '</button>' +
+        nums +
+        '<button type="button" class="q-pg" data-b="' + idx + '" data-rp="' + (rp + 1) + '"' + (rp >= rpages ? ' disabled' : '') + '>' + T.next + '</button>' +
+        '<span class="q-info">' + T.pageOf + ' <b>' + rp + '</b>/' + rpages + ' · ' + total + ' ' + T.count + '</span>' +
+        '</div>';
+    }
+    return html + '</div>';
   }
 
   /* 渲染当前页结果 */
@@ -94,7 +130,9 @@
         '<span class="q-info">' + T.pageOf + ' <b>' + RPAGE + '</b>/' + RPAGES + ' · ' + BLOCKS.length + ' ' + T.seriesUnit + '</span>' +
         '</div>';
     }
-    document.getElementById('queryResult').innerHTML = counter + BLOCKS.slice(from, to).join('') + pager;
+    var blocksHtml = '';
+    for (var k = from; k < to; k++) blocksHtml += blockHtml(BLOCKS[k], k);
+    document.getElementById('queryResult').innerHTML = counter + blocksHtml + pager;
   }
 
   function render() {
@@ -169,7 +207,7 @@
         else { th1 += '<th rowspan="2">' + (cols[i].g || cols[i].t) + '</th>'; }
         i = j + 1;
       }
-      var body = rows.map(function (r) {
+      var rowHtmls = rows.map(function (r) {
         /* 询盘链接只带真正的型号：首列属于型号组且值非空、非占位符时才拼 ?model；否则直接链联系页，绝不拿尺寸数字当型号 */
         var firstVal = (cols.length && r[cols[0].k] !== undefined && r[cols[0].k] !== null) ? String(r[cols[0].k]).trim() : '';
         var inqHref = (cols.length && modelCols[cols[0].k] && firstVal !== '' && firstVal !== '-' && firstVal !== '—') ? T.contact + '?model=' + encodeURIComponent(firstVal) : T.contact;
@@ -182,14 +220,19 @@
           tds += '<td>' + v + '</td>';
         });
         return '<tr>' + tds + '</tr>';
-      }).join('');
+      });
 
-      BLOCKS.push('<div class="query-block">' +
-        '<div class="query-block-title"><i class="fas fa-table-cells"></i> ' + p.name +
-        (EN ? '' : ' <span style="color:var(--text-light);font-weight:400;font-size:13px">（' + rows.length + ' 个匹配型号）</span>') + '</div>' +
-        '<div class="spec-scroll" style="overflow-x:auto;border:1px solid var(--border-color);border-radius:8px">' +
-        '<table class="specs-table" style="min-width:820px;margin:0;border:0"><thead><tr>' + th1 + '</tr>' +
-        (th2 ? '<tr>' + th2 + '</tr>' : '') + '</thead><tbody>' + body + '</tbody></table></div></div>');
+      BLOCKS.push({
+        open: '<div class="query-block">' +
+          '<div class="query-block-title"><i class="fas fa-table-cells"></i> ' + p.name +
+          (EN ? '' : ' <span style="color:var(--text-light);font-weight:400;font-size:13px">（' + rows.length + ' 个匹配型号）</span>') + '</div>' +
+          '<div class="spec-scroll" style="overflow-x:auto;border:1px solid var(--border-color);border-radius:8px">' +
+          '<table class="specs-table" style="min-width:820px;margin:0;border:0"><thead><tr>' + th1 + '</tr>' +
+          (th2 ? '<tr>' + th2 + '</tr>' : '') + '</thead><tbody>',
+        rows: rowHtmls,
+        close: '</tbody></table></div>',
+        rpage: 1
+      });
     });
 
     RPAGE = 1;
@@ -212,6 +255,16 @@
       res.addEventListener('click', function (e) {
         var b = e.target.closest ? e.target.closest('.q-pg') : null;
         if (!b) return;
+        var bi = b.getAttribute('data-b');
+        if (bi !== null && bi !== '') {
+          /* 表内行翻页：只重绘该系列块的行，不滚动 */
+          var rp = parseInt(b.getAttribute('data-rp'), 10);
+          var idx = parseInt(bi, 10);
+          if (!rp || !BLOCKS[idx] || rp === BLOCKS[idx].rpage) return;
+          BLOCKS[idx].rpage = rp;
+          paint();
+          return;
+        }
         var v = parseInt(b.getAttribute('data-p'), 10);
         if (!v || v === RPAGE) return;
         RPAGE = v; paint();
