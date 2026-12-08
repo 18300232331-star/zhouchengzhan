@@ -715,6 +715,21 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
                 <button type="button" data-goto="cat-new-types">ดูทั้งหมด ประเภทแบริ่งอื่น ๆ <i class="fas fa-arrow-right"></i></button>
             </div>
         </div>
+            <style>
+            .prod-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:30px 0 10px}
+            .prod-pager .pager-btn{border:1px solid #d5dde6;background:#fff;color:#15529e;border-radius:20px;padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2}
+            .prod-pager .pager-btn:hover{border-color:#15529e}
+            .prod-pager .pager-btn.active{background:#15529e;border-color:#15529e;color:#fff}
+            .prod-pager .pager-btn:disabled{opacity:.45;cursor:default}
+            .prod-pager .pager-btn:disabled:hover{border-color:#d5dde6}
+            </style>
+            <nav class="prod-pager" aria-label="Product pages">
+            <button type="button" class="pager-btn pager-prev" disabled>ก่อนหน้า</button>
+            <button type="button" class="pager-btn pager-num active" data-page="1">1</button>
+            <button type="button" class="pager-btn pager-num" data-page="2">2</button>
+            <button type="button" class="pager-btn pager-num" data-page="3">3</button>
+            <button type="button" class="pager-btn pager-next">ถัดไป</button>
+            </nav>
             </div>
         </div>
     </div>
@@ -924,5 +939,57 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 })();
 </script>
 <script src="../en/assets/js/search.js?v=20261203" defer></script>
+<script>
+/* Products pagination: 10 per page in "All" view; full category shown when filtered. (2026-12-08) */
+(function(){
+  var PER_PAGE=10, page=1;
+  function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
+  ready(function(){
+    var main=document.querySelector('.products-main');
+    var pager=document.querySelector('.prod-pager');
+    if(!main||!pager) return;
+    var blocks=Array.prototype.slice.call(main.querySelectorAll('.cat-block'));
+    var cards=[];
+    blocks.forEach(function(b){ var cs=b.querySelectorAll('.product-card'); for(var i=0;i<cs.length;i++) cards.push(cs[i]); });
+    var totalPages=Math.max(1,Math.ceil(cards.length/PER_PAGE));
+    var prevBtn=pager.querySelector('.pager-prev');
+    var nextBtn=pager.querySelector('.pager-next');
+    var numBtns=Array.prototype.slice.call(pager.querySelectorAll('.pager-num'));
+    function activeFilter(){ var t=document.querySelector('.filter-tab.active'); return t?t.getAttribute('data-cat'):'all'; }
+    function render(){
+      var filter=activeFilter();
+      if(filter==='all'){
+        var start=(page-1)*PER_PAGE, end=start+PER_PAGE;
+        cards.forEach(function(c,i){ c.style.display=(i>=start&&i<end)?'':'none'; });
+        blocks.forEach(function(b){
+          var vis=false, cs=b.querySelectorAll('.product-card');
+          for(var i=0;i<cs.length;i++){ if(cs[i].style.display!=='none'){vis=true;break;} }
+          b.hidden=!vis;
+        });
+        pager.style.display='';
+        numBtns.forEach(function(b){ b.classList.toggle('active', parseInt(b.getAttribute('data-page'),10)===page); });
+        prevBtn.disabled=page<=1;
+        nextBtn.disabled=page>=totalPages;
+      }else{
+        blocks.forEach(function(b){
+          var match=b.getAttribute('data-cat')===filter;
+          b.hidden=!match;
+          if(match){ var cs=b.querySelectorAll('.product-card'); for(var i=0;i<cs.length;i++) cs[i].style.display=''; }
+        });
+        pager.style.display='none';
+      }
+    }
+    function goTo(p){ page=Math.max(1,Math.min(totalPages,p)); render(); var el=document.getElementById('productList')||main; if(el) window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-120,behavior:'smooth'}); }
+    prevBtn.addEventListener('click',function(){ if(page>1) goTo(page-1); });
+    nextBtn.addEventListener('click',function(){ if(page<totalPages) goTo(page+1); });
+    numBtns.forEach(function(b){ b.addEventListener('click',function(){ goTo(parseInt(b.getAttribute('data-page'),10)); }); });
+    function refilter(){ page=1; render(); }
+    document.querySelectorAll('.filter-tab').forEach(function(t){ t.addEventListener('click',function(){ setTimeout(refilter,0); }); });
+    document.querySelectorAll('.category-list a[data-cat]').forEach(function(a){ a.addEventListener('click',function(){ setTimeout(refilter,0); }); });
+    document.querySelectorAll('[data-goto]').forEach(function(b){ b.addEventListener('click',function(){ setTimeout(refilter,0); }); });
+    render();
+  });
+})();
+</script>
 </body>
 </html>
