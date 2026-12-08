@@ -12,7 +12,12 @@
     contact: CONTACT, inqTip: 'Inquiry',
     unit: 'mm', count: 'model(s)', countPrefix: 'Found',
     prev: 'Prev', next: 'Next', pageOf: 'Page', seriesUnit: 'series',
-    rowLabel: 'Models in this table', blockLabel: 'Series'
+    rowLabel: 'Models in this table', blockLabel: 'Series',
+    secSearch: 'Search by Model or Dimensions', secResult: 'Search Results',
+    scrollHint: 'Scroll sideways to see all parameters →',
+    notePartial: 'Note: load rating, speed, weight and other parameters are available for only some models in this series — please inquire for the rest.',
+    noteDimsOnly: 'This series lists model and dimensions only. Please inquire for load rating, speed, weight and other parameters.',
+    noteMore: 'Parameters not listed in the table (load rating, speed, weight, etc.) are available on inquiry — please send us the model number.'
   } : {
     model: '轴承型号', phModel: '请输入型号，如 22205', search: '搜索',
     range: '范围尺寸', bore: '内径 d', od: '外径 D', wid: '宽度 B',
@@ -20,7 +25,12 @@
     contact: CONTACT, inqTip: '询价',
     unit: 'mm', count: '个型号', countPrefix: '共找到',
     prev: '上一页', next: '下一页', pageOf: '第', seriesUnit: '个系列',
-    rowLabel: '本表型号', blockLabel: '系列'
+    rowLabel: '本表型号', blockLabel: '系列',
+    secSearch: '按型号或尺寸查询', secResult: '查询结果',
+    scrollHint: '左右滑动查看全部参数 →',
+    notePartial: '注：本系列载荷 / 转速 / 重量等参数仅部分型号提供，未列出的请询盘确认。',
+    noteDimsOnly: '本系列仅提供型号与基本尺寸，额定载荷、转速、重量等参数请询盘确认。',
+    noteMore: '表中未列出的参数（载荷、转速、重量等）请发询盘确认，我们按实际型号提供完整样本数据。'
   };
 
   function col(fields, title) {
@@ -62,6 +72,20 @@
       '.q-pager-row .q-info{font-size:12px}\n' +
       '.q-pager-block{gap:8px;margin:28px 0 6px;padding-top:16px;border-top:2px solid var(--primary-color)}\n' +
       '.q-pager-block .q-pager-label{font-size:14px}\n' +
+      /* 2026-12-08 专业参数表：两级表头分层、型号列左对齐加粗、空值显示“—”、表下备注、分区标题 */
+      '.q-sec-title{font-size:17px;font-weight:700;color:var(--secondary-color);margin:0 0 14px;padding-left:10px;border-left:4px solid var(--primary-color)}\n' +
+      '.q-sec-title small{font-size:12px;font-weight:400;color:var(--text-light);margin-left:8px}\n' +
+      '.query-panel .q-sec-title{margin-bottom:16px}\n' +
+      '.specs-table thead tr:first-child th{background:var(--primary-color);color:#fff;font-size:13px}\n' +
+      '.specs-table thead tr:nth-child(2) th{background:#dce6f1;color:var(--secondary-color);font-size:12px;padding:7px 8px}\n' +
+      '.specs-table td.q-model{text-align:left;font-weight:600;white-space:nowrap}\n' +
+      '.specs-table td{padding:8px 9px}\n' +
+      '.q-na{color:#b6bec9}\n' +
+      '.q-note{font-size:12px;color:var(--text-light);margin:8px 2px 0;line-height:1.6}\n' +
+      '.q-note b{color:var(--secondary-color)}\n' +
+      '.q-scroll-hint{font-size:12px;color:var(--primary-color);margin:0 2px 6px;text-align:right}\n' +
+      '.q-result-note{font-size:13px;color:var(--text-light);background:#f2f6fb;border:1px solid var(--border-color);border-radius:8px;padding:12px 16px;margin:18px 0 4px;line-height:1.7}\n' +
+      '.q-result-note b{color:var(--secondary-color)}\n' +
       '@media (max-width:768px){.q-pg{min-width:30px;height:30px;padding:0 8px}.q-info{width:100%;margin-left:0}.q-pager-row .q-pg{min-width:26px;height:26px;padding:0 7px}}';
     var st = document.createElement('style');
     st.id = 'ht-result-pager-css';
@@ -79,6 +103,7 @@
     b.rpage = rp;
     var from = (rp - 1) * RPER_ROW, to = Math.min(from + RPER_ROW, total);
     var html = b.open + b.rows.slice(from, to).join('') + b.close;
+    if (b.note) html += '<p class="q-note">' + b.note + '</p>';
     if (rpages > 1) {
       var nums = '';
       function rb(n) {
@@ -113,6 +138,7 @@
     if (RPAGE < 1) RPAGE = 1;
     var from = (RPAGE - 1) * per, to = Math.min(from + per, BLOCKS.length);
 
+    var heading = TOTAL > 0 ? '<h2 class="q-sec-title">' + T.secResult + '</h2>' : '';
     var counter = '<p style="color:var(--text-light);font-size:14px;margin:0 0 14px">' +
       '<i class="fas fa-magnifying-glass" style="color:var(--primary-color)"></i> ' +
       (TOTAL > 0 ? T.countPrefix + ' <b style="color:var(--secondary-color)">' + TOTAL + '</b> ' + T.count : T.nores) + '</p>';
@@ -143,7 +169,8 @@
     }
     var blocksHtml = '';
     for (var k = from; k < to; k++) blocksHtml += blockHtml(BLOCKS[k], k);
-    document.getElementById('queryResult').innerHTML = counter + blocksHtml + pager;
+    var generalNote = TOTAL > 0 ? '<div class="q-result-note">' + T.noteMore + '</div>' : '';
+    document.getElementById('queryResult').innerHTML = heading + counter + blocksHtml + pager + generalNote;
   }
 
   function render() {
@@ -206,6 +233,30 @@
       p.fields.forEach(function (g2) {
         if (/型号|Model|轴承代号/i.test(g2.title || '')) g2.children.forEach(function (c) { modelCols[c.dataIndex] = true; });
       });
+      /* 参数完整度：把列分成“型号组 / 基本尺寸组 / 参数组（载荷、转速、重量、安装等）”，统计参数列的填充率。
+         注意：只有含 'd' 列的组才是基本尺寸组；“安装相关尺寸”“其它尺寸”等也含“尺寸”二字，但属于参数组，绝不能算尺寸组。 */
+      var paramKeys = {};
+      p.fields.forEach(function (g2) {
+        var gt = g2.title || '';
+        var isModel = /型号|Model|轴承代号/i.test(gt);
+        var hasD = false;
+        (g2.children || []).forEach(function (c) { if ((c.title || '').trim() === 'd') hasD = true; });
+        var isDim = !isModel && hasD;
+        if (isModel || isDim) return;
+        g2.children.forEach(function (c) { paramKeys[c.dataIndex] = true; });
+      });
+      var paramList = Object.keys(paramKeys);
+      var paramFill = 0, paramTotal = 0;
+      rows.forEach(function (r) {
+        paramList.forEach(function (k) {
+          paramTotal++;
+          var v = r[k];
+          if (v !== undefined && v !== null && String(v).trim() !== '' && String(v).trim() !== '-') paramFill++;
+        });
+      });
+      var note = '';
+      if (!paramList.length) note = T.noteDimsOnly;
+      else if (paramTotal > 0 && paramFill / paramTotal < 0.5) note = T.notePartial;
       var pUrl = p.url || '';
       var th1 = '<th rowspan="2" style="width:52px">' + T.inqH + '</th>';
       var th2 = '';
@@ -224,11 +275,17 @@
         var inqHref = (cols.length && modelCols[cols[0].k] && firstVal !== '' && firstVal !== '-' && firstVal !== '—') ? T.contact + '?model=' + encodeURIComponent(firstVal) : T.contact;
         var tds = '<td><a href="' + inqHref + '" title="' + T.inqTip + '"><i class="fas fa-envelope" style="font-size:16px"></i></a></td>';
         cols.forEach(function (c) {
-          var v = (r[c.k] !== undefined ? r[c.k] : '');
-          if (modelCols[c.k] && pUrl && v) {
-            v = '<a href="' + pUrl + '" title="' + T.viewTip + '" style="font-weight:600">' + v + '</a>';
+          var raw = r[c.k];
+          var v = (raw !== undefined && raw !== null) ? String(raw).trim() : '';
+          var cls = modelCols[c.k] ? ' class="q-model"' : '';
+          if (v === '' || v === '-' || v === '—') {
+            tds += '<td' + cls + '><span class="q-na">—</span></td>';
+          } else {
+            if (modelCols[c.k] && pUrl) {
+              v = '<a href="' + pUrl + '" title="' + T.viewTip + '" style="font-weight:600">' + v + '</a>';
+            }
+            tds += '<td' + cls + '>' + v + '</td>';
           }
-          tds += '<td>' + v + '</td>';
         });
         return '<tr>' + tds + '</tr>';
       });
@@ -237,12 +294,14 @@
         open: '<div class="query-block">' +
           '<div class="query-block-title"><i class="fas fa-table-cells"></i> ' + p.name +
           (EN ? '' : ' <span style="color:var(--text-light);font-weight:400;font-size:13px">（' + rows.length + ' 个匹配型号）</span>') + '</div>' +
+          (cols.length > 8 ? '<p class="q-scroll-hint">' + T.scrollHint + '</p>' : '') +
           '<div class="spec-scroll" style="overflow-x:auto;border:1px solid var(--border-color);border-radius:8px">' +
           '<table class="specs-table" style="min-width:820px;margin:0;border:0"><thead><tr>' + th1 + '</tr>' +
           (th2 ? '<tr>' + th2 + '</tr>' : '') + '</thead><tbody>',
         rows: rowHtmls,
         close: '</tbody></table></div>',
-        rpage: 1
+        rpage: 1,
+        note: note
       });
     });
 
@@ -312,12 +371,14 @@
     title: 'Pick from catalogue', filterPh: 'Search model or series', total: 'Total',
     all: 'All', prev: 'Prev', next: 'Next',
     info: 'models', perPage: 'per page', pageOf: 'Page',
-    none: 'No model matches. Try another keyword or another category.'
+    none: 'No model matches. Try another keyword or another category.',
+    secSearch: 'Search by Model or Dimensions'
   } : {
     title: '从型号库选择', filterPh: '搜索型号或系列名称', total: '共',
     all: '全部', prev: '上一页', next: '下一页',
     info: '个型号', perPage: '每页', pageOf: '第',
-    none: '没有匹配的型号，换个关键字或切换分类试试。'
+    none: '没有匹配的型号，换个关键字或切换分类试试。',
+    secSearch: '按型号或尺寸查询'
   };
 
   /* 分类：按系列名关键字归类，未命中的进「其他」 */
@@ -437,8 +498,8 @@
     var box = document.createElement('div');
     box.className = 'ht-picker';
     box.innerHTML =
+      '<h2 class="q-sec-title">' + TXT.title + '</h2>' +
       '<div class="query-row ht-picker-search">' +
-      '  <span class="query-label">' + TXT.title + '</span>' +
       '  <input id="htSelFilter" class="query-input" type="text" autocomplete="off" placeholder="' + TXT.filterPh + '">' +
       '</div>' +
       '<div class="ht-cat-row" id="htSelCats"></div>' +
@@ -456,6 +517,14 @@
     var firstRow = panel.querySelector('.query-row');
     if (firstRow) { panel.insertBefore(box, firstRow); }
     else { panel.appendChild(box); }
+    /* 搜索区分区标题：型号库在上、按型号/尺寸查询在下，层次分明 */
+    if (!panel.querySelector('.q-sec-search')) {
+      var sh = document.createElement('h2');
+      sh.className = 'q-sec-title q-sec-search';
+      sh.textContent = TXT.secSearch;
+      var fr = panel.querySelector('.query-row');
+      if (fr) panel.insertBefore(sh, fr); else panel.appendChild(sh);
+    }
 
     var elFilter = document.getElementById('htSelFilter');
     var elCats = document.getElementById('htSelCats');
