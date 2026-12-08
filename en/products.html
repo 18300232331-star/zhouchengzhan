@@ -6,7 +6,7 @@
 <title>Products - Xingtai Hengtuo Transmission Technology Co., Ltd.</title>
     <link rel="canonical" href="https://huosidun.com.cn/en/products">
 <meta name="description" content="Spherical, cylindrical, tapered, thrust, deep groove, angular contact, self-aligning and insert bearings, classes P0/P6/P5, custom designs welcome.">
-<link rel='stylesheet' href='assets/css/style.css?v=20261208b'>
+<link rel='stylesheet' href='assets/css/style.css?v=20261208c'>
 <link rel='stylesheet' href='assets/css/responsive.css'>
 <link rel='stylesheet' href='assets/css/blue-industrial.css'>
 <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css'>
@@ -942,7 +942,7 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
 </script>
 <script src="assets/js/search.js?v=20261203" defer></script>
 <script>
-/* Products pagination: 9 per page (3x3 grid) in "All" view; full category shown when filtered. (2026-12-08) */
+/* Products pagination: flat 3x3 grid (9/page) in "All" view; per-category blocks when filtered. (2026-12-08) */
 (function(){
   var PER_PAGE=9, page=1;
   function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded', fn); }
@@ -951,28 +951,38 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
     var pager=document.querySelector('.prod-pager');
     if(!main||!pager) return;
     var blocks=Array.prototype.slice.call(main.querySelectorAll('.cat-block'));
-    var cards=[];
-    blocks.forEach(function(b){ var cs=b.querySelectorAll('.product-card'); for(var i=0;i<cs.length;i++) cards.push(cs[i]); });
+    // flat grid for "All" view: one continuous 3-col grid, no category headings/descs
+    var flat=document.createElement('div');
+    flat.className='products-grid flat-grid';
+    pager.parentNode.insertBefore(flat, pager);
+    var cards=[], homes=[];
+    blocks.forEach(function(b){
+      var grid=b.querySelector('.products-grid');
+      var cs=b.querySelectorAll('.product-card');
+      for(var i=0;i<cs.length;i++){ cards.push(cs[i]); homes.push(grid); }
+    });
     var totalPages=Math.max(1,Math.ceil(cards.length/PER_PAGE));
     var prevBtn=pager.querySelector('.pager-prev');
     var nextBtn=pager.querySelector('.pager-next');
     var numBtns=Array.prototype.slice.call(pager.querySelectorAll('.pager-num'));
     function activeFilter(){ var t=document.querySelector('.filter-tab.active'); return t?t.getAttribute('data-cat'):'all'; }
+    function moveToFlat(){ for(var i=0;i<cards.length;i++) flat.appendChild(cards[i]); }
+    function moveHome(){ for(var i=0;i<cards.length;i++) homes[i].appendChild(cards[i]); }
     function render(){
       var filter=activeFilter();
       if(filter==='all'){
+        moveToFlat();
+        blocks.forEach(function(b){ b.hidden=true; });
+        flat.style.display='';
         var start=(page-1)*PER_PAGE, end=start+PER_PAGE;
         cards.forEach(function(c,i){ c.style.display=(i>=start&&i<end)?'':'none'; });
-        blocks.forEach(function(b){
-          var vis=false, cs=b.querySelectorAll('.product-card');
-          for(var i=0;i<cs.length;i++){ if(cs[i].style.display!=='none'){vis=true;break;} }
-          b.hidden=!vis;
-        });
         pager.style.display='';
         numBtns.forEach(function(b){ b.classList.toggle('active', parseInt(b.getAttribute('data-page'),10)===page); });
         prevBtn.disabled=page<=1;
         nextBtn.disabled=page>=totalPages;
       }else{
+        moveHome();
+        flat.style.display='none';
         blocks.forEach(function(b){
           var match=b.getAttribute('data-cat')===filter;
           b.hidden=!match;
