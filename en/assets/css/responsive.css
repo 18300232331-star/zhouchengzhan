@@ -88,7 +88,7 @@
     .main-nav .container { padding: 10px 15px; }
 
     /* Hero */
-    .hero-section { height: 420px; }
+    .hero-section { height: auto; min-height: 420px; }
     .hero-content { padding: 0 16px; }
     .hero-content h1 { font-size: 28px; }
     .hero-content p { font-size: 16px; }
@@ -168,7 +168,7 @@
 @media (max-width: 480px) {
     .products-grid { grid-template-columns: 1fr; }
     .certificates-grid { grid-template-columns: repeat(2, 1fr); }
-    .hero-section { height: 360px; }
+    .hero-section { height: auto; min-height: 360px; }
     .hero-content h1 { font-size: 24px; }
     .hero-content p { font-size: 14px; }
     .hero-btn { padding: 12px 28px; font-size: 14px; }
@@ -230,8 +230,8 @@ html, body { max-width: 100%; overflow-x: clip; }
 img { max-width: 100%; height: auto; }
 .main-nav .container, .container { max-width: min(1320px, 100%); }
 /* Fluid hero + titles: laptop/tablet/phone scale, desktop stays large */
-.hero-section { height: clamp(360px, 58vh, 600px); }
-.hero-content h1 { font-size: clamp(24px, 4.5vw, 52px); }
+.hero-section { min-height: clamp(360px, 58vh, 600px); height: auto; }
+.hero-content h1 { font-size: 36px; }
 .hero-content p { font-size: clamp(14px, 1.6vw, 18px); }
 .page-header h1 { font-size: clamp(22px, 3.5vw, 40px); }
 /* 12in tablet / small laptop (<=1366): 3-col products, tighter gaps */
@@ -248,7 +248,7 @@ img { max-width: 100%; height: auto; }
     .news-grid { grid-template-columns: repeat(2, 1fr); }
     .certificates-grid { grid-template-columns: repeat(2, 1fr); }
     .footer-content { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-    .hero-section { height: 420px; }
+    .hero-section { height: auto; min-height: 420px; }
     .product-image { height: auto; }
     .product-image img { width: 100%; height: auto; object-fit: cover; }
 }
@@ -259,12 +259,12 @@ img { max-width: 100%; height: auto; }
     .product-detail-layout { grid-template-columns: 1fr; }
     .contact-page-layout { grid-template-columns: 1fr; }
     .footer-content { grid-template-columns: 1fr; }
-    .hero-section { height: 380px; }
+    .hero-section { height: auto; min-height: 380px; }
 }
 /* Small phone (<=480): single column, full-width buttons, smaller floats */
 @media (max-width: 480px) {
     .products-grid, .news-grid, .certificates-grid { grid-template-columns: 1fr; }
-    .hero-section { height: 340px; }
+    .hero-section { height: auto; min-height: 340px; }
     .product-actions a, .hero-btn, .btn-large { width: 100%; box-sizing: border-box; text-align: center; }
     .float-btns { right: 10px; bottom: 80px; }
     .specs-table { min-width: 460px; font-size: 13px; }
