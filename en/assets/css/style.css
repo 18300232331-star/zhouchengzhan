@@ -957,3 +957,37 @@ img { max-width: 100%; height: auto; }
 /* Bearing only: search lives in a <li> inside ul.nav-menu; nav collapses at 768px. */
 .nav-menu li.search{list-style:none}
 @media (max-width:768px){.nav-menu li.search{padding:10px 20px}.nav-menu li.search .search-results{left:20px;right:20px;width:auto}}
+
+/* 首页型号查询框（借鉴 LYC 产品选型查询） */
+.ht-query { background: #0f2a4a; color: #fff; padding: 40px 0; }
+.ht-query-inner { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
+.ht-query h2 { color: #fff; font-size: 26px; margin: 0 0 8px; }
+.ht-query p { opacity: .85; margin: 0 0 18px; }
+.ht-query-form { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.ht-query-form input { flex: 1; min-width: 220px; padding: 13px 16px; border: none; border-radius: 6px; font-size: 16px; }
+.ht-query-form button { padding: 13px 28px; background: var(--primary-color); color: #fff; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+.ht-query-link { color: #9ec7ff; }
+@media (max-width: 640px) { .ht-query-form { flex-direction: column; align-items: stretch; } .ht-query-form button { width: 100%; } }
+
+/* 关于我们数字统计带（借鉴 HRB） */
+.ht-stats { background: #f6f9fd; padding: 44px 0; }
+.ht-stats-inner { max-width: 1140px; margin: 0 auto; padding: 0 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+.ht-stat-num { font-size: 42px; font-weight: 700; color: var(--primary-color); line-height: 1.1; }
+.ht-stat-label { font-size: 15px; color: #555; margin-top: 6px; }
+@media (max-width: 768px) { .ht-stats-inner { grid-template-columns: repeat(2, 1fr); } }
+
+/* 指南列表新布局（借鉴 HRB 大头条 + 日期块） */
+.cm-guides-feat { display: flex; gap: 24px; background: #fff; border: 1px solid #e5e8eb; border-radius: 10px; overflow: hidden; margin-bottom: 20px; }
+.cm-guides-feat img { width: 320px; height: 100%; min-height: 200px; object-fit: cover; flex: none; }
+.cm-guides-feat-body { padding: 22px 24px 22px 0; }
+.cm-guides-feat-body h3 { margin: 0 0 10px; font-size: 20px; }
+.cm-guides-feat-body h3 a { color: #2c3e50; }
+.cm-guides-feat-body p { color: #666; margin: 0 0 12px; line-height: 1.6; }
+.cm-guides-feat-date { color: #888; font-size: 13px; margin-bottom: 8px; }
+.cm-guides-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #e5e8eb; }
+.cm-guides-list li { display: flex; gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid #e5e8eb; }
+.cm-guides-date { flex: none; width: 64px; text-align: center; background: var(--primary-color); color: #fff; border-radius: 8px; padding: 8px 0; }
+.cm-guides-date b { display: block; font-size: 22px; line-height: 1.1; }
+.cm-guides-date span { display: block; font-size: 12px; opacity: .85; }
+.cm-guides-list a { color: var(--primary-color); font-size: 16px; }
+@media (max-width: 768px) { .cm-guides-feat { flex-direction: column; } .cm-guides-feat img { width: 100%; height: 180px; min-height: 0; } .cm-guides-feat-body { padding: 0 18px 18px; } }
