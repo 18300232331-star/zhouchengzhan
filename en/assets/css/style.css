@@ -169,7 +169,9 @@ img { max-width: 100%; height: auto; }
    
     background-size: cover;
     background-position: center;
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
     color: var(--white);
 }
