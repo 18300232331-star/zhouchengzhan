@@ -190,13 +190,13 @@ img { max-width: 100%; height: auto; }
 .hero-section.has-bg::before {
     display: none;
 }
-.hero-content { position: relative; z-index: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 0 20px; display: flex; align-items: flex-end; gap: 32px; text-align: left; }
+.hero-content { position: relative; z-index: 1; max-width: 1200px; width: 100%; flex-shrink: 0; margin: 0 auto; padding: 0 20px; display: flex; align-items: flex-end; gap: 32px; text-align: left; }
 .hero-text { flex: 1; min-width: 0; }
 .hero-text h1 { text-align: left; }
 .hero-text p { text-align: left; }
-.hero-pile { flex: 0 0 auto; width: 380px; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,.35); display: block; }
+.hero-pile { flex: 0 0 auto; width: 360px; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,.35); display: block; }
 
-.hero-content h1 { font-size: 36px; line-height: 1.35; margin-bottom: 24px; font-weight: 700; margin-bottom: 20px; }
+.hero-content h1 { font-size: 34px; line-height: 1.35; margin-bottom: 24px; font-weight: 700; margin-bottom: 20px; }
 .hero-kicker { font-size: 14px; font-weight: 600; letter-spacing: 2px; opacity: 0.7; margin-bottom: 18px; }
 .hero-sub { font-size: 18px; line-height: 1.6; margin-bottom: 30px; opacity: 0.9; }
 .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
