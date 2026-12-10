@@ -35,6 +35,9 @@
         var menuBtn = document.getElementById('mobileMenuBtn');
         var navMenu = document.getElementById('navMenu');
         if (menuBtn && navMenu) {
+            // 线上旧页面仍带内联 onclick，和下面监听双重切换会抵消，先摘掉，只留这一套
+            menuBtn.removeAttribute('onclick');
+            menuBtn.onclick = null;
             var isTouchDevice = false;
             function toggleMenu() {
                 menuBtn.classList.toggle('active');

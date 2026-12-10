@@ -302,3 +302,7 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 360px) {
     .main-nav .container .logo { font-size: 16px; }
 }
+
+/* 悬浮按钮避让（2026-12-10）：内容区右侧留出安全距离，悬浮按钮不再压住正文/卡片按钮 */
+@media (max-width:1600px){.container{padding-right:92px}}
+@media (max-width:768px){.container{padding-right:76px}}
