@@ -140,7 +140,7 @@
 
     var heading = TOTAL > 0 ? '<h2 class="q-sec-title">' + T.secResult + '</h2>' : '';
     var counter = '<p style="color:var(--text-light);font-size:14px;margin:0 0 14px">' +
-      '<i class="fas fa-magnifying-glass" style="color:var(--primary-color)"></i> ' +
+      '<svg class="fas fa-magnifying-glass" aria-hidden="true" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" style="color:var(--primary-color)"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg> ' +
       (TOTAL > 0 ? T.countPrefix + ' <b style="color:var(--secondary-color)">' + TOTAL + '</b> ' + T.count : T.nores) + '</p>';
 
     var pager = '';
@@ -273,7 +273,7 @@
         /* 询盘链接只带真正的型号：首列属于型号组且值非空、非占位符时才拼 ?model；否则直接链联系页，绝不拿尺寸数字当型号 */
         var firstVal = (cols.length && r[cols[0].k] !== undefined && r[cols[0].k] !== null) ? String(r[cols[0].k]).trim() : '';
         var inqHref = (cols.length && modelCols[cols[0].k] && firstVal !== '' && firstVal !== '-' && firstVal !== '—') ? T.contact + '?model=' + encodeURIComponent(firstVal) : T.contact;
-        var tds = '<td><a href="' + inqHref + '" title="' + T.inqTip + '"><i class="fas fa-envelope" style="font-size:16px"></i></a></td>';
+        var tds = '<td><a href="' + inqHref + '" title="' + T.inqTip + '"><svg class="fas fa-envelope" aria-hidden="true" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" style="font-size:16px"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg></a></td>';
         cols.forEach(function (c) {
           var raw = r[c.k];
           var v = (raw !== undefined && raw !== null) ? String(raw).trim() : '';
@@ -292,7 +292,7 @@
 
       BLOCKS.push({
         open: '<div class="query-block">' +
-          '<div class="query-block-title"><i class="fas fa-table-cells"></i> ' + p.name +
+          '<div class="query-block-title"><svg class="fas fa-table-cells" aria-hidden="true" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor"><path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm88 64v64H64V96h88zm56 0h88v64H208V96zm240 0v64H360V96h88zM64 224h88v64H64V224zm232 0v64H208V224h88zm64 0h88v64H360V224zM152 352v64H64V352h88zm56 0h88v64H208V352zm240 0v64H360V352h88z"/></svg> ' + p.name +
           (EN ? '' : ' <span style="color:var(--text-light);font-weight:400;font-size:13px">（' + rows.length + ' 个匹配型号）</span>') + '</div>' +
           (cols.length > 8 ? '<p class="q-scroll-hint">' + T.scrollHint + '</p>' : '') +
           '<div class="spec-scroll" style="overflow-x:auto;border:1px solid var(--border-color);border-radius:8px">' +
