@@ -279,3 +279,23 @@ try{
   }
 }catch(e){}
 })();
+
+/* GA4+GTM 20261213: GA4 direct gtag per site + shared GTM container GTM-PJFLJMVD.
+   Do NOT add a GA4 tag inside GTM later without removing this direct gtag (double count). */
+(function(){
+var M={"jishto.cn":"G-MZQE199Q4B","qizhonggj.cn":"G-9X6D6DL3JD","huosidun.com.cn":"G-8PDFRSVCY1","cmgloves.cn":"G-6KT3H3KWXL","cmvest.cn":"G-11VXDDM2K0"};
+var id=M[location.hostname.replace(/^www\./,"")];
+if(!id)return;
+var s=document.createElement("script");s.async=true;
+s.src="https://www.googletagmanager.com/gtag/js?id="+id;
+document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+window.gtag=gtag;
+gtag("js",new Date());
+gtag("config",id);
+if(!/qizhonggj\.cn|huosidun\.com\.cn/.test(location.hostname)){(function(w,d,sc,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});
+var f=d.getElementsByTagName(sc)[0],j=d.createElement(sc),dl=l!="dataLayer"?"&l="+l:"";
+j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;
+f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-PJFLJMVD");}
+})();
