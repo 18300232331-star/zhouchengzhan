@@ -344,3 +344,24 @@ var id=M[location.hostname.replace(/^www\./,"")]; if(!id)return;
 function load(){var s=document.createElement("script");s.async=true;s.src="https://tj.qizhonggj.cn/recorder-real.js";s.setAttribute("data-website-id",id);document.head.appendChild(s);}
 if("requestIdleCallback" in window){requestIdleCallback(load,{timeout:6000});}else{setTimeout(load,4000);}
 })();
+
+/* Process strip 20261214 (borrowed from lifasourcing.com: clear next steps) */
+(function(){
+var lang=(document.documentElement.lang||"en").slice(0,2);
+var T={
+en:["1. Send inquiry","2. Get quote","3. Approve sample","4. Production + QC","5. Ship & documents"],
+zh:["1. 发询盘","2. 报价","3. 确认样品","4. 生产+质检","5. 发货+单证"],
+ko:["1. 문의","2. 견적","3. 샘플 확인","4. 생산+검품","5. 선적+서류"],
+ja:["1. お問い合わせ","2. 見積もり","3. サンプル確認","4. 生産+検品","5. 出荷+書類"]};
+var steps=T[lang]||T.en;
+function add(){
+ if(document.getElementById("process-strip"))return;
+ var d=document.createElement("div"); d.id="process-strip";
+ d.style.cssText="background:#eef2f6;color:#0f2a4a;text-align:center;padding:12px 56px 12px 16px;font-size:14px;font-weight:600";
+ d.textContent=steps.join("  →  ");
+ var t=document.getElementById("trust-strip");
+ if(t&&t.parentNode){t.parentNode.insertBefore(d,t);}
+ else{var f=document.querySelector("footer"); if(f&&f.parentNode)f.parentNode.insertBefore(d,f); else document.body.appendChild(d);}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();
+})();
