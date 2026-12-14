@@ -366,7 +366,7 @@ function add(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();
 })();
 
-/* Free FAQ assistant 20261214 (user approved): guided Q&A + WhatsApp handoff, no AI API */
+/* Free FAQ assistant v2 20261214 (user approved, polished design) */
 (function(){
 var host=location.hostname.replace(/^www\./,"");
 var lang=(document.documentElement.lang||"en").slice(0,2);
@@ -378,45 +378,70 @@ var MOQ={
 "cmvest.cn":{en:"Wholesale only. Minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 주문 US$500(샘플 제외).",ja:"卸売専用、最低注文US$500（サンプル除く）。"}
 };
 var T={
-en:{title:"Quick answers",open:"Ask us",q:["Minimum order?","Samples?","Custom logo / OEM?","Lead time?","How to get a quote?"],
+en:{name:"Anna · Sales Assistant",hello:"Hi! Looking for a quote? Tap a question below, or chat with me on WhatsApp.",open:"Ask Anna",q:["Minimum order?","Samples?","Custom logo / OEM?","Lead time?","How to get a quote?"],
 a:["MOQ","Samples are paid (sample fee + freight by buyer) and can be deducted from your bulk order. Send the model and quantity and we will confirm the sample cost.","Yes. Size, colour, logo and packaging can be customised. Send your logo and requirements and we will confirm what is possible and the cost.","Lead time depends on model and quantity. Send product + quantity + destination and we will confirm the schedule with the quote.","Send product + quantity + destination on WhatsApp and we will reply with a quote."],
-cta:"Chat on WhatsApp"},
-zh:{title:"快速答疑",open:"问一问",q:["起订量多少？","样品怎么订？","能定制logo吗？","交期多久？","怎么报价？"],
+cta:"Chat on WhatsApp",online:"Online · replies fast"},
+zh:{name:"Anna · 销售助理",hello:"您好！想询价吗？点下面的问题，或者直接 WhatsApp 找我。",open:"问 Anna",q:["起订量多少？","样品怎么订？","能定制logo吗？","交期多久？","怎么报价？"],
 a:["MOQ","样品收费（样品费+运费买家付），下大货可抵扣。发型号和数量，我们确认样品费用。","可以。尺寸、颜色、logo、包装都能定制，发logo和要求过来，我们确认能不能做和费用。","交期看型号和数量。发产品+数量+目的地，报价时一起确认排期。","WhatsApp发产品+数量+目的地，我们回复报价。"],
-cta:"WhatsApp聊聊"},
-ko:{title:"빠른 답변",open:"문의하기",q:["최소 주문 수량은?","샘플은 어떻게 주문하나요?","로고 맞춤 가능한가요?","납기는 얼마나 걸리나요?","견적은 어떻게 받나요?"],
+cta:"WhatsApp 聊聊",online:"在线 · 回复快"},
+ko:{name:"Anna · 영업 어시스턴트",hello:"안녕하세요! 견적이 필요하신가요? 아래 질문을 누르거나 카카오톡/WhatsApp으로 문의해 주세요.",open:"Anna에게 문의",q:["최소 주문 수량은?","샘플은 어떻게 주문하나요?","로고 맞춤 가능한가요?","납기는 얼마나 걸리나요?","견적은 어떻게 받나요?"],
 a:["MOQ","샘플은 유료입니다(샘플비+운송비 구매자 부담, 본주문 시 차감 가능). 모델과 수량을 보내주시면 샘플 비용을 확인해 드립니다.","가능합니다. 사이즈, 색상, 로고, 포장 맞춤 가능합니다. 로고와 요구사항을 보내주시면 가능 여부와 비용을 확인해 드립니다.","납기는 모델과 수량에 따라 다릅니다. 제품+수량+목적지를 보내주시면 견적과 함께 일정을 확인해 드립니다.","카카오톡/WhatsApp으로 제품+수량+목적지를 보내주시면 견적을 드립니다."],
-cta:"WhatsApp 상담"},
-ja:{title:"クイック回答",open:"質問する",q:["最低注文数は？","サンプルは？","ロゴカスタムは？","納期は？","見積もり方法は？"],
+cta:"WhatsApp 상담",online:"온라인 · 빠른 답변"},
+ja:{name:"Anna · 営業アシスタント",hello:"こんにちは！お見積もりですか？下の質問をタップするか、WhatsAppでどうぞ。",open:"Annaに質問",q:["最低注文数は？","サンプルは？","ロゴカスタムは？","納期は？","見積もり方法は？"],
 a:["MOQ","サンプルは有料です（サンプル代+送料は購入者負担、本注文で差し引き可）。型番と数量を送ると費用を確認します。","可能です。サイズ、色、ロゴ、包装のカスタムができます。ロゴと要望を送ると可否と費用を確認します。","納期は型番と数量によります。製品+数量+仕向地を送ると見積もりと一緒に確認します。","WhatsAppで製品+数量+仕向地を送ると見積もりを返します。"],
-cta:"WhatsAppで相談"}
+cta:"WhatsAppで相談",online:"オンライン · 返信早い"}
 };
 var t=T[lang]||T.en; var moq=(MOQ[host]||{})[lang]||(MOQ[host]||{}).en||"";
+var css="#faq-assistant{position:fixed;left:16px;bottom:16px;z-index:9998;font-family:inherit}"
++"#faq-btn{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;border:0;border-radius:999px;padding:9px 18px 9px 10px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(15,42,74,.38);transition:transform .18s ease,box-shadow .18s ease}"
++"#faq-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,42,74,.45)}"
++"#faq-ava{position:relative;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px}"
++"#faq-ava::after{content:'';position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:#25d366;border:2px solid #fff}"
++"#faq-panel{display:none;width:min(340px,88vw);background:#fff;color:#16283c;border-radius:20px;box-shadow:0 18px 48px rgba(10,30,55,.30);overflow:hidden;margin-bottom:12px;transform-origin:bottom left;animation:faqIn .28s cubic-bezier(.2,.9,.3,1.2)}"
++"@keyframes faqIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}"
++"#faq-head{background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}"
++"#faq-head .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;flex:none}"
++"#faq-head .nm{font-weight:800;font-size:15px}#faq-head .on{font-size:12px;opacity:.85;margin-top:2px}"
++"#faq-body{padding:16px 16px 6px;background:linear-gradient(180deg,#f6f9fc,#fff)}"
++"#faq-hello{background:#fff;border:1px solid #e3ebf3;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.55;box-shadow:0 2px 8px rgba(15,42,74,.06)}"
++".faq-q{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #d7e0ea;border-radius:999px;padding:9px 15px;margin:8px 0;font-size:13.5px;cursor:pointer;color:#123a66;font-weight:600;transition:all .15s ease}"
++".faq-q:hover{border-color:#f4a261;background:#fff8ef;transform:translateX(3px)}"
++"#faq-ans{display:none;background:#eef4fb;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.6;margin:10px 0 4px}"
++"#faq-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#2be07a,#1eb85c);color:#fff;font-weight:800;border-radius:999px;padding:13px;margin:12px 16px 16px;text-decoration:none;font-size:14.5px;box-shadow:0 8px 20px rgba(37,211,102,.35);transition:transform .15s ease}"
++"#faq-cta:hover{transform:translateY(-1px)}"
++"#faq-dot{position:absolute;top:-4px;right:-4px;width:20px;height:20px;border-radius:50%;background:#e63946;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;animation:faqPulse 1.6s infinite}"
++"@keyframes faqPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}";
 function build(){
  if(document.getElementById("faq-assistant"))return;
+ var st=document.createElement("style"); st.textContent=css; document.head.appendChild(st);
  var wrap=document.createElement("div"); wrap.id="faq-assistant";
- wrap.style.cssText="position:fixed;left:14px;bottom:14px;z-index:9998;font-family:inherit";
- var btn=document.createElement("button"); btn.textContent=t.open;
- btn.style.cssText="background:#0f2a4a;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)";
- var panel=document.createElement("div");
- panel.style.cssText="display:none;width:min(320px,86vw);background:#fff;color:#16283c;border:1px solid #d7e0ea;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:14px;margin-bottom:10px";
- var h=document.createElement("div"); h.textContent=t.title;
- h.style.cssText="font-weight:800;margin-bottom:10px;color:#0f2a4a";
- panel.appendChild(h);
- var ans=document.createElement("div");
- ans.style.cssText="display:none;background:#eef2f6;border-radius:10px;padding:10px;font-size:13.5px;line-height:1.55;margin-top:10px";
+ var panel=document.createElement("div"); panel.id="faq-panel";
+ panel.innerHTML='<div id="faq-head"><div class="ava">A</div><div><div class="nm"></div><div class="on"></div></div></div>'
+  +'<div id="faq-body"><div id="faq-hello"></div><div id="faq-qs"></div><div id="faq-ans"></div></div>'
+  +'<a id="faq-cta" href="https://wa.me/8618300232331" target="_blank" rel="noopener"></a>';
+ panel.querySelector(".nm").textContent=t.name;
+ panel.querySelector(".on").textContent="● "+t.online;
+ panel.querySelector("#faq-hello").textContent=t.hello;
+ panel.querySelector("#faq-cta").textContent=t.cta;
+ var qs=panel.querySelector("#faq-qs"), ans=panel.querySelector("#faq-ans");
  t.q.forEach(function(q,i){
-  var b=document.createElement("button"); b.textContent=q;
-  b.style.cssText="display:block;width:100%;text-align:left;background:#fff;border:1px solid #d7e0ea;border-radius:10px;padding:9px 11px;margin:6px 0;font-size:13.5px;cursor:pointer;color:#16283c";
-  b.onclick=function(){ans.style.display="block";ans.textContent=(i===0?moq:t.a[i]);};
-  panel.appendChild(b);
+  var b=document.createElement("button"); b.className="faq-q"; b.textContent=q;
+  b.onclick=function(){
+   ans.style.display="block"; ans.textContent="…";
+   var txt=(i===0?moq:t.a[i]);
+   setTimeout(function(){ans.textContent=txt;},450);
+  };
+  qs.appendChild(b);
  });
- panel.appendChild(ans);
- var cta=document.createElement("a");
- cta.href="https://wa.me/8618300232331"; cta.target="_blank"; cta.rel="noopener"; cta.textContent=t.cta;
- cta.style.cssText="display:block;text-align:center;background:#25d366;color:#fff;font-weight:700;border-radius:10px;padding:11px;margin-top:12px;text-decoration:none;font-size:14px";
- panel.appendChild(cta);
- btn.onclick=function(){panel.style.display=(panel.style.display==="none"?"block":"none");};
+ var btn=document.createElement("button"); btn.id="faq-btn";
+ btn.innerHTML='<span id="faq-ava">A</span><span></span><span id="faq-dot">1</span>';
+ btn.querySelector("span:nth-child(2)").textContent=t.open;
+ btn.style.position="relative";
+ btn.onclick=function(){
+  var open=panel.style.display!=="block";
+  panel.style.display=open?"block":"none";
+  var dot=document.getElementById("faq-dot"); if(dot)dot.remove();
+ };
  wrap.appendChild(panel); wrap.appendChild(btn);
  document.body.appendChild(wrap);
 }
