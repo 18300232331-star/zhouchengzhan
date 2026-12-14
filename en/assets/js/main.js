@@ -274,7 +274,7 @@ try{
       d.addEventListener("click",function(e){if(e.target===d)d.remove();});
       document.body.appendChild(d);
     }
-    setTimeout(showPop,35000);
+    setTimeout(showPop,60000);
     document.addEventListener("mouseleave",function(e){if(e.clientY<8)showPop();});
   }
 }catch(e){}
@@ -286,6 +286,7 @@ try{
 var M={"jishto.cn":"G-MZQE199Q4B","qizhonggj.cn":"G-9X6D6DL3JD","huosidun.com.cn":"G-8PDFRSVCY1","cmgloves.cn":"G-6KT3H3KWXL","cmvest.cn":"G-11VXDDM2K0"};
 var id=M[location.hostname.replace(/^www\./,"")];
 if(!id)return;
+function load(){
 var s=document.createElement("script");s.async=true;
 s.src="https://www.googletagmanager.com/gtag/js?id="+id;
 document.head.appendChild(s);
@@ -298,4 +299,48 @@ if(!/qizhonggj\.cn|huosidun\.com\.cn/.test(location.hostname)){(function(w,d,sc,
 var f=d.getElementsByTagName(sc)[0],j=d.createElement(sc),dl=l!="dataLayer"?"&l="+l:"";
 j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;
 f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-PJFLJMVD");}
+}
+if("requestIdleCallback" in window){requestIdleCallback(load,{timeout:4000});}else{setTimeout(load,2500);}
+})();
+
+/* Trust/quote strip 20261213 (peer-borrowed: MOQ numbers + 3-line WhatsApp quote prompt) */
+(function(){
+var host=location.hostname.replace(/^www\./,"");
+var lang=(document.documentElement.lang||"en").slice(0,2);
+var MOQ={
+"jishto.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs/colour",zh:"试单50双 · 批发300双起 · OEM每色500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 색상당 500켤레부터",ja:"試し注文50足 · 卸300足〜 · OEM 1色500足〜"},
+"qizhonggj.cn":{en:"Wholesale only · US$500 minimum order (samples exempt)",zh:"只做批发 · 订单满500美元起（样品除外）",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"},
+"huosidun.com.cn":{en:"MOQ 50 pcs per model · Max outer diameter 600 mm",zh:"每型号50件起订 · 最大外径600mm",ko:"모델당 최소 50개 · 최대 외경 600mm",ja:"1型番50個〜 · 最大外径600mm"},
+"cmgloves.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs",zh:"试单50双 · 批发300双起 · OEM 500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 500켤레부터",ja:"試し注文50双 · 卸300双〜 · OEM 500双〜"},
+"cmvest.cn":{en:"Wholesale only · US$500 minimum order (samples exempt)",zh:"只做批发 · 订单满500美元起（样品除外）",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"}
+};
+var ASK={
+en:"Send product + quantity + destination on WhatsApp for a fast quote",
+zh:"WhatsApp 发产品+数量+目的地，快速报价",
+ko:"카카오톡/WhatsApp으로 제품+수량+목적지를 보내주시면 빠르게 견적드립니다",
+ja:"WhatsAppで製品+数量+仕向地を送るとすぐ見積もり"
+};
+var m=MOQ[host]; if(!m)return;
+function add(){
+ if(document.getElementById("trust-strip"))return;
+ var d=document.createElement("div"); d.id="trust-strip";
+ d.style.cssText="background:#0f2a4a;color:#fff;text-align:center;padding:14px 56px 14px 16px;font-size:14.5px;line-height:1.6";
+ var a=document.createElement("a");
+ a.href="https://wa.me/8618300232331"; a.target="_blank"; a.rel="noopener";
+ a.style.cssText="color:#ffd166;font-weight:700;text-decoration:underline";
+ a.textContent=ASK[lang]||ASK.en;
+ d.textContent=(m[lang]||m.en)+" — ";
+ d.appendChild(a);
+ var f=document.querySelector("footer");
+ if(f&&f.parentNode){f.parentNode.insertBefore(d,f);}else{document.body.appendChild(d);}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();
+})();
+
+/* Heatmap recorder idle-load 20261214 (tag removed for speed) */
+(function(){
+var M={"jishto.cn":"67ada3ff-fa00-40d1-941c-f4e08e4457eb","qizhonggj.cn":"818e88b4-4994-4c42-be84-cbedc9a1e986","huosidun.com.cn":"c08b6caf-e113-43e9-a12d-0769407ab3f3","cmgloves.cn":"2f7dc912-326b-4f45-8591-62f598d7e0f8","cmvest.cn":"c61191a4-92a0-429c-a20c-407fb5ac8dac"};
+var id=M[location.hostname.replace(/^www\./,"")]; if(!id)return;
+function load(){var s=document.createElement("script");s.async=true;s.src="https://tj.qizhonggj.cn/recorder-real.js";s.setAttribute("data-website-id",id);document.head.appendChild(s);}
+if("requestIdleCallback" in window){requestIdleCallback(load,{timeout:6000});}else{setTimeout(load,4000);}
 })();
