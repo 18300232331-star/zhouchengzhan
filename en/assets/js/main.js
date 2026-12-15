@@ -366,35 +366,91 @@ function add(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();
 })();
 
-/* Free FAQ assistant v2 20261214 (user approved, polished design) */
+/* Free FAQ assistant v3 20261215: product knowledge + free-text keyword answers */
 (function(){
 var host=location.hostname.replace(/^www\./,"");
 var lang=(document.documentElement.lang||"en").slice(0,2);
-var MOQ={
-"jishto.cn":{en:"Trial order 50 pairs, wholesale 300+ pairs, OEM 500 pairs per colour.",zh:"试单50双，批发300双起，OEM每色500双起。",ko:"시험 주문 50켤레, 도매 300켤레부터, OEM 색상당 500켤레부터.",ja:"試し注文50足、卸300足〜、OEM 1色500足〜。"},
-"qizhonggj.cn":{en:"Wholesale only. Minimum order US$500 (samples exempt). Per-colour quantities confirmed by inquiry.",zh:"只做批发，订单满500美元起（样品除外），每色数量询盘确认。",ko:"도매 전용, 최소 주문 US$500(샘플 제외). 색상별 수량은 문의 시 확인.",ja:"卸売専用、最低注文US$500（サンプル除く）。色別数量はお問い合わせで確認。"},
-"huosidun.com.cn":{en:"MOQ 50 pcs per model. Maximum outer diameter 600 mm.",zh:"每型号50件起订，最大外径600mm。",ko:"모델당 최소 50개, 최대 외경 600mm.",ja:"1型番50個〜、最大外径600mm。"},
-"cmgloves.cn":{en:"Trial order 50 pairs, wholesale 300+ pairs, OEM 500 pairs.",zh:"试单50双，批发300双起，OEM 500双起。",ko:"시험 주문 50켤레, 도매 300켤레부터, OEM 500켤레부터.",ja:"試し注文50双、卸300双〜、OEM 500双〜。"},
-"cmvest.cn":{en:"Wholesale only. Minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 주문 US$500(샘플 제외).",ja:"卸売専用、最低注文US$500（サンプル除く）。"}
+var SITE={
+"jishto.cn":{prod:{en:"safety shoes (steel toe, puncture-resistant work shoes)",zh:"劳保鞋（钢头、防砸防刺穿）",ko:"안전화(스틸토, 방찌름)",ja:"安全靴（鋼先芯、踏み抜き防止）"},
+ moq:{en:"Trial 50 pairs, wholesale 300+ pairs, OEM 500 pairs per colour.",zh:"试单50双，批发300双起，OEM每色500双起。",ko:"시험 50켤레, 도매 300켤레부터, OEM 색상당 500켤레.",ja:"試し50足、卸300足〜、OEM 1色500足〜。"},
+ extra:{en:"Sizes EU 38-46. In-stock colours for small orders; custom colours from 500 pairs.",zh:"尺码 EU 38–46。小单选现货颜色，定做颜色500双起。",ko:"사이즈 EU 38-46. 소량은 재고 색상, 맞춤 색상은 500켤레부터.",ja:"サイズEU 38-46。小ロットは在庫色、カスタム色は500足〜。"}},
+"qizhonggj.cn":{prod:{en:"hotel towels, bath towels, face towels and textile sets",zh:"酒店毛巾、浴巾、面巾和纺织套装",ko:"호텔 타월, 바스 타월, 페이스 타월",ja:"ホテルタオル、バスタオル、フェイスタオル"},
+ moq:{en:"Wholesale only, minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 US$500(샘플 제외).",ja:"卸売専用、最低US$500（サンプル除く）。"},
+ extra:{en:"Size, GSM, colour, logo embroidery and packaging can be customised.",zh:"尺寸、克重、颜色、刺绣logo、包装都能定制。",ko:"사이즈, GSM, 색상, 자수 로고, 포장 맞춤 가능.",ja:"サイズ、GSM、色、刺繍ロゴ、包装カスタム可。"}},
+"huosidun.com.cn":{prod:{en:"ball bearings and roller bearings (outer diameter up to 600 mm)",zh:"球轴承和滚子轴承（外径最大600mm）",ko:"볼 베어링, 롤러 베어링(외경 최대 600mm)",ja:"ボールベアリング、ローラーベアリング（外径最大600mm）"},
+ moq:{en:"MOQ 50 pcs per model.",zh:"每型号50件起订。",ko:"모델당 최소 50개.",ja:"1型番50個〜。"},
+ extra:{en:"Send the bearing model number and quantity for an exact quote.",zh:"发轴承型号和数量，我们报准确价。",ko:"베어링 모델 번호와 수량을 보내주세요.",ja:"型番と数量を送ると正確に見積もりします。"}},
+"cmgloves.cn":{prod:{en:"string knit work gloves and disposable non-woven shoe covers / caps",zh:"线手套和无纺布一次性鞋套/帽子",ko:"면장갑, 일회용 부직포 신발커버/캡",ja:"軍手、不織布使い捨てシューズカバー/キャップ"},
+ moq:{en:"Trial 50 pairs, wholesale 300+ pairs, OEM 500 pairs.",zh:"试单50双，批发300双起，OEM 500双起。",ko:"시험 50켤레, 도매 300켤레부터, OEM 500켤레.",ja:"試し50双、卸300双〜、OEM 500双〜。"},
+ extra:{en:"Cotton, polyester-cotton and nylon options in different weights.",zh:"棉纱、涤棉、尼龙多种材质和克重可选。",ko:"면, 폴리면, 나일론 다양한 재질과 중량.",ja:"綿、ポリ綿、ナイロン各種素材と重量。"}},
+"cmvest.cn":{prod:{en:"rain boots, raincoats, disposable aprons and sleeve covers",zh:"雨靴、雨衣、一次性围裙和套袖",ko:"장화, 우비, 일회용 앞치마, 토시",ja:"長靴、レインコート、使い捨てエプロン、アームカバー"},
+ moq:{en:"Wholesale only, minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 US$500(샘플 제외).",ja:"卸売専用、最低US$500（サンプル除く）。"},
+ extra:{en:"PU and PVC options. Tell us the item and quantity for a quote.",zh:"PU和PVC材质可选。告诉我们品类和数量即可报价。",ko:"PU, PVC 재질 선택 가능. 품목과 수량을 알려주세요.",ja:"PU、PVC素材選択可。品目と数量をどうぞ。"}}
 };
+var s=SITE[host]||SITE["jishto.cn"];
+function L(o){return o[lang]||o.en;}
 var T={
-en:{name:"Anna · Sales Assistant",hello:"Hi! Looking for a quote? Tap a question below, or chat with me on WhatsApp.",open:"Ask Anna",q:["Minimum order?","Samples?","Custom logo / OEM?","Lead time?","How to get a quote?"],
-a:["MOQ","Samples are paid (sample fee + freight by buyer) and can be deducted from your bulk order. Send the model and quantity and we will confirm the sample cost.","Yes. Size, colour, logo and packaging can be customised. Send your logo and requirements and we will confirm what is possible and the cost.","Lead time depends on model and quantity. Send product + quantity + destination and we will confirm the schedule with the quote.","Send product + quantity + destination on WhatsApp and we will reply with a quote."],
-cta:"Chat on WhatsApp",online:"Online · replies fast"},
-zh:{name:"Anna · 销售助理",hello:"您好！想询价吗？点下面的问题，或者直接 WhatsApp 找我。",open:"问 Anna",q:["起订量多少？","样品怎么订？","能定制logo吗？","交期多久？","怎么报价？"],
-a:["MOQ","样品收费（样品费+运费买家付），下大货可抵扣。发型号和数量，我们确认样品费用。","可以。尺寸、颜色、logo、包装都能定制，发logo和要求过来，我们确认能不能做和费用。","交期看型号和数量。发产品+数量+目的地，报价时一起确认排期。","WhatsApp发产品+数量+目的地，我们回复报价。"],
-cta:"WhatsApp 聊聊",online:"在线 · 回复快"},
-ko:{name:"Anna · 영업 어시스턴트",hello:"안녕하세요! 견적이 필요하신가요? 아래 질문을 누르거나 카카오톡/WhatsApp으로 문의해 주세요.",open:"Anna에게 문의",q:["최소 주문 수량은?","샘플은 어떻게 주문하나요?","로고 맞춤 가능한가요?","납기는 얼마나 걸리나요?","견적은 어떻게 받나요?"],
-a:["MOQ","샘플은 유료입니다(샘플비+운송비 구매자 부담, 본주문 시 차감 가능). 모델과 수량을 보내주시면 샘플 비용을 확인해 드립니다.","가능합니다. 사이즈, 색상, 로고, 포장 맞춤 가능합니다. 로고와 요구사항을 보내주시면 가능 여부와 비용을 확인해 드립니다.","납기는 모델과 수량에 따라 다릅니다. 제품+수량+목적지를 보내주시면 견적과 함께 일정을 확인해 드립니다.","카카오톡/WhatsApp으로 제품+수량+목적지를 보내주시면 견적을 드립니다."],
-cta:"WhatsApp 상담",online:"온라인 · 빠른 답변"},
-ja:{name:"Anna · 営業アシスタント",hello:"こんにちは！お見積もりですか？下の質問をタップするか、WhatsAppでどうぞ。",open:"Annaに質問",q:["最低注文数は？","サンプルは？","ロゴカスタムは？","納期は？","見積もり方法は？"],
-a:["MOQ","サンプルは有料です（サンプル代+送料は購入者負担、本注文で差し引き可）。型番と数量を送ると費用を確認します。","可能です。サイズ、色、ロゴ、包装のカスタムができます。ロゴと要望を送ると可否と費用を確認します。","納期は型番と数量によります。製品+数量+仕向地を送ると見積もりと一緒に確認します。","WhatsAppで製品+数量+仕向地を送ると見積もりを返します。"],
-cta:"WhatsAppで相談",online:"オンライン · 返信早い"}
+en:{name:"Anna · Sales Assistant",hello:"Hi! We make "+L(s.prod)+". Ask me anything, or tap a question below.",open:"Ask Anna",
+ q:["Minimum order?","Samples?","Custom logo / OEM?","Lead time?","How to get a quote?"],
+ a:["MOQ","Samples are paid (sample fee + freight by buyer) and can be deducted from your bulk order. Send the model and quantity and we will confirm the sample cost.","Yes. Size, colour, logo and packaging can be customised. Send your logo and requirements and we will confirm what is possible and the cost.","Lead time depends on model and quantity. Send product + quantity + destination and we will confirm the schedule with the quote.","Send product + quantity + destination on WhatsApp and we will reply with a quote."],
+ cta:"Chat on WhatsApp",online:"Online · replies fast",ph:"Type your question…",send:"Send",
+ price:"Prices depend on model, quantity and destination. Send those three on WhatsApp and we will quote fast. "+L(s.moq),
+ ship:"We ship worldwide from Qingdao, China. Send your destination city/port and quantity and we will check freight options (EXW / FOB / CIF).",
+ pay:"Bank transfer (T/T) prepaid is standard. For large orders, 30% deposit + 70% before shipment can be discussed.",
+ cert:"We provide factory test reports with the goods. Tell us which standard your market needs and we will confirm what documents we can supply.",
+ size:L(s.extra), unknown:"Good question. For an accurate answer, send it on WhatsApp with the product and quantity — we reply fast."},
+zh:{name:"Anna · 销售助理",hello:"您好！我们做"+L(s.prod)+"。直接打字问我，或点下面的问题。",open:"问 Anna",
+ q:["起订量多少？","样品怎么订？","能定制logo吗？","交期多久？","怎么报价？"],
+ a:["MOQ","样品收费（样品费+运费买家付），下大货可抵扣。发型号和数量，我们确认样品费用。","可以。尺寸、颜色、logo、包装都能定制，发logo和要求过来，我们确认能不能做和费用。","交期看型号和数量。发产品+数量+目的地，报价时一起确认排期。","WhatsApp发产品+数量+目的地，我们回复报价。"],
+ cta:"WhatsApp 聊聊",online:"在线 · 回复快",ph:"输入你的问题…",send:"发送",
+ price:"价格看型号、数量和目的地。WhatsApp发这三样，我们快速报价。"+L(s.moq),
+ ship:"青岛发货，全球可达。发目的城市/港口和数量，我们查运费（EXW/FOB/CIF都能报）。",
+ pay:"银行转账预付为主。大单可谈30%定金+发货前付清70%。",
+ cert:"随货提供工厂检测报告。告诉我们你市场需要什么标准，我们确认能提供哪些文件。",
+ size:L(s.extra), unknown:"这个问题发WhatsApp问我们最准，带上产品和数量，回复很快。"},
+ko:{name:"Anna · 영업 어시스턴트",hello:"안녕하세요! "+L(s.prod)+" 전문입니다. 궁금한 점을 입력하거나 아래 질문을 눌러주세요.",open:"Anna에게 문의",
+ q:["최소 주문 수량은?","샘플은 어떻게 주문하나요?","로고 맞춤 가능한가요?","납기는 얼마나 걸리나요?","견적은 어떻게 받나요?"],
+ a:["MOQ","샘플은 유료입니다(샘플비+운송비 구매자 부담, 본주문 시 차감 가능). 모델과 수량을 보내주시면 샘플 비용을 확인해 드립니다.","가능합니다. 사이즈, 색상, 로고, 포장 맞춤 가능합니다. 로고와 요구사항을 보내주시면 가능 여부와 비용을 확인해 드립니다.","납기는 모델과 수량에 따라 다릅니다. 제품+수량+목적지를 보내주시면 견적과 함께 일정을 확인해 드립니다.","카카오톡/WhatsApp으로 제품+수량+목적지를 보내주시면 견적을 드립니다."],
+ cta:"WhatsApp 상담",online:"온라인 · 빠른 답변",ph:"질문을 입력하세요…",send:"보내기",
+ price:"가격은 모델, 수량, 목적지에 따라 다릅니다. 세 가지를 보내주시면 빠르게 견적 드립니다. "+L(s.moq),
+ ship:"중국 칭다오에서 전 세계 배송합니다. 목적지와 수량을 알려주시면 운임을 확인해 드립니다.",
+ pay:"은행 송금 선불이 기본입니다. 대량 주문은 계약금 30% + 선적 전 70% 협의 가능합니다.",
+ cert:"제품과 함께 공장 시험 보고서를 제공합니다. 필요한 기준을 알려주세요.",
+ size:L(s.extra), unknown:"정확한 답변을 위해 제품과 수량을 카카오톡/WhatsApp으로 보내주세요."},
+ja:{name:"Anna · 営業アシスタント",hello:"こんにちは！"+L(s.prod)+"の専門です。質問を入力するか、下をタップしてください。",open:"Annaに質問",
+ q:["最低注文数は？","サンプルは？","ロゴカスタムは？","納期は？","見積もり方法は？"],
+ a:["MOQ","サンプルは有料です（サンプル代+送料は購入者負担、本注文で差し引き可）。型番と数量を送ると費用を確認します。","可能です。サイズ、色、ロゴ、包装のカスタムができます。ロゴと要望を送ると可否と費用を確認します。","納期は型番と数量によります。製品+数量+仕向地を送ると見積もりと一緒に確認します。","WhatsAppで製品+数量+仕向地を送ると見積もりを返します。"],
+ cta:"WhatsAppで相談",online:"オンライン · 返信早い",ph:"質問を入力…",send:"送信",
+ price:"価格は型番、数量、仕向地によります。3点を送るとすぐ見積もりします。"+L(s.moq),
+ ship:"青島から世界中へ発送します。仕向地と数量を送ると運賃を確認します。",
+ pay:"銀行送金前払いが基本です。大口は手付30%+出荷前70%も相談可。",
+ cert:"工場試験報告書を同梱します。必要な規格を教えてください。",
+ size:L(s.extra), unknown:"正確な回答のため、製品と数量をWhatsAppで送ってください。"}
 };
-var t=T[lang]||T.en; var moq=(MOQ[host]||{})[lang]||(MOQ[host]||{}).en||"";
+var t=T[lang]||T.en;
+var RULES=[
+ [/price|cost|how much|quote|多少钱|价格|报价|가격|견적|価格|見積もり/i,"price"],
+ [/ship|freight|delivery|fob|cif|运费|发货|物流|배송|운임|送料|配送/i,"ship"],
+ [/pay|deposit|t\/t|付款|定金|支付|결제|계약금|支払い|手付/i,"pay"],
+ [/certif|test report|standard|认证|检测|证书|인증|시험|認証|規格/i,"cert"],
+ [/size|colour|color|gsm|weight|尺码|尺寸|颜色|克重|사이즈|색상|サイズ|色/i,"size"],
+ [/moq|minimum|起订|最小|최소|最低/i,"moq"],
+ [/sample|样品|샘플|サンプル/i,"sample"],
+ [/logo|oem|custom|定制|맞춤|カスタム/i,"custom"],
+ [/lead time|how long|交期|多久|납기|納期/i,"lead"]
+];
+function answer(text){
+ for(var i=0;i<RULES.length;i++){ if(RULES[i][0].test(text)){
+  var k=RULES[i][1];
+  if(k==="moq")return L(s.moq);
+  if(k==="sample")return t.a[1]; if(k==="custom")return t.a[2]; if(k==="lead")return t.a[3];
+  return t[k];
+ }}
+ return t.unknown;
+}
 var css="#faq-assistant{position:fixed;left:16px;bottom:16px;z-index:9998;font-family:inherit}"
-+"#faq-btn{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;border:0;border-radius:999px;padding:9px 18px 9px 10px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(15,42,74,.38);transition:transform .18s ease,box-shadow .18s ease}"
-+"#faq-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,42,74,.45)}"
++"#faq-btn{display:flex;align-items:center;gap:9px;background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;border:0;border-radius:999px;padding:9px 18px 9px 10px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(15,42,74,.38);transition:transform .18s ease}"
++"#faq-btn:hover{transform:translateY(-2px)}"
 +"#faq-ava{position:relative;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px}"
 +"#faq-ava::after{content:'';position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:#25d366;border:2px solid #fff}"
 +"#faq-panel{display:none;width:min(340px,88vw);background:#fff;color:#16283c;border-radius:20px;box-shadow:0 18px 48px rgba(10,30,55,.30);overflow:hidden;margin-bottom:12px;transform-origin:bottom left;animation:faqIn .28s cubic-bezier(.2,.9,.3,1.2)}"
@@ -402,13 +458,16 @@ var css="#faq-assistant{position:fixed;left:16px;bottom:16px;z-index:9998;font-f
 +"#faq-head{background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}"
 +"#faq-head .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;flex:none}"
 +"#faq-head .nm{font-weight:800;font-size:15px}#faq-head .on{font-size:12px;opacity:.85;margin-top:2px}"
-+"#faq-body{padding:16px 16px 6px;background:linear-gradient(180deg,#f6f9fc,#fff)}"
++"#faq-body{padding:16px 16px 6px;background:linear-gradient(180deg,#f6f9fc,#fff);max-height:46vh;overflow-y:auto}"
 +"#faq-hello{background:#fff;border:1px solid #e3ebf3;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.55;box-shadow:0 2px 8px rgba(15,42,74,.06)}"
 +".faq-q{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #d7e0ea;border-radius:999px;padding:9px 15px;margin:8px 0;font-size:13.5px;cursor:pointer;color:#123a66;font-weight:600;transition:all .15s ease}"
 +".faq-q:hover{border-color:#f4a261;background:#fff8ef;transform:translateX(3px)}"
 +"#faq-ans{display:none;background:#eef4fb;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.6;margin:10px 0 4px}"
-+"#faq-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#2be07a,#1eb85c);color:#fff;font-weight:800;border-radius:999px;padding:13px;margin:12px 16px 16px;text-decoration:none;font-size:14.5px;box-shadow:0 8px 20px rgba(37,211,102,.35);transition:transform .15s ease}"
-+"#faq-cta:hover{transform:translateY(-1px)}"
++"#faq-row{display:flex;gap:8px;margin:12px 16px 0}"
++"#faq-input{flex:1;border:1.5px solid #d7e0ea;border-radius:999px;padding:10px 14px;font-size:13.5px;outline:none;min-width:0}"
++"#faq-input:focus{border-color:#f4a261}"
++"#faq-send{background:#123a66;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:13.5px}"
++"#faq-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#2be07a,#1eb85c);color:#fff;font-weight:800;border-radius:999px;padding:13px;margin:12px 16px 16px;text-decoration:none;font-size:14.5px;box-shadow:0 8px 20px rgba(37,211,102,.35)}"
 +"#faq-dot{position:absolute;top:-4px;right:-4px;width:20px;height:20px;border-radius:50%;background:#e63946;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;animation:faqPulse 1.6s infinite}"
 +"@keyframes faqPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}";
 function build(){
@@ -418,21 +477,24 @@ function build(){
  var panel=document.createElement("div"); panel.id="faq-panel";
  panel.innerHTML='<div id="faq-head"><div class="ava">A</div><div><div class="nm"></div><div class="on"></div></div></div>'
   +'<div id="faq-body"><div id="faq-hello"></div><div id="faq-qs"></div><div id="faq-ans"></div></div>'
+  +'<div id="faq-row"><input id="faq-input" type="text"><button id="faq-send"></button></div>'
   +'<a id="faq-cta" href="https://wa.me/8618300232331" target="_blank" rel="noopener"></a>';
  panel.querySelector(".nm").textContent=t.name;
  panel.querySelector(".on").textContent="● "+t.online;
  panel.querySelector("#faq-hello").textContent=t.hello;
  panel.querySelector("#faq-cta").textContent=t.cta;
+ var input=panel.querySelector("#faq-input"); input.placeholder=t.ph;
+ var send=panel.querySelector("#faq-send"); send.textContent=t.send;
  var qs=panel.querySelector("#faq-qs"), ans=panel.querySelector("#faq-ans");
+ function show(txt){ans.style.display="block";ans.textContent="…";setTimeout(function(){ans.textContent=txt;},450);}
  t.q.forEach(function(q,i){
   var b=document.createElement("button"); b.className="faq-q"; b.textContent=q;
-  b.onclick=function(){
-   ans.style.display="block"; ans.textContent="…";
-   var txt=(i===0?moq:t.a[i]);
-   setTimeout(function(){ans.textContent=txt;},450);
-  };
+  b.onclick=function(){show(i===0?L(s.moq):t.a[i]);};
   qs.appendChild(b);
  });
+ function ask(){var v=input.value.trim(); if(!v)return; show(answer(v)); input.value="";}
+ send.onclick=ask;
+ input.addEventListener("keydown",function(e){if(e.key==="Enter")ask();});
  var btn=document.createElement("button"); btn.id="faq-btn";
  btn.innerHTML='<span id="faq-ava">A</span><span></span><span id="faq-dot">1</span>';
  btn.querySelector("span:nth-child(2)").textContent=t.open;
