@@ -428,6 +428,18 @@ ja:{name:"Anna · 営業アシスタント",hello:"こんにちは！"+L(s.prod)
  size:L(s.extra), unknown:"正確な回答のため、製品と数量をWhatsAppで送ってください。"}
 };
 var t=T[lang]||T.en;
+
+var TOPICS=[
+ [/wash|machine wash|机洗|水洗|세탁|洗濯/i,{en:"Do not machine wash safety shoes. Wipe with a damp cloth and air dry. Guide: /news/can-you-wash-safety-shoes",zh:"劳保鞋不要机洗，湿布擦净、阴干即可。",ko:"안전화는 세탁기 사용 금지, 젖은 천으로 닦아 그늘 건조.",ja:"安全靴は洗濯機不可、湿らせた布で拭いて陰干し。"}],
+ [/6212|6211|6205|6305/i,{en:"Yes, we supply 6212 and other deep groove ball bearings. Send quantity for a quote: /en/news-buy-6212-bearing-wholesale",zh:"6212 等深沟球轴承有货，发数量报价。",ko:"6212 등 베어링 공급 가능, 수량을 보내주세요.",ja:"6212など供給可、数量を送ってください。"}],
+ [/cut.resist|cut proof|防割|방절|耐切創/i,{en:"Our string knit gloves are NOT cut-resistant. They are for general handling, grip and comfort.",zh:"线手套不防割，用于一般搬运、抓握和舒适佩戴。",ko:"면장갑은 방절 기능이 없습니다. 일반 작업용입니다.",ja:"軍手は耐切創ではありません。一般作業用です。"}],
+ [/pu|pvc|material|材质|재질|素材/i,{en:"Rain gear in PU and PVC. PU is softer/lighter, PVC is tougher/cheaper. Tell us the item.",zh:"雨具 PU 和 PVC 都有，PU 更软更轻，PVC 更耐用便宜。",ko:"PU와 PVC 모두 가능. PU는 가볍고 부드럽고 PVC는 튼튼하고 저렴합니다.",ja:"PUとPVC両方あり。PUは軽く柔らかく、PVCは丈夫で安いです。"}],
+ [/how long.*last|lifespan|寿命|多久坏|수명|寿命/i,{en:"Raincoat life depends on material and use; PVC typically 2-4 seasons with care. Guide: /en/news/how-long-do-raincoats-last",zh:"雨衣寿命看材质和使用，PVC 一般 2–4 季。",ko:"우비 수명은 재질과 사용에 따라 다르며 PVC는 보통 2-4시즌.",ja:"レインコート寿命は素材と使用次第、PVCは通常2-4シーズン。"}],
+ [/mínimo|minimo|quantidade mínima|quantité|mindest|الحد الأدنى/i,{en:"MOQ: trial 50, wholesale 300+, OEM 500. Towels/rain: US$500 minimum order.",zh:"起订：试单50、批发300+、OEM 500；毛巾雨具订单满500美元。",ko:"MOQ: 시험 50, 도매 300+, OEM 500.",ja:"MOQ：試し50、卸300+、OEM 500。"}],
+ [/waterproof|防滑|防水|방수|防水/i,{en:"Tell us the model and use scene; we confirm waterproof/anti-slip specs before quoting.",zh:"发型号和使用场景，报价前确认防水防滑规格。",ko:"모델과 사용 장면을 알려주시면 사양을 확인합니다.",ja:"型番と使用場面を送ると仕様を確認します。"}],
+ [/catalog|catalogue|画册|目录|카탈로그|カタログ/i,{en:"Catalogue download is at the bottom of this page (PDF).",zh:"画册下载在本页底部（PDF）。",ko:"카탈로그는 페이지 하단에서 PDF 다운로드.",ja:"カタログはページ下部からPDFダウンロード。"}]
+];
+
 var RULES=[
  [/price|cost|how much|quote|多少钱|价格|报价|가격|견적|価格|見積もり/i,"price"],
  [/ship|freight|delivery|fob|cif|运费|发货|物流|배송|운임|送料|配送/i,"ship"],
@@ -440,6 +452,7 @@ var RULES=[
  [/lead time|how long|交期|多久|납기|納期/i,"lead"]
 ];
 function answer(text){
+ for(var j=0;j<TOPICS.length;j++){if(TOPICS[j][0].test(text))return TOPICS[j][1][lang]||TOPICS[j][1].en;}
  for(var i=0;i<RULES.length;i++){ if(RULES[i][0].test(text)){
   var k=RULES[i][1];
   if(k==="moq")return L(s.moq);
