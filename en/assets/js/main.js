@@ -251,35 +251,6 @@ if(/\/products\/|product-\d+\.html/.test(location.pathname)){
     if(img.complete)arm();else img.addEventListener("load",arm);
   });
 }
-/* inquiry popup: once per session, 35s or exit intent, never on contact page */
-try{
-  if(!sessionStorage.getItem("inqPop")&&!/contact/.test(location.pathname)){
-    var shown=false;
-    function showPop(){
-      if(shown)return;shown=true;
-      try{if(sessionStorage.getItem("waClicked"))return;sessionStorage.setItem("inqPop","1");}catch(e){}
-      var contact=null,links=document.querySelectorAll('a[href*="contact"]');
-      for(var j=0;j<links.length;j++){if(!/wa\.me|whatsapp/i.test(links[j].href)){contact=links[j].href;break;}}
-      var d=document.createElement("div");
-      d.setAttribute("role","dialog");
-      d.style.cssText="position:fixed;inset:0;background:rgba(10,20,35,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px";
-      d.innerHTML='<div style="background:#fff;color:#14202e;max-width:380px;width:100%;border-radius:14px;padding:26px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.35);font-family:inherit">'
-        +'<button aria-label="Close" style="position:absolute;top:8px;right:12px;border:0;background:none;font-size:22px;cursor:pointer;color:#667">&times;</button>'
-        +'<div style="font-size:19px;font-weight:700;margin-bottom:8px">'+t.h+'</div>'
-        +'<p style="font-size:14px;line-height:1.55;color:#445;margin:0 0 18px">'+t.p+'</p>'
-        +'<a href="https://wa.me/8618300232331?text='+encodeURIComponent(waMsg)+'" target="_blank" rel="noopener" style="display:block;text-align:center;background:#25d366;color:#fff;font-weight:700;padding:12px;border-radius:9px;text-decoration:none;margin-bottom:10px">'+t.w+'</a>'
-        +(contact?'<a href="'+contact+'" style="display:block;text-align:center;background:#0f2a4a;color:#fff;font-weight:700;padding:12px;border-radius:9px;text-decoration:none">'+t.f+'</a>':"")
-        +'</div>';
-      d.querySelector("button").addEventListener("click",function(){d.remove();});
-      d.addEventListener("click",function(e){if(e.target===d)d.remove();});
-      document.body.appendChild(d);
-    }
-    setTimeout(showPop,60000);
-    document.addEventListener("mouseleave",function(e){if(e.clientY<8)showPop();});
-  }
-}catch(e){}
-})();
-
 /* GA4+GTM 20261213: GA4 direct gtag per site + shared GTM container GTM-PJFLJMVD.
    Do NOT add a GA4 tag inside GTM later without removing this direct gtag (double count). */
 (function(){
@@ -309,10 +280,10 @@ var host=location.hostname.replace(/^www\./,"");
 var lang=(document.documentElement.lang||"en").slice(0,2);
 var MOQ={
 "jishto.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs/colour",zh:"试单50双 · 批发300双起 · OEM每色500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 색상당 500켤레부터",ja:"試し注文50足 · 卸300足〜 · OEM 1色500足〜"},
-"qizhonggj.cn":{en:"Wholesale only · US$500 minimum order (samples exempt)",zh:"只做批发 · 订单满500美元起（样品除外）",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"},
+"qizhonggj.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"},
 "huosidun.com.cn":{en:"MOQ 50 pcs per model · Max outer diameter 600 mm",zh:"每型号50件起订 · 最大外径600mm",ko:"모델당 최소 50개 · 최대 외경 600mm",ja:"1型番50個〜 · 最大外径600mm"},
 "cmgloves.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs",zh:"试单50双 · 批发300双起 · OEM 500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 500켤레부터",ja:"試し注文50双 · 卸300双〜 · OEM 500双〜"},
-"cmvest.cn":{en:"Wholesale only · US$500 minimum order (samples exempt)",zh:"只做批发 · 订单满500美元起（样品除外）",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"}
+"cmvest.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"}
 };
 var ASK={
 en:"Send product + quantity + destination on WhatsApp for a fast quote",
@@ -375,7 +346,7 @@ var SITE={
  moq:{en:"Trial 50 pairs, wholesale 300+ pairs, OEM 500 pairs per colour.",zh:"试单50双，批发300双起，OEM每色500双起。",ko:"시험 50켤레, 도매 300켤레부터, OEM 색상당 500켤레.",ja:"試し50足、卸300足〜、OEM 1色500足〜。"},
  extra:{en:"Sizes EU 38-46. In-stock colours for small orders; custom colours from 500 pairs.",zh:"尺码 EU 38–46。小单选现货颜色，定做颜色500双起。",ko:"사이즈 EU 38-46. 소량은 재고 색상, 맞춤 색상은 500켤레부터.",ja:"サイズEU 38-46。小ロットは在庫色、カスタム色は500足〜。"}},
 "qizhonggj.cn":{prod:{en:"hotel towels, bath towels, face towels and textile sets",zh:"酒店毛巾、浴巾、面巾和纺织套装",ko:"호텔 타월, 바스 타월, 페이스 타월",ja:"ホテルタオル、バスタオル、フェイスタオル"},
- moq:{en:"Wholesale only, minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 US$500(샘플 제외).",ja:"卸売専用、最低US$500（サンプル除く）。"},
+ moq:{en:"Wholesale only.",zh:"只做批发。",ko:"도매 전용.",ja:"卸売専用。"},
  extra:{en:"Size, GSM, colour, logo embroidery and packaging can be customised.",zh:"尺寸、克重、颜色、刺绣logo、包装都能定制。",ko:"사이즈, GSM, 색상, 자수 로고, 포장 맞춤 가능.",ja:"サイズ、GSM、色、刺繍ロゴ、包装カスタム可。"}},
 "huosidun.com.cn":{prod:{en:"ball bearings and roller bearings (outer diameter up to 600 mm)",zh:"球轴承和滚子轴承（外径最大600mm）",ko:"볼 베어링, 롤러 베어링(외경 최대 600mm)",ja:"ボールベアリング、ローラーベアリング（外径最大600mm）"},
  moq:{en:"MOQ 50 pcs per model.",zh:"每型号50件起订。",ko:"모델당 최소 50개.",ja:"1型番50個〜。"},
@@ -384,7 +355,7 @@ var SITE={
  moq:{en:"Trial 50 pairs, wholesale 300+ pairs, OEM 500 pairs.",zh:"试单50双，批发300双起，OEM 500双起。",ko:"시험 50켤레, 도매 300켤레부터, OEM 500켤레.",ja:"試し50双、卸300双〜、OEM 500双〜。"},
  extra:{en:"Cotton, polyester-cotton and nylon options in different weights.",zh:"棉纱、涤棉、尼龙多种材质和克重可选。",ko:"면, 폴리면, 나일론 다양한 재질과 중량.",ja:"綿、ポリ綿、ナイロン各種素材と重量。"}},
 "cmvest.cn":{prod:{en:"rain boots, raincoats, disposable aprons and sleeve covers",zh:"雨靴、雨衣、一次性围裙和套袖",ko:"장화, 우비, 일회용 앞치마, 토시",ja:"長靴、レインコート、使い捨てエプロン、アームカバー"},
- moq:{en:"Wholesale only, minimum order US$500 (samples exempt).",zh:"只做批发，订单满500美元起（样品除外）。",ko:"도매 전용, 최소 US$500(샘플 제외).",ja:"卸売専用、最低US$500（サンプル除く）。"},
+ moq:{en:"Wholesale only.",zh:"只做批发。",ko:"도매 전용.",ja:"卸売専用。"},
  extra:{en:"PU and PVC options. Tell us the item and quantity for a quote.",zh:"PU和PVC材质可选。告诉我们品类和数量即可报价。",ko:"PU, PVC 재질 선택 가능. 품목과 수량을 알려주세요.",ja:"PU、PVC素材選択可。品目と数量をどうぞ。"}}
 };
 var s=SITE[host]||SITE["jishto.cn"];
@@ -439,7 +410,7 @@ var TOPICS=[
  [/cut.resist|cut proof|防割|방절|耐切創/i,{en:"Our string knit gloves are NOT cut-resistant. They are for general handling, grip and comfort.",zh:"线手套不防割，用于一般搬运、抓握和舒适佩戴。",ko:"면장갑은 방절 기능이 없습니다. 일반 작업용입니다.",ja:"軍手は耐切創ではありません。一般作業用です。"}],
  [/\bpu\b|pvc|material|材质|재질|素材/i,{en:"Rain gear in PU and PVC. PU is softer/lighter, PVC is tougher/cheaper. Tell us the item.",zh:"雨具 PU 和 PVC 都有，PU 更软更轻，PVC 更耐用便宜。",ko:"PU와 PVC 모두 가능. PU는 가볍고 부드럽고 PVC는 튼튼하고 저렴합니다.",ja:"PUとPVC両方あり。PUは軽く柔らかく、PVCは丈夫で安いです。"}],
  [/how long.*last|lifespan|寿命|多久坏|수명|寿命/i,{en:"Raincoat life depends on material and use; PVC typically 2-4 seasons with care. Guide: /en/news/how-long-do-raincoats-last",zh:"雨衣寿命看材质和使用，PVC 一般 2–4 季。",ko:"우비 수명은 재질과 사용에 따라 다르며 PVC는 보통 2-4시즌.",ja:"レインコート寿命は素材と使用次第、PVCは通常2-4シーズン。"}],
- [/mínimo|minimo|quantidade mínima|quantité|mindest|الحد الأدنى/i,{en:"MOQ: trial 50, wholesale 300+, OEM 500. Towels/rain: US$500 minimum order.",zh:"起订：试单50、批发300+、OEM 500；毛巾雨具订单满500美元。",ko:"MOQ: 시험 50, 도매 300+, OEM 500.",ja:"MOQ：試し50、卸300+、OEM 500。"}],
+ [/mínimo|minimo|quantidade mínima|quantité|mindest|الحد الأدنى/i,{en:"MOQ: trial 50, wholesale 300+, OEM 500.",zh:"起订：试单50、批发300+、OEM 500。",ko:"MOQ: 시험 50, 도매 300+, OEM 500.",ja:"MOQ：試し50、卸300+、OEM 500。"}],
  [/waterproof|防滑|防水|방수|防水/i,{en:"Tell us the model and use scene; we confirm waterproof/anti-slip specs before quoting.",zh:"发型号和使用场景，报价前确认防水防滑规格。",ko:"모델과 사용 장면을 알려주시면 사양을 확인합니다.",ja:"型番と使用場面を送ると仕様を確認します。"}],
  [/catalog|catalogue|画册|目录|카탈로그|カタログ/i,{en:"Catalogue download is at the bottom of this page (PDF).",zh:"画册下载在本页底部（PDF）。",ko:"카탈로그는 페이지 하단에서 PDF 다운로드.",ja:"カタログはページ下部からPDFダウンロード。"}]
 ];
@@ -523,6 +494,40 @@ function build(){
  };
  wrap.appendChild(panel); wrap.appendChild(btn);
  document.body.appendChild(wrap);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
+
+/* Catalogue download strip 20261216 */
+(function(){
+var host=location.hostname.replace(/^www\./,"");
+var CAT={
+"jishto.cn":[["/assets/catalogues/safety-shoes-catalogue-sport.pdf","Sport Style"],["/assets/catalogues/safety-shoes-catalogue-classic.pdf","Classic Style"]],
+"qizhonggj.cn":"/assets/catalogues/towel-catalogue-2026.pdf",
+"cmgloves.cn":"/assets/catalogues/work-gloves-catalogue-2026.pdf"};
+var url=CAT[host]; if(!url)return; var links=Array.isArray(url)?url:[[url,""]];
+var lang=(document.documentElement.lang||"en").slice(0,2);
+var T={en:["Download our 2026 catalogue (PDF)","All models, specs and packing in one file."],
+zh:["下载2026产品画册（PDF）","全部型号、规格、包装一本看完。"],
+ko:["2026 카탈로그 다운로드 (PDF)","전 모델, 사양, 포장을 한 파일에."],
+ja:["2026カタログをダウンロード（PDF）","全モデル・仕様・包装を1ファイルに。"]};
+var t=T[lang]||T.en;
+function build(){
+ if(document.getElementById("catalogue-strip"))return;
+ var d=document.createElement("div"); d.id="catalogue-strip";
+ d.style.cssText="background:linear-gradient(135deg,#123a66,#0f2a4a);color:#fff;text-align:center;padding:26px 16px";
+ links.forEach(function(lk){
+  var a=document.createElement("a"); a.href=lk[0]; a.setAttribute("download","");
+  a.textContent="⬇ "+t[0]+(lk[1]?" · "+lk[1]:"");
+  a.style.cssText="display:inline-block;background:linear-gradient(135deg,#ffd166,#f4a261);color:#0f2a4a;font-weight:800;border-radius:999px;padding:13px 28px;text-decoration:none;font-size:15px;margin:4px 6px";
+  d.appendChild(a);
+ });
+ var p=document.createElement("div"); p.textContent=t[1];
+ p.style.cssText="margin-top:10px;font-size:13px;opacity:.85";
+ d.appendChild(p);
+ var footer=document.querySelector("footer");
+ if(footer&&footer.parentNode)footer.parentNode.insertBefore(d,footer);
+ else document.body.appendChild(d);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
 })();
