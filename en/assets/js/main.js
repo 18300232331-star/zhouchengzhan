@@ -426,7 +426,23 @@ var RULES=[
  [/logo|oem|custom|定制|맞춤|カスタム/i,"custom"],
  [/lead time|how long|交期|多久|납기|納期/i,"lead"]
 ];
-function answer(text){
+
+/* AI selector 20261219 bearings only: use->candidates->params->inquiry with model. Params verified on site buy pages. */
+var BEARINGS=[["6204",20,47,14],["6205",25,52,15],["6206",30,62,16],["6210",50,90,20],["6212",60,110,22],["6214",70,125,24],["6215",75,130,25]];
+function selector(text){
+ if(host!=="huosidun.com.cn")return null;
+ var m=text.match(/\b(62\d{2})\b/);
+ var shaft=text.match(/(\d{2,3})\s*mm/);
+ var use=/motor|pump|fan|conveyor|电机|水泵|风机|输送|모터|펌프|モーター|ポンプ/i.test(text);
+ if(!m&&!shaft&&!use)return null;
+ var cands=BEARINGS.filter(function(b){return (m&&b[0]===m[1])||(shaft&&b[1]==+shaft[1]);});
+ if(!cands.length&&shaft){cands=BEARINGS.slice().sort(function(a,b){return Math.abs(a[1]-shaft[1])-Math.abs(b[1]-shaft[1]);}).slice(0,3);}
+ if(!cands.length)cands=BEARINGS.slice(0,3);
+ var lines=cands.map(function(b){return b[0]+": bore "+b[1]+"mm / OD "+b[2]+"mm / width "+b[3]+"mm";}).join(" | ");
+ var model=cands[0][0];
+ return (lang==="zh"?"候选型号（参数对照）：":"Candidate models (compare): ")+lines+(lang==="zh"?"。未确认：密封/游隙/精度/数量，确认后报价。带型号询价：":" Unconfirmed: seal/clearance/precision/quantity. Inquiry with model: ")+"https://wa.me/8618300232331?text="+encodeURIComponent("Bearing "+model+" inquiry, quantity: ");
+}
+function answer(text){ var sel=selector(text); if(sel)return sel;
  for(var j=0;j<TOPICS.length;j++){if(TOPICS[j][0].test(text))return TOPICS[j][1][lang]||TOPICS[j][1].en;}
  for(var i=0;i<RULES.length;i++){ if(RULES[i][0].test(text)){
   var k=RULES[i][1];
@@ -530,4 +546,6 @@ function build(){
  else document.body.appendChild(d);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
+
 })();
