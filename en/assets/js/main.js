@@ -280,10 +280,10 @@ var host=location.hostname.replace(/^www\./,"");
 var lang=(document.documentElement.lang||"en").slice(0,2);
 var MOQ={
 "jishto.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs/colour",zh:"试单50双 · 批发300双起 · OEM每色500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 색상당 500켤레부터",ja:"試し注文50足 · 卸300足〜 · OEM 1色500足〜"},
-"qizhonggj.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"},
+"qizhonggj.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용",ja:"卸売専用"},
 "huosidun.com.cn":{en:"MOQ 50 pcs per model · Max outer diameter 600 mm",zh:"每型号50件起订 · 最大外径600mm",ko:"모델당 최소 50개 · 최대 외경 600mm",ja:"1型番50個〜 · 最大外径600mm"},
 "cmgloves.cn":{en:"Trial 50 pairs · Wholesale 300+ · OEM 500 pairs",zh:"试单50双 · 批发300双起 · OEM 500双起",ko:"시험 주문 50켤레 · 도매 300켤레부터 · OEM 500켤레부터",ja:"試し注文50双 · 卸300双〜 · OEM 500双〜"},
-"cmvest.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용 · 최소 주문 US$500 (샘플 제외)",ja:"卸売専用 · 最低注文US$500（サンプル除く）"}
+"cmvest.cn":{en:"Wholesale only",zh:"只做批发",ko:"도매 전용",ja:"卸売専用"}
 };
 var ASK={
 en:"Send product + quantity + destination on WhatsApp for a fast quote",
