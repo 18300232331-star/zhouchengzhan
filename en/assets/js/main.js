@@ -549,3 +549,50 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 })();
 
 })();
+
+/* geo-lang-20261227: homepage auto language by visitor region (Cloudflare
+   /cdn-cgi/trace loc). Local language if this site has it, otherwise English.
+   Chinese is NEVER auto-selected (manual switch only). Manual choice and
+   direct visits to a non-entry language homepage are remembered and never
+   overridden. Bots skipped. Only homepage paths are affected. */
+(function(){
+  try{
+    var path=location.pathname.replace(/index\.html$/,'');
+    if(!/^\/([a-z]{2}(-[a-z]{2})?\/)?$/.test(path))return;
+    if(/bot|crawl|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegram|headless|lighthouse|pagespeed/i.test(navigator.userAgent||''))return;
+    if(navigator.webdriver)return;
+    var langs={},links=document.querySelectorAll('link[rel="alternate"][hreflang]');
+    for(var i=0;i<links.length;i++){
+      var h=(links[i].getAttribute('hreflang')||'').toLowerCase().split('-')[0];
+      if(h&&h!=='x'&&!langs[h]){try{langs[h]=new URL(links[i].href).pathname.replace(/index\.html$/,'');}catch(e){}}
+    }
+    if(!langs.en)return;
+    var cur=null;for(var k in langs){if(langs[k]===path){cur=k;break;}}
+    if(!cur)return;
+    var store=null;try{store=window.localStorage;}catch(e){}
+    function remember(v){try{if(store)store.setItem('cm_lang_manual',v);}catch(e){}}
+    document.addEventListener('click',function(ev){
+      var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;
+      try{var p=new URL(a.href).pathname.replace(/index\.html$/,'');
+        for(var kk in langs){if(langs[kk]===p){remember(kk);return;}}}catch(e){}
+    },true);
+    var manual=null;try{manual=store&&store.getItem('cm_lang_manual');}catch(e){}
+    if(manual)return;
+    var entry=(path==='/'||cur==='en');
+    if(!entry){remember(cur);return;}
+    var done=false;try{done=!!sessionStorage.getItem('cm_geo_done');}catch(e){}
+    if(done)return;
+    var MAP={KR:'ko',JP:'ja',ID:'id',VN:'vi',TH:'th',MY:'ms',BN:'ms',PH:'tl',IN:'hi',BD:'bn',PK:'ur',LK:'ta',NP:'hi',RU:'ru',BY:'ru',KZ:'ru',KG:'ru',TJ:'ru',UZ:'ru',TM:'ru',AZ:'ru',AM:'ru',GE:'ru',MD:'ru',AE:'ar',SA:'ar',QA:'ar',KW:'ar',OM:'ar',BH:'ar',IQ:'ar',JO:'ar',LB:'ar',SY:'ar',YE:'ar',EG:'ar',LY:'ar',DZ:'ar',MA:'ar',TN:'ar',SD:'ar',PS:'ar',ES:'es',MX:'es',AR:'es',CO:'es',CL:'es',PE:'es',VE:'es',EC:'es',GT:'es',CU:'es',BO:'es',DO:'es',HN:'es',PY:'es',SV:'es',NI:'es',CR:'es',PA:'es',UY:'es',BR:'pt',PT:'pt',AO:'pt',MZ:'pt',TL:'pt',FR:'fr',BE:'fr',SN:'fr',CI:'fr',CM:'fr',ML:'fr',BF:'fr',NE:'fr',TD:'fr',HT:'fr',IR:'fa',AF:'fa',KE:'sw',TZ:'sw',UG:'sw',NG:'ha',CN:'zh',TW:'zh',HK:'zh',MO:'zh'};
+    function go(lang){
+      if(!lang||lang==='zh'||!langs[lang])lang='en';
+      try{sessionStorage.setItem('cm_geo_done','1');}catch(e){}
+      if(langs[lang]!==path)location.replace(langs[lang]+location.search+location.hash);
+    }
+    fetch('/cdn-cgi/trace',{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+      var m=t.match(/^loc=([A-Z]{2})/m);go(m?MAP[m[1]]:null);
+    }).catch(function(){
+      var nav=((navigator.language||'en').toLowerCase().split('-')[0]);
+      go(nav==='zh'?'en':nav);
+    });
+  }catch(e){}
+})();
