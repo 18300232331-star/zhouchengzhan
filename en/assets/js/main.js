@@ -1,3 +1,9 @@
+/* inquiry-api switch 20261229: Formspree blocked, rewrite to self-hosted */
+(function(){var API="https://www.cmwuzi.com/api/inquiry";
+function rw(){document.querySelectorAll('form[action*="formspree.io"]').forEach(function(f){f.action=API;});}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",rw);else rw();
+var of=window.fetch;window.fetch=function(u,o){if(typeof u==="string"&&u.indexOf("formspree.io")!==-1)u=API;return of.call(this,u,o);};
+})();
 /**
  * Safety Boots Export Pro - main.js v1.0.3
  */
@@ -180,7 +186,7 @@
     } catch (e) { go(); }
   }
   function bind() {
-    var forms = document.querySelectorAll('form[action*="formspree.io/f/xzeearno"]');
+    var forms = document.querySelectorAll('form[action*="www.cmwuzi.com/api/inquiry"]');
     for (var i = 0; i < forms.length; i++) {
       (function (f) {
         f.addEventListener('submit', function (ev) {
