@@ -156,7 +156,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="contact-form">
                 <h3 style="color:var(--secondary-color);margin-bottom:8px">发送询盘</h3>
                 <p style="color:var(--text-light);font-size:14px;margin-bottom:22px">告诉我们产品、尺寸、材料与数量——我们在 24 小时内回复。</p>
-                <section class="cm-quote-check" data-cm-batch1><h2>为更快获得准确报价，请提供：</h2><ul><li>型号，或内径×外径×宽度</li><li>数量档位</li><li>应用场景／设备</li><li>目标市场</li></ul><p class="cm-qn">尚未全部确定？先发已有信息，其余询盘时确认。</p></section><form id="enquiryForm" method="post" action="https://formspree.io/f/xzeearno" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/zh/contact.html">
+                <section class="cm-quote-check" data-cm-batch1><h2>为更快获得准确报价，请提供：</h2><ul><li>型号，或内径×外径×宽度</li><li>数量档位</li><li>应用场景／设备</li><li>目标市场</li></ul><p class="cm-qn">尚未全部确定？先发已有信息，其余询盘时确认。</p></section><form id="enquiryForm" method="post" action="https://www.cmwuzi.com/api/inquiry" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/zh/contact.html">
 <input type="hidden" name="_subject" value="轴承询盘 · huosidun.com.cn">
                         <input type="hidden" name="action" value="huosidun_lead">
                         <input type="hidden" name="form_source" value="contact_en">
@@ -221,7 +221,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <div class="sub-bar-in">
 <h2>订阅</h2>
 <p class="sub-lede">每月一至两次，获取轴承新品、选购指南与批发动态，不发垃圾邮件。</p>
-<form class="sub-form" action="https://formspree.io/f/moewqqke" method="POST">
+<form class="sub-form" action="https://www.cmwuzi.com/api/inquiry" method="POST">
 <input type="email" name="email" dir="ltr" placeholder="您的邮箱地址" required aria-label="Email address">
 <input type="text" name="name" placeholder="姓名 / 公司（选填）" aria-label="Name or company (optional)">
 <input type="hidden" name="source_site" value="huosidun">
@@ -327,7 +327,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'applicatio
 })();
 </script>
 <script src="../en/assets/js/site-filter.js"></script>
-<script src="../en/assets/js/main.js?v=20261219c" defer></script>
+<script src="../en/assets/js/main.js?v=20261229u" defer></script>
 
 <style>
 .cm-chat{position:fixed;right:24px;bottom:260px;z-index:10000;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
@@ -402,7 +402,7 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
   var err = root.querySelector(".cm-chat-err");
   done.hidden = true; err.hidden = true;
   if (!msg.value.trim()) { msg.focus(); return; }
-  fetch("https://formspree.io/f/xzeearno", {
+  fetch("https://www.cmwuzi.com/api/inquiry", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({ message: msg.value, contact: ct.value, _subject: "轴承询盘·网站聊天", source: "轴承询盘 · " + location.origin, page: location.href })

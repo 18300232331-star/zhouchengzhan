@@ -156,7 +156,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="contact-form">
                 <h3 style="color:var(--secondary-color);margin-bottom:8px">Gửi yêu cầu báo giá</h3>
                 <p style="color:var(--text-light);font-size:14px;margin-bottom:22px">Cho chúng tôi biết sản phẩm, kích thước, vật liệu và số lượng — chúng tôi sẽ trả lời trong 24 giờ.</p>
-                <section class="cm-quote-check" data-cm-batch1><h2>Để nhận báo giá nhanh và chính xác, vui lòng cung cấp:</h2><ul><li>Mã model, hoặc đường kính trong × ngoài × rộng</li><li>Mức số lượng</li><li>Ứng dụng / thiết bị</li><li>Thị trường mục tiêu</li></ul><p class="cm-qn">Chưa quyết định hết? Hãy gửi những gì bạn có — chúng tôi sẽ xác nhận phần còn lại khi trao đổi.</p></section><form id="enquiryForm" method="post" action="https://formspree.io/f/xzeearno" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/vi/contact.html">
+                <section class="cm-quote-check" data-cm-batch1><h2>Để nhận báo giá nhanh và chính xác, vui lòng cung cấp:</h2><ul><li>Mã model, hoặc đường kính trong × ngoài × rộng</li><li>Mức số lượng</li><li>Ứng dụng / thiết bị</li><li>Thị trường mục tiêu</li></ul><p class="cm-qn">Chưa quyết định hết? Hãy gửi những gì bạn có — chúng tôi sẽ xác nhận phần còn lại khi trao đổi.</p></section><form id="enquiryForm" method="post" action="https://www.cmwuzi.com/api/inquiry" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/vi/contact.html">
 <input type="hidden" name="_subject" value="轴承询盘 · huosidun.com.cn">
                         <input type="hidden" name="action" value="huosidun_lead">
                         <input type="hidden" name="form_source" value="contact_en">
@@ -221,7 +221,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <div class="sub-bar-in">
 <h2>Đăng ký</h2>
 <p class="sub-lede">Nhận dòng vòng bi mới, hướng dẫn mua hàng và tin tức bán buôn — một đến hai lần mỗi tháng, không spam.</p>
-<form class="sub-form" action="https://formspree.io/f/moewqqke" method="POST">
+<form class="sub-form" action="https://www.cmwuzi.com/api/inquiry" method="POST">
 <input type="email" name="email" dir="ltr" placeholder="Địa chỉ email của bạn" required aria-label="Email address">
 <input type="text" name="name" placeholder="Tên / Công ty (không bắt buộc)" aria-label="Name or company (optional)">
 <input type="hidden" name="source_site" value="huosidun">
@@ -327,7 +327,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'applicatio
 })();
 </script>
 <script src="../en/assets/js/site-filter.js"></script>
-<script src="../en/assets/js/main.js?v=20261219c" defer></script>
+<script src="../en/assets/js/main.js?v=20261229u" defer></script>
 
 <style>
 .cm-chat{position:fixed;right:24px;bottom:260px;z-index:10000;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
@@ -402,7 +402,7 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
   var err = root.querySelector(".cm-chat-err");
   done.hidden = true; err.hidden = true;
   if (!msg.value.trim()) { msg.focus(); return; }
-  fetch("https://formspree.io/f/xzeearno", {
+  fetch("https://www.cmwuzi.com/api/inquiry", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({ message: msg.value, contact: ct.value, _subject: "轴承询盘·网站聊天", source: "轴承询盘 · " + location.origin, page: location.href })
