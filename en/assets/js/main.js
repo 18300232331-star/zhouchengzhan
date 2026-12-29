@@ -819,3 +819,472 @@ function fix(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
 })();
+
+/* Anna AI product knowledge base — anna-ai-20261229 (NOT deployed yet)
+   Ten sites: jishto.cn / qizhonggj.cn / huosidun.com.cn / cmgloves.cn /
+   cmvest.cn / cmwuzi.com / gongzuofu.cmwuzi.com / qdwholesale.cn /
+   qdlash.cn / qdplasticbox.cn. Replaces faq-assistant-snippet.js (5 sites,
+   old minimum-order amount wording removed everywhere).
+
+   Rules baked in: never invent certification / price / MOQ; unknown ->
+   WhatsApp or the inquiry form on the page; factory wording is always
+   "we will check with our production department" (我们和生产部沟通),
+   never a claim to be the factory itself. Towels: GSM/weight is not volunteered,
+   only confirmed against the buyer's target. Bearings: no SKF branding.
+   Gloves: string knit is NOT cut-resistant. Lashes: no glue / eyeliner.
+
+   Rail compatibility (existing uni-rail / side-rail, unchanged):
+   - Wrapper #faq-assistant, panel #faq-panel, own pill #faq-btn,
+     badge #faq-dot: uni-rail hides #faq-btn and toggles
+     #faq-assistant.uni-open + #faq-panel.style.display block/none.
+     This snippet reads/writes the same inline display, so rail clicks
+     and the pill/close button stay in sync.
+   - Side-rail sites (qdwholesale #anna-btn, qdlash .anna-btn): clicks
+     on .anna-btn / #anna-btn toggle this panel.
+   - Legacy #cm-chat widget: removed on build if already in the DOM and
+     hidden by CSS if it loads later, so two Annas never show. The
+     WhatsApp link keeps id="cm-chat-wa" for existing form wiring.
+   - window.AnnaAI = {toggle, open, close, answer, site} and an
+     "anna:toggle" document event are exposed for any other rail.
+   Deploy note: load this INSTEAD of the old faq/cm-chat/anna code on a
+   site (do not load both). cmwuzi/gongzuofu rails currently redirect to
+   /ai.html; loading this snippet there shows the pill, and the rail
+   should be switched to the faq toggle if the panel is wanted instead.
+   Languages: en/zh/ko/ja answers; other page languages fall back to en.
+*/
+(function(){
+"use strict";
+var WA="https://wa.me/8618300232331";
+var WA_TEXT="+86 183 0023 2331";
+
+/* ---------- per-site knowledge ---------- */
+/* co = company shown in greeting; prod/moq/extra/cert per language.
+   moq is only stated where it is a confirmed published figure
+   (shoes trial 50, bearings 50/model); elsewhere quantity is confirmed
+   with the quote instead of inventing a number. */
+var SITE={
+"jishto.cn":{co:{en:"Chengming",zh:"铖铭",ko:"Chengming",ja:"Chengming"},
+ prod:{en:"safety shoes (steel toe, puncture-resistant work shoes), EU 38-46",zh:"安全鞋（钢头、防砸防刺穿），EU 38–46",ko:"안전화(스틸토, 방찌름), EU 38-46",ja:"安全靴（鋼先芯、踏み抜き防止）、EU 38-46"},
+ moq:{en:"Trial orders start from 50 pairs. Send model + quantity and we will confirm the price for your quantity.",zh:"试单50双起。发型号+数量，我们按你的数量确认价格。",ko:"시험 주문은 50켤레부터입니다. 모델과 수량을 보내주시면 가격을 확인해 드립니다.",ja:"試し注文は50足からです。型番と数量を送ると価格を確認します。"},
+ extra:{en:"Sizes EU 38-46. Tell us the model (or send a photo) and quantity, and we will confirm colours and details with our production department.",zh:"尺码 EU 38–46。发型号（或照片）+数量，颜色等细节我们和生产部沟通后确认。",ko:"사이즈 EU 38-46. 모델(또는 사진)과 수량을 보내주시면 색상 등 세부사항을 생산부와 확인해 드립니다.",ja:"サイズEU 38-46。型番（または写真）と数量を送ると、色などの詳細を生産部門と確認します。"},
+ cert:{en:"Our safety shoes are made to GB 21148. Tell us which standard your market needs and we will check with our production department what documents are available for that model — we do not claim CE/EN/ASTM unless it is confirmed for the model.",zh:"安全鞋按 GB 21148 标准。告诉我们你市场需要的标准，我们和生产部沟通确认该型号能提供哪些文件——没有确认的型号我们不宣称 CE/EN/ASTM。",ko:"안전화는 GB 21148 기준입니다. 필요한 기준을 알려주시면 해당 모델의 서류를 생산부와 확인해 드립니다. 확인되지 않은 모델은 CE/EN/ASTM을 주장하지 않습니다.",ja:"安全靴はGB 21148基準です。必要な規格を教えてください。その型番で用意できる書類を生産部門と確認します。未確認の型番でCE/EN/ASTMは主張しません。"}},
+"qizhonggj.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"hotel towels and linen — bath/face/hand towels, bedding sets, bathrobes and hotel textile sets",zh:"酒店毛巾布草——浴巾、面巾、手巾、床品套件、浴袍和酒店纺织套装",ko:"호텔 타월과 린넨 — 바스/페이스/핸드 타월, 침구 세트, 목욕가운, 호텔 섬유 세트",ja:"ホテルタオルとリネン — バス/フェイス/ハンドタオル、寝具セット、バスローブ、ホテル繊維セット"},
+ moq:{en:"Wholesale only. Send the item, size and quantity and we will confirm the minimum quantity and price together — no guessing.",zh:"只做批发。发品类、尺寸和数量，起订量和价格我们一起确认，不乱报。",ko:"도매 전용입니다. 품목, 사이즈, 수량을 보내주시면 최소 수량과 가격을 함께 확인해 드립니다.",ja:"卸売専用です。品目、サイズ、数量を送ると最低数量と価格を一緒に確認します。"},
+ extra:{en:"Size, colour, logo embroidery and packaging can be customised. Send the item and your target size/quantity and we will confirm the details with our production department.",zh:"尺寸、颜色、刺绣logo、包装都能定制。发品类和目标尺寸/数量，细节我们和生产部沟通后确认。",ko:"사이즈, 색상, 자수 로고, 포장 맞춤 가능합니다. 품목과 목표 사이즈/수량을 보내주시면 생산부와 확인해 드립니다.",ja:"サイズ、色、刺繍ロゴ、包装のカスタムができます。品目と希望サイズ/数量を送ると生産部門と確認します。"}},
+"huosidun.com.cn":{co:{en:"Hengtuo",zh:"恒拓",ko:"Hengtuo",ja:"Hengtuo"},
+ prod:{en:"ball bearings and roller bearings, outer diameter up to 600 mm",zh:"球轴承和滚子轴承，外径最大600mm",ko:"볼 베어링과 롤러 베어링, 외경 최대 600mm",ja:"ボールベアリングとローラーベアリング、外径最大600mm"},
+ moq:{en:"MOQ 50 pcs per model. Send the model number and quantity for an exact quote.",zh:"每型号50件起订。发型号和数量，我们报准确价。",ko:"모델당 최소 50개입니다. 모델 번호와 수량을 보내주시면 정확한 견적을 드립니다.",ja:"1型番50個からです。型番と数量を送ると正確に見積もりします。"},
+ extra:{en:"Outer diameter up to 600 mm. Send the bearing model number (or inner/outer diameter and width) plus quantity, and we will confirm availability and price.",zh:"外径最大600mm。发轴承型号（或内径/外径/宽度）+数量，我们确认有没有货和价格。",ko:"외경 최대 600mm. 베어링 모델 번호(또는 내경/외경/폭)와 수량을 보내주세요.",ja:"外径最大600mm。型番（または内径/外径/幅）と数量を送ってください。"}},
+"cmgloves.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"string knit work gloves and disposable non-woven products (shoe covers, caps)",zh:"线手套和无纺布一次性用品（鞋套、帽子）",ko:"면장갑과 일회용 부직포 제품(신발커버, 캡)",ja:"軍手と不織布使い捨て用品（シューズカバー、キャップ）"},
+ moq:{en:"Wholesale only. Send the glove type and quantity and we will confirm the minimum quantity and price together.",zh:"只做批发。发手套种类和数量，起订量和价格我们一起确认。",ko:"도매 전용입니다. 장갑 종류와 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"卸売専用です。手袋の種類と数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"String knit gloves in cotton, polyester-cotton and nylon, different weights. Note: string knit gloves are for general handling and grip — they are NOT cut-resistant.",zh:"线手套有棉纱、涤棉、尼龙，多种克重。注意：线手套用于一般搬运抓握，不防割。",ko:"면장갑은 면, 폴리면, 나일론 다양한 중량이 있습니다. 면장갑은 일반 작업용으로 방절 기능은 없습니다.",ja:"軍手は綿、ポリ綿、ナイロン各種重量があります。一般作業用で、耐切創ではありません。"}},
+"cmvest.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"rain boots, raincoats, aprons and sleeve covers",zh:"雨靴、雨衣、围裙和套袖",ko:"장화, 우비, 앞치마, 토시",ja:"長靴、レインコート、エプロン、アームカバー"},
+ moq:{en:"Wholesale only. Send the item and quantity and we will confirm the minimum quantity and price together.",zh:"只做批发。发品类和数量，起订量和价格我们一起确认。",ko:"도매 전용입니다. 품목과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"卸売専用です。品目と数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Rain gear in PU and PVC options. Tell us the item, size and quantity and we will confirm the details with our production department.",zh:"雨具 PU 和 PVC 材质可选。发品类、尺码和数量，细节我们和生产部沟通后确认。",ko:"우비는 PU와 PVC 재질 선택 가능합니다. 품목, 사이즈, 수량을 알려주세요.",ja:"レイン用品はPUとPVC素材が選べます。品目、サイズ、数量をどうぞ。"}},
+"cmwuzi.com":{co:{en:"Chengming",zh:"铖铭",ko:"Chengming",ja:"Chengming"},
+ prod:{en:"workplace protective supplies for the China market (safety shoes, gloves, rain gear and other PPE)",zh:"大陆劳保用品（安全鞋、手套、雨具等防护用品）",ko:"중국 내수용 보호용품(안전화, 장갑, 우비 등)",ja:"中国国内向け保護用品（安全靴、手袋、レイン用品など）"},
+ moq:{en:"Send the item and quantity and we will confirm the minimum quantity and price together.",zh:"发品类和数量，起订量和价格我们一起确认，不乱报。",ko:"품목과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"品目と数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Tell us the item, specification and quantity (or send a photo) and we will confirm availability, price and delivery with our production department.",zh:"发品类、规格和数量（或照片），有没有货、价格和发货我们和生产部沟通后确认。",ko:"품목, 사양, 수량(또는 사진)을 보내주시면 재고와 가격, 배송을 확인해 드립니다.",ja:"品目、仕様、数量（または写真）を送ると在庫、価格、配送を確認します。"}},
+"gongzuofu.cmwuzi.com":{co:{en:"Chengming",zh:"铖铭",ko:"Chengming",ja:"Chengming"},
+ prod:{en:"custom workwear / uniforms",zh:"工作服定制",ko:"작업복 맞춤 제작",ja:"作業服のカスタム製作"},
+ moq:{en:"Send the style and quantity and we will confirm the minimum quantity and price together.",zh:"发款式和数量，起订量和价格我们一起确认，不乱报。",ko:"스타일과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"スタイルと数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Style, fabric, colour, sizes and logo (embroidery/printing) are confirmed per order. Send a photo or reference style plus quantity and we will check with our production department.",zh:"款式、面料、颜色、尺码和logo（刺绣/印花）按单确认。发照片或参考款+数量，我们和生产部沟通后确认。",ko:"스타일, 원단, 색상, 사이즈, 로고(자수/프린트)는 주문별로 확인합니다. 사진과 수량을 보내주세요.",ja:"スタイル、生地、色、サイズ、ロゴ（刺繍/プリント）は注文ごとに確認します。写真と数量を送ってください。"}},
+"qdwholesale.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"fitness equipment, wholesale",zh:"健身器材批发",ko:"피트니스 장비 도매",ja:"フィットネス器具の卸売"},
+ moq:{en:"Wholesale only. Send the item and quantity and we will confirm the minimum quantity and price together.",zh:"只做批发。发品类和数量，起订量和价格我们一起确认。",ko:"도매 전용입니다. 품목과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"卸売専用です。品目と数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Send the item you need (or a photo/link to the style) plus quantity and destination, and we will confirm specification, packing and price with our production department.",zh:"发需要的品类（或照片/款式链接）+数量+目的地，规格、包装和价格我们和生产部沟通后确认。",ko:"필요한 품목(또는 사진)과 수량, 목적지를 보내주시면 사양과 가격을 확인해 드립니다.",ja:"必要な品目（または写真）と数量、仕向地を送ると仕様と価格を確認します。"}},
+"qdlash.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"false eyelashes (strip lashes), wholesale. We do not supply lash glue or eyeliner.",zh:"假睫毛批发。我们不做胶水和眼线液。",ko:"인조 속눈썹 도매. 속눈썹 접착제와 아이라이너는 취급하지 않습니다.",ja:"つけまつげの卸売。まつげ用接着剤とアイライナーは扱いません。"},
+ moq:{en:"Wholesale only. Send the style and quantity and we will confirm the minimum quantity and price together.",zh:"只做批发。发款式和数量，起订量和价格我们一起确认。",ko:"도매 전용입니다. 스타일과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"卸売専用です。スタイルと数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Send the style (photo or model) and quantity; private-label packaging is confirmed per order with our production department.",zh:"发款式（照片或型号）+数量；自有品牌包装按单和生产部沟通确认。",ko:"스타일(사진 또는 모델)과 수량을 보내주세요. 자체 브랜드 포장은 주문별로 확인합니다.",ja:"スタイル（写真または型番）と数量を送ってください。プライベートラベル包装は注文ごとに確認します。"}},
+"qdplasticbox.cn":{co:{en:"Qiuyuan",zh:"秋元",ko:"Qiuyuan",ja:"Qiuyuan"},
+ prod:{en:"plastic logistics boxes — folding crates, turnover/logistics boxes, sleeve boxes, parts bins and pallets",zh:"塑料物流箱——折叠箱、周转/物流箱、围板箱、零件盒和托盘",ko:"플라스틱 물류 박스 — 접이식 상자, 물류 박스, 슬리브 박스, 부품함, 팔레트",ja:"プラスチック物流ボックス — 折りたたみ箱、物流箱、スリーブボックス、部品箱、パレット"},
+ moq:{en:"Wholesale only. Send the model/size and quantity and we will confirm the minimum quantity and price together.",zh:"只做批发。发型号/尺寸和数量，起订量和价格我们一起确认。",ko:"도매 전용입니다. 모델/사이즈와 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"卸売専用です。型番/サイズと数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Send outer dimensions (or the model), quantity and destination. Load capacity, colour and logo printing are confirmed per model with our production department — we do not quote figures we have not confirmed.",zh:"发外尺寸（或型号）+数量+目的地。承重、颜色、印logo按型号和生产部沟通确认——没确认的数字我们不乱报。",ko:"외부 치수(또는 모델), 수량, 목적지를 보내주세요. 하중, 색상, 로고 인쇄는 모델별로 확인합니다.",ja:"外寸（または型番）、数量、仕向地を送ってください。耐荷重、色、ロゴ印刷は型番ごとに確認します。"}}
+};
+var GENERIC={co:{en:"our team",zh:"我们",ko:"저희",ja:"私たち"},
+ prod:{en:"wholesale products",zh:"批发产品",ko:"도매 제품",ja:"卸売製品"},
+ moq:{en:"Send the item and quantity and we will confirm the minimum quantity and price together.",zh:"发品类和数量，起订量和价格我们一起确认。",ko:"품목과 수량을 보내주시면 최소 수량과 가격을 확인해 드립니다.",ja:"品目と数量を送ると最低数量と価格を確認します。"},
+ extra:{en:"Send the item, specification and quantity and we will confirm the details with our production department.",zh:"发品类、规格和数量，细节我们和生产部沟通后确认。",ko:"품목, 사양, 수량을 보내주시면 세부사항을 확인해 드립니다.",ja:"品目、仕様、数量を送ると詳細を確認します。"}};
+
+function siteFor(host){
+ host=String(host||"").toLowerCase().replace(/^www\./,"");
+ return SITE[host]||GENERIC;
+}
+function pick(o,lang){return (o&&(o[lang]||o.en))||"";}
+
+/* ---------- generic answers ---------- */
+function texts(s,lang){
+ var prod=pick(s.prod,lang),moq=pick(s.moq,lang),extra=pick(s.extra,lang);
+ var T={
+ en:{name:"Anna · Sales Assistant",open:"Ask Anna",online:"Online · replies fast",
+  hello:"Hi, I'm Anna from "+pick(s.co,lang)+". We supply "+prod+". Ask me anything, or tap a question below.",
+  q:["Minimum order?","Samples?","Custom logo / OEM?","Lead time?","How to get a quote?"],
+  a:[moq,
+   "Samples are paid (sample fee + freight by buyer). Send the model and quantity and we will confirm the sample cost before you pay anything.",
+   "Customisation is confirmed per item. Send your logo and requirements and we will check with our production department what is possible and the cost.",
+   "Lead time depends on the model and quantity. Send product + quantity + destination and we will confirm the schedule together with the quote.",
+   "Send product + quantity + destination on WhatsApp ("+WA_TEXT+") or via the inquiry form on this page, and we will reply with a quote."],
+  cta:"Chat on WhatsApp",ph:"Type your question…",send:"Send",close:"Close",
+  price:"Price depends on the model, quantity and destination — we do not guess a number here. Send those three on WhatsApp or via the inquiry form and we will quote fast. "+moq,
+  ship:"We ship from Qingdao, China. Send your destination city/port and quantity and we will check freight options (EXW / FOB / CIF) with the quote.",
+  pay:"Bank transfer (T/T) is standard. Deposit and balance terms are confirmed in the quotation for your order.",
+  cert:pick(s.cert,lang)||"Tell us which standard or document your market needs and we will check with our production department what is available for that item. We do not claim a certification we do not have.",
+  factory:"We check specifications, production and documents with our production department and confirm everything in writing before you order. Send the item and quantity and we will confirm the details.",
+  contact:"WhatsApp "+WA_TEXT+" is fastest, or use the inquiry form on this page. Send product + quantity + destination and we will reply with a quote.",
+  size:extra,
+  unknown:"Good question — I do not want to guess. Send it on WhatsApp ("+WA_TEXT+") or via the inquiry form on this page, with the product and quantity, and we will confirm an accurate answer."},
+ zh:{name:"Anna · 销售助理",open:"问 Anna",online:"在线 · 回复快",
+  hello:"您好，我是"+pick(s.co,lang)+"的 Anna。我们供应"+prod+"。直接打字问我，或点下面的问题。",
+  q:["起订量多少？","样品怎么订？","能定制logo吗？","交期多久？","怎么报价？"],
+  a:[moq,
+   "样品收费（样品费+运费买家付）。发型号和数量，付款前我们先确认样品费用。",
+   "定制按品类确认。发logo和要求过来，我们和生产部沟通能不能做和费用。",
+   "交期看型号和数量。发产品+数量+目的地，报价时一起确认排期。",
+   "WhatsApp（"+WA_TEXT+"）或本页询价表单发产品+数量+目的地，我们回复报价。"],
+  cta:"WhatsApp 聊聊",ph:"输入你的问题…",send:"发送",close:"关闭",
+  price:"价格看型号、数量和目的地，这里不乱报数字。WhatsApp或本页询价表单发这三样，我们快速报价。"+moq,
+  ship:"青岛发货。发目的城市/港口和数量，报价时一起查运费（EXW/FOB/CIF都能报）。",
+  pay:"银行转账（T/T）为主。定金和尾款比例在报价单里按订单确认。",
+  cert:pick(s.cert,lang)||"告诉我们你市场需要的标准或文件，我们和生产部沟通确认该产品能提供什么。没有的认证我们不宣称。",
+  factory:"规格、生产和文件我们都和生产部沟通确认，下单前书面确认清楚。发品类和数量，我们确认细节。",
+  contact:"WhatsApp "+WA_TEXT+" 最快，也可以用本页询价表单。发产品+数量+目的地，我们回复报价。",
+  size:extra,
+  unknown:"这个问题我不乱答。WhatsApp（"+WA_TEXT+"）或本页询价表单发过来，带上产品和数量，我们确认准确答案。"},
+ ko:{name:"Anna · 영업 어시스턴트",open:"Anna에게 문의",online:"온라인 · 빠른 답변",
+  hello:"안녕하세요, "+pick(s.co,lang)+"의 Anna입니다. "+prod+" 공급합니다. 궁금한 점을 입력하거나 아래 질문을 눌러주세요.",
+  q:["최소 주문 수량은?","샘플은 어떻게 주문하나요?","로고 맞춤 가능한가요?","납기는 얼마나 걸리나요?","견적은 어떻게 받나요?"],
+  a:[moq,
+   "샘플은 유료입니다(샘플비+운송비 구매자 부담). 모델과 수량을 보내주시면 결제 전에 샘플 비용을 확인해 드립니다.",
+   "맞춤 제작은 품목별로 확인합니다. 로고와 요구사항을 보내주시면 생산부와 가능 여부와 비용을 확인해 드립니다.",
+   "납기는 모델과 수량에 따라 다릅니다. 제품+수량+목적지를 보내주시면 견적과 함께 일정을 확인해 드립니다.",
+   "WhatsApp("+WA_TEXT+") 또는 이 페이지의 문의 양식으로 제품+수량+목적지를 보내주시면 견적을 드립니다."],
+  cta:"WhatsApp 상담",ph:"질문을 입력하세요…",send:"보내기",close:"닫기",
+  price:"가격은 모델, 수량, 목적지에 따라 다릅니다. 여기서 임의로 숫자를 말씀드리지 않습니다. 세 가지를 WhatsApp이나 문의 양식으로 보내주시면 빠르게 견적 드립니다. "+moq,
+  ship:"중국 칭다오에서 발송합니다. 목적지와 수량을 알려주시면 견적과 함께 운임을 확인해 드립니다.",
+  pay:"은행 송금(T/T)이 기본입니다. 계약금과 잔금 조건은 견적서에서 주문별로 확인합니다.",
+  cert:pick(s.cert,lang)||"필요한 기준이나 서류를 알려주시면 생산부와 확인해 드립니다. 보유하지 않은 인증은 주장하지 않습니다.",
+  factory:"사양, 생산, 서류는 생산부와 확인하여 주문 전에 서면으로 확정합니다. 품목과 수량을 보내주세요.",
+  contact:"WhatsApp "+WA_TEXT+" 가 가장 빠릅니다. 이 페이지의 문의 양식도 가능합니다.",
+  size:extra,
+  unknown:"정확한 답변을 위해 추측하지 않겠습니다. 제품과 수량을 WhatsApp("+WA_TEXT+")이나 문의 양식으로 보내주세요."},
+ ja:{name:"Anna · 営業アシスタント",open:"Annaに質問",online:"オンライン · 返信早い",
+  hello:"こんにちは、"+pick(s.co,lang)+"のAnnaです。"+prod+"を供給しています。質問を入力するか、下をタップしてください。",
+  q:["最低注文数は？","サンプルは？","ロゴカスタムは？","納期は？","見積もり方法は？"],
+  a:[moq,
+   "サンプルは有料です（サンプル代+送料は購入者負担）。型番と数量を送ると、支払い前に費用を確認します。",
+   "カスタムは品目ごとに確認します。ロゴと要望を送ると、生産部門と可否と費用を確認します。",
+   "納期は型番と数量によります。製品+数量+仕向地を送ると見積もりと一緒に確認します。",
+   "WhatsApp（"+WA_TEXT+"）またはこのページの問い合わせフォームで製品+数量+仕向地を送ると見積もりを返します。"],
+  cta:"WhatsAppで相談",ph:"質問を入力…",send:"送信",close:"閉じる",
+  price:"価格は型番、数量、仕向地によります。ここで推測の数字は出しません。3点をWhatsAppか問い合わせフォームで送るとすぐ見積もりします。"+moq,
+  ship:"青島から発送します。仕向地と数量を送ると見積もりと一緒に運賃を確認します。",
+  pay:"銀行送金（T/T）が基本です。手付と残金の条件は見積もりで注文ごとに確認します。",
+  cert:pick(s.cert,lang)||"必要な規格や書類を教えてください。生産部門と確認します。保有していない認証は主張しません。",
+  factory:"仕様、生産、書類は生産部門と確認し、注文前に書面で確定します。品目と数量を送ってください。",
+  contact:"WhatsApp "+WA_TEXT+" が最速です。このページの問い合わせフォームも使えます。",
+  size:extra,
+  unknown:"推測で答えたくないので、製品と数量をWhatsApp（"+WA_TEXT+"）か問い合わせフォームで送ってください。正確に確認します。"}};
+ return T[lang]||T.en;
+}
+
+/* ---------- site-scoped product topics ---------- */
+/* sites: hosts the topic may answer on. Scoping stops e.g. the glove
+   cut-resistant answer leaking onto the towel site. */
+var TOPICS=[
+ {sites:["cmgloves.cn"],re:/cut.resist|cut proof|防割|방절|耐切創/i,a:{
+  en:"Our string knit gloves are NOT cut-resistant. They are for general handling, grip and comfort. If your job needs cut protection, tell us on WhatsApp and we will confirm honestly what we can supply.",
+  zh:"线手套不防割，用于一般搬运、抓握和舒适佩戴。需要防割的话WhatsApp告诉我们，我们如实确认能供什么。",
+  ko:"면장갑은 방절 기능이 없습니다. 일반 작업과 그립용입니다.",
+  ja:"軍手は耐切創ではありません。一般作業とグリップ用です。"}},
+ {sites:["cmgloves.cn"],re:/non.?woven|shoe cover|disposable cap|无纺布|鞋套|부직포|不織布/i,a:{
+  en:"Yes — disposable non-woven shoe covers and caps are in our range, together with string knit gloves. Send the item and quantity for a quote.",
+  zh:"有——无纺布一次性鞋套、帽子和线手套都有。发品类和数量报价。",
+  ko:"네, 일회용 부직포 신발커버와 캡, 면장갑을 공급합니다. 품목과 수량을 보내주세요.",
+  ja:"はい、不織布使い捨てシューズカバーとキャップ、軍手があります。品目と数量をどうぞ。"}},
+ {sites:["cmgloves.cn"],re:/material|材质|재질|素材/i,a:{
+  en:"String knit gloves: cotton, polyester-cotton and nylon, in different weights. Send the weight/type and quantity and we will confirm.",
+  zh:"线手套有棉纱、涤棉、尼龙，多种克重。发克重/种类和数量确认。",
+  ko:"면장갑: 면, 폴리면, 나일론 다양한 중량.",
+  ja:"軍手：綿、ポリ綿、ナイロン各種重量。"}},
+ {sites:["qizhonggj.cn"],re:/gsm|克重|그램|目付/i,a:{
+  en:"Tell us your target GSM (or weight per piece) together with the size and quantity, and we will confirm the specification and price with our production department. We confirm the exact figure in the quote rather than guessing here.",
+  zh:"把目标克重（或单条重量）连同尺寸、数量发过来，我们和生产部沟通确认规格和价格。准确数字在报价里确认，这里不乱报。",
+  ko:"목표 GSM(또는 개당 중량)과 사이즈, 수량을 보내주시면 사양과 가격을 생산부와 확인해 드립니다.",
+  ja:"目標GSM（または1枚の重量）とサイズ、数量を送ると、仕様と価格を生産部門と確認します。"}},
+ {sites:["qizhonggj.cn"],re:/bedding|bed sheet|duvet|pillow|bathrobe|linen|床品|床单|被套|枕套|浴袍|布草|침구|목욕가운|寝具|バスローブ/i,a:{
+  en:"Yes — besides towels we supply hotel linen: bedding sets, bathrobes and textile sets. Send the items, sizes and quantities and we will quote them together.",
+  zh:"有——除了毛巾，我们还供酒店布草：床品套件、浴袍和纺织套装。发品类、尺寸和数量，一起报价。",
+  ko:"네, 타월 외에도 침구 세트, 목욕가운 등 호텔 린넨을 공급합니다. 품목, 사이즈, 수량을 보내주세요.",
+  ja:"はい、タオル以外に寝具セット、バスローブなどホテルリネンも供給します。品目、サイズ、数量をどうぞ。"}},
+ {sites:["qizhonggj.cn"],re:/face towel|hand towel|面巾|手巾|페이스 타월|フェイスタオル/i,a:{
+  en:"A face towel is the smaller one for the face; a hand towel is larger for hands. Send your target sizes and quantities and we will confirm the exact specification in the quote.",
+  zh:"面巾小、擦脸用；手巾大、擦手用。发目标尺寸和数量，准确规格在报价里确认。",
+  ko:"페이스 타월은 얼굴용으로 작고, 핸드 타월은 손용으로 더 큽니다. 목표 사이즈와 수량을 보내주세요.",
+  ja:"フェイスタオルは顔用で小さく、ハンドタオルは手用で大きめです。希望サイズと数量をどうぞ。"}},
+ {sites:["huosidun.com.cn"],re:/skf|nsk|timken|fag|brand|品牌|브랜드|ブランド/i,a:{
+  en:"We do not supply SKF or other branded bearings, and we do not label our bearings with those brands. Send the model number or dimensions and quantity, and we will quote the equivalent specification.",
+  zh:"我们不供 SKF 等品牌轴承，也不贴牌。发型号或尺寸+数量，我们按同等规格报价。",
+  ko:"SKF 등 브랜드 베어링은 공급하지 않으며 상표를 붙이지 않습니다. 모델 번호나 치수와 수량을 보내주시면 동등 사양으로 견적 드립니다.",
+  ja:"SKFなどのブランドベアリングは供給せず、ブランド表示もしません。型番や寸法と数量を送ると同等仕様で見積もりします。"}},
+ {sites:["huosidun.com.cn"],re:/precision|p0|p5|p6|精度|정밀/i,a:{
+  en:"Precision grade depends on the model. Send the model number, the grade you need and quantity, and we will confirm with our production department.",
+  zh:"精度等级看型号。发型号、需要的等级和数量，我们和生产部沟通确认。",
+  ko:"정밀도는 모델에 따라 다릅니다. 모델 번호와 필요한 등급, 수량을 보내주세요.",
+  ja:"精度は型番によります。型番と必要な等級、数量を送ってください。"}},
+ {sites:["huosidun.com.cn"],re:/\b6[0-9]{3}\b|\b7[0-9]{3}\b|model number|outer diameter|inner diameter|型号|外径|内径|모델 번호|외경|型番|外径/i,a:{
+  en:"Send the full bearing model number and quantity on WhatsApp (outer diameter up to 600 mm) and we will confirm availability and an exact price. MOQ 50 pcs per model.",
+  zh:"WhatsApp发完整轴承型号和数量（外径最大600mm），我们确认有没有货和准确价。每型号50件起订。",
+  ko:"베어링 모델 번호 전체와 수량을 WhatsApp으로 보내주세요(외경 최대 600mm). 모델당 최소 50개입니다.",
+  ja:"ベアリング型番全体と数量をWhatsAppで送ってください（外径最大600mm）。1型番50個からです。"}},
+ {sites:["jishto.cn"],re:/wash|machine wash|机洗|水洗|세탁|洗濯/i,a:{
+  en:"Do not machine wash safety shoes. Wipe with a damp cloth and air dry in the shade.",
+  zh:"安全鞋不要机洗，湿布擦净、阴干即可。",
+  ko:"안전화는 세탁기 사용 금지, 젖은 천으로 닦아 그늘에서 건조하세요.",
+  ja:"安全靴は洗濯機不可、湿らせた布で拭いて陰干ししてください。"}},
+ {sites:["jishto.cn"],re:/size|eu ?3|eu ?4|尺码|사이즈|サイズ/i,a:{
+  en:"Sizes EU 38-46. Send the model and the size breakdown with your quantity and we will confirm availability.",
+  zh:"尺码 EU 38–46。发型号和各尺码数量，我们确认有没有货。",
+  ko:"사이즈 EU 38-46. 모델과 사이즈별 수량을 보내주세요.",
+  ja:"サイズEU 38-46。型番とサイズ別数量を送ってください。"}},
+ {sites:["jishto.cn"],re:/waterproof|anti.?slip|steel toe|composite|防水|防滑|钢头|방수|防水/i,a:{
+  en:"Waterproofing, slip resistance and toe-cap type depend on the model. Send the model (or a photo) and your use scene, and we will confirm the exact specification with our production department before quoting.",
+  zh:"防水、防滑和鞋头类型看型号。发型号（或照片）和使用场景，报价前我们和生产部沟通确认准确规格。",
+  ko:"방수, 미끄럼 방지, 토캡 종류는 모델에 따라 다릅니다. 모델과 사용 장면을 보내주세요.",
+  ja:"防水、防滑、先芯の種類は型番によります。型番と使用場面を送ってください。"}},
+ {sites:["cmvest.cn"],re:/\bpu\b|pvc|material|材质|재질|素材/i,a:{
+  en:"Rain gear is available in PU and PVC. As a rule PU is softer and lighter, PVC is tougher and usually cheaper. Tell us the item and quantity and we will confirm which suits your use.",
+  zh:"雨具 PU 和 PVC 都有。一般 PU 更软更轻，PVC 更耐用、通常更便宜。发品类和数量，我们确认哪种适合你的用途。",
+  ko:"우비는 PU와 PVC 모두 가능합니다. PU는 부드럽고 가볍고, PVC는 튼튼하고 보통 더 저렴합니다.",
+  ja:"レイン用品はPUとPVC両方あります。PUは柔らかく軽く、PVCは丈夫で通常安いです。"}},
+ {sites:["cmvest.cn"],re:/apron|sleeve|围裙|套袖|앞치마|토시|エプロン|アームカバー/i,a:{
+  en:"Yes — aprons and sleeve covers are in our rain-gear range, together with rain boots and raincoats. Send the item, size and quantity for a quote.",
+  zh:"有——围裙、套袖和雨靴、雨衣都有。发品类、尺码和数量报价。",
+  ko:"네, 앞치마와 토시, 장화, 우비를 공급합니다. 품목, 사이즈, 수량을 보내주세요.",
+  ja:"はい、エプロンとアームカバー、長靴、レインコートがあります。品目、サイズ、数量をどうぞ。"}},
+ {sites:["qdlash.cn"],re:/glue|adhesive|eyeliner|胶水|眼线|접착제|아이라이너|接着剤|アイライナー/i,a:{
+  en:"We supply false eyelashes only — we do not supply lash glue or eyeliner. Send the lash style and quantity and we will quote the lashes.",
+  zh:"我们只供假睫毛，不做胶水和眼线液。发睫毛款式和数量，我们报睫毛的价。",
+  ko:"인조 속눈썹만 공급합니다. 접착제와 아이라이너는 취급하지 않습니다.",
+  ja:"つけまつげのみ供給します。接着剤とアイライナーは扱いません。"}},
+ {sites:["qdlash.cn"],re:/private label|own brand|packaging|自有品牌|包装|자체 브랜드|プライベートラベル/i,a:{
+  en:"Private-label packaging is confirmed per style and quantity. Send the style, quantity and your packaging idea and we will check with our production department.",
+  zh:"自有品牌包装按款式和数量确认。发款式、数量和包装想法，我们和生产部沟通确认。",
+  ko:"자체 브랜드 포장은 스타일과 수량별로 확인합니다. 스타일과 수량을 보내주세요.",
+  ja:"プライベートラベル包装はスタイルと数量ごとに確認します。スタイルと数量を送ってください。"}},
+ {sites:["qdplasticbox.cn"],re:/fold|nest|stack|折叠|套叠|堆叠|접이식|折りたたみ/i,a:{
+  en:"Folding crates fold flat when empty to save return/storage space, and logistics boxes stack for transport. Send the model or outer dimensions and quantity and we will confirm the exact folded/stacked size.",
+  zh:"折叠箱空箱可折平，省回程和仓储空间；物流箱可堆叠运输。发型号或外尺寸+数量，我们确认准确的折叠/堆叠尺寸。",
+  ko:"접이식 상자는 비었을 때 접어 공간을 절약하고, 물류 박스는 쌓아서 운송할 수 있습니다. 모델이나 외부 치수와 수량을 보내주세요.",
+  ja:"折りたたみ箱は空のとき平らに折れて省スペース、物流箱は積み重ねて輸送できます。型番や外寸と数量をどうぞ。"}},
+ {sites:["qdplasticbox.cn"],re:/load|capacity|weight limit|承重|载重|하중|耐荷重/i,a:{
+  en:"Load capacity depends on the exact model, and we do not quote a figure we have not confirmed. Send the model/size, what you will put in it and the quantity, and we will confirm the rated load with our production department.",
+  zh:"承重看具体型号，没确认的数字我们不乱报。发型号/尺寸、装什么货和数量，我们和生产部沟通确认额定承重。",
+  ko:"하중은 모델에 따라 다르며, 확인되지 않은 수치는 말씀드리지 않습니다. 모델과 용도, 수량을 보내주세요.",
+  ja:"耐荷重は型番によります。未確認の数字は出しません。型番、用途、数量を送ってください。"}},
+ {sites:["qdplasticbox.cn"],re:/pallet|parts bin|sleeve box|托盘|零件盒|围板箱|팔레트|パレット/i,a:{
+  en:"Yes — pallets, parts bins and sleeve boxes are in our range, together with folding crates and logistics boxes. Send the item, size and quantity for a quote.",
+  zh:"有——托盘、零件盒、围板箱和折叠箱、物流箱都有。发品类、尺寸和数量报价。",
+  ko:"네, 팔레트, 부품함, 슬리브 박스, 접이식 상자, 물류 박스를 공급합니다.",
+  ja:"はい、パレット、部品箱、スリーブボックス、折りたたみ箱、物流箱があります。"}},
+ {sites:["gongzuofu.cmwuzi.com"],re:/logo|embroidery|print|刺绣|印花|자수|刺繍/i,a:{
+  en:"Logo embroidery or printing is confirmed per style and quantity. Send a photo of the style, your logo and the quantity, and we will check with our production department.",
+  zh:"logo刺绣或印花按款式和数量确认。发款式照片、logo和数量，我们和生产部沟通确认。",
+  ko:"로고 자수나 프린트는 스타일과 수량별로 확인합니다. 사진과 로고, 수량을 보내주세요.",
+  ja:"ロゴ刺繍やプリントはスタイルと数量ごとに確認します。写真とロゴ、数量を送ってください。"}},
+ {sites:["cmwuzi.com"],re:/批发|零售|wholesale|retail|도매|卸売/i,a:{
+  en:"Send the item and quantity you need and we will confirm the price for that quantity. For a fast quote use WhatsApp "+WA_TEXT+" or the inquiry form on this page.",
+  zh:"发需要的品类和数量，我们按这个数量确认价格。快速报价用 WhatsApp "+WA_TEXT+" 或本页询价表单。",
+  ko:"필요한 품목과 수량을 보내주시면 그 수량 기준 가격을 확인해 드립니다.",
+  ja:"必要な品目と数量を送ると、その数量での価格を確認します。"}},
+ {sites:["qdwholesale.cn"],re:/gym|home|commercial|健身房|家用|商用|헬스장|ジム/i,a:{
+  en:"Tell us whether it is for home or commercial gym use, plus the item and quantity, and we will confirm the suitable specification and price with our production department.",
+  zh:"告诉我们家用还是健身房商用，再发品类和数量，我们和生产部沟通确认合适的规格和价格。",
+  ko:"가정용인지 헬스장 상업용인지와 품목, 수량을 알려주시면 적합한 사양과 가격을 확인해 드립니다.",
+  ja:"家庭用かジム用かと品目、数量を教えてください。適した仕様と価格を確認します。"}}
+];
+
+var RULES=[
+ [/factory|manufacturer|are you.*(make|produce)|工厂|厂家|生产厂家|공장|工場/i,"factory"],
+ [/certif|test report|standard|认证|检测|证书|인증|시험|認証|規格/i,"cert"],
+ [/\bship|\bshipping|freight|delivery|\bfob\b|\bcif\b|\bexw\b|运费|发货|物流|배송|운임|送料|配送/i,"ship"],
+ [/price|cost|how much|quote|quotation|多少钱|价格|报价|가격|견적|価格|見積もり/i,"price"],
+ [/\bpay|deposit|t\/t|付款|定金|支付|결제|계약금|支払い|手付/i,"pay"],
+ [/moq|minimum|起订|最小订单|최소|最低/i,"moq"],
+ [/sample|样品|샘플|サンプル/i,"sample"],
+ [/logo|\boem\b|\bcustom|定制|맞춤|カスタム/i,"custom"],
+ [/lead time|how long|交期|多久|납기|納期/i,"lead"],
+ [/whatsapp|contact|email|联系|电话|연락|連絡/i,"contact"],
+ [/size|colour|color|dimension|尺码|尺寸|颜色|사이즈|색상|サイズ|色/i,"size"]
+];
+
+function answerFor(host,lang,text){
+ lang=String(lang||"en").toLowerCase().slice(0,2);
+ if(!/^(en|zh|ko|ja)$/.test(lang))lang="en";
+ host=String(host||"").toLowerCase().replace(/^www\./,"");
+ var s=siteFor(host),t=texts(s,lang),q=String(text||"");
+ for(var j=0;j<TOPICS.length;j++){
+  if(TOPICS[j].sites.indexOf(host)>=0&&TOPICS[j].re.test(q))return pick(TOPICS[j].a,lang);
+ }
+ for(var i=0;i<RULES.length;i++){
+  if(RULES[i][0].test(q)){
+   var k=RULES[i][1];
+   if(k==="moq")return pick(s.moq,lang);
+   if(k==="sample")return t.a[1];
+   if(k==="custom")return t.a[2];
+   if(k==="lead")return t.a[3];
+   return t[k];
+  }
+ }
+ return t.unknown;
+}
+
+/* ---------- browser widget (light, friendly, "A" avatar) ---------- */
+function build(){
+ if(document.getElementById("anna-ai-css"))return;
+ var old=document.getElementById("faq-assistant"); if(old&&old.remove)old.remove();
+ var host=location.hostname.toLowerCase().replace(/^www\./,"");
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ if(!/^(en|zh|ko|ja)$/.test(lang))lang="en";
+ var s=siteFor(host),t=texts(s,lang);
+
+ var legacy=document.getElementById("cm-chat");
+ if(legacy&&legacy.remove)legacy.remove();
+ var legacyPanel=document.getElementById("anna-panel");
+ if(legacyPanel&&legacyPanel.remove)legacyPanel.remove();
+
+ var css="#faq-assistant{position:fixed;left:16px;bottom:16px;z-index:9998;font-family:inherit}"
+ +"#cm-chat{display:none!important}"
+ +"#faq-btn{display:flex;align-items:center;gap:9px;background:#fff;color:#7a4a21;border:1.5px solid #f3d9bd;border-radius:999px;padding:8px 18px 8px 8px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(180,120,60,.22);transition:transform .18s ease;position:relative}"
+ +"#faq-btn:hover{transform:translateY(-2px)}"
+ +"#faq-ava{position:relative;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#ffd9a0,#ffb37a);color:#7a4a21;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;flex:none}"
+ +"#faq-ava::after{content:'';position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:#25d366;border:2px solid #fff}"
+ +"#faq-panel{display:none;width:min(340px,88vw);background:#fffdf9;color:#4a3721;border:1px solid #f3e2cc;border-radius:20px;box-shadow:0 18px 48px rgba(150,100,50,.25);overflow:hidden;margin-bottom:12px;transform-origin:bottom left;animation:faqIn .28s cubic-bezier(.2,.9,.3,1.2)}"
+ +"@keyframes faqIn{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}"
+ +"#faq-head{background:linear-gradient(135deg,#fff3e2,#ffe7cf);color:#6b4423;padding:14px 16px;display:flex;gap:12px;align-items:center}"
+ +"#faq-head .ava{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#ffd9a0,#ffb37a);color:#7a4a21;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;flex:none;box-shadow:inset 0 0 0 2px #fff}"
+ +"#faq-head .nm{font-weight:800;font-size:15px}#faq-head .on{font-size:12px;color:#2e9e5b;margin-top:2px}"
+ +"#faq-close{margin-left:auto;background:none;border:0;color:#a97c50;font-size:20px;line-height:1;cursor:pointer;padding:6px}"
+ +"#faq-body{padding:16px 16px 6px;background:linear-gradient(180deg,#fffaf3,#fff);max-height:46vh;overflow-y:auto}"
+ +"#faq-hello{background:#fff;border:1px solid #f3e2cc;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.55;box-shadow:0 2px 8px rgba(180,120,60,.08)}"
+ +".faq-q{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid #f0dcbf;border-radius:999px;padding:9px 15px;margin:8px 0;font-size:13.5px;cursor:pointer;color:#8a5a2b;font-weight:600;transition:all .15s ease}"
+ +".faq-q:hover{border-color:#ffb37a;background:#fff6ea;transform:translateX(3px)}"
+ +"#faq-ans{display:none;background:#fff3e2;border-radius:4px 16px 16px 16px;padding:11px 13px;font-size:13.5px;line-height:1.6;margin:10px 0 4px}"
+ +"#faq-row{display:flex;gap:8px;margin:12px 16px 0}"
+ +"#faq-input{flex:1;border:1.5px solid #f0dcbf;border-radius:999px;padding:10px 14px;font-size:13.5px;outline:none;min-width:0;background:#fff;color:#4a3721}"
+ +"#faq-input:focus{border-color:#ffb37a}"
+ +"#faq-send{background:#f59e5c;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:13.5px}"
+ +".faq-cta{display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#2be07a,#1eb85c);color:#fff;font-weight:800;border-radius:999px;padding:13px;margin:12px 16px 16px;text-decoration:none;font-size:14.5px;box-shadow:0 8px 20px rgba(37,211,102,.35)}"
+ +"#faq-dot{position:absolute;top:-4px;right:-4px;width:20px;height:20px;border-radius:50%;background:#e63946;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;animation:faqPulse 1.6s infinite}"
+ +"@keyframes faqPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}";
+ var st=document.createElement("style");st.id="anna-ai-css";st.textContent=css;
+ document.head.appendChild(st);
+
+ function el(tag,id,cls,text){
+  var e=document.createElement(tag);
+  if(id)e.id=id; if(cls)e.className=cls;
+  if(text!=null)e.textContent=text;
+  return e;
+ }
+ var wrap=el("div","faq-assistant");
+ var panel=el("div","faq-panel");
+ var head=el("div","faq-head");
+ head.appendChild(el("div",null,"ava","A"));
+ var headTx=el("div");
+ headTx.appendChild(el("div",null,"nm",t.name));
+ headTx.appendChild(el("div",null,"on","● "+t.online));
+ head.appendChild(headTx);
+ var closeBtn=el("button","faq-close",null,"×");
+ closeBtn.type="button"; closeBtn.setAttribute("aria-label",t.close);
+ head.appendChild(closeBtn);
+ panel.appendChild(head);
+
+ var body=el("div","faq-body");
+ body.appendChild(el("div","faq-hello",null,t.hello));
+ var qs=el("div","faq-qs");
+ var ans=el("div","faq-ans");
+ body.appendChild(qs); body.appendChild(ans);
+ panel.appendChild(body);
+
+ var row=el("div","faq-row");
+ var input=el("input","faq-input"); input.type="text"; input.placeholder=t.ph;
+ input.setAttribute("aria-label",t.ph);
+ var send=el("button","faq-send",null,t.send); send.type="button";
+ row.appendChild(input); row.appendChild(send);
+ panel.appendChild(row);
+
+ var cta=el("a","cm-chat-wa","faq-cta",t.cta);
+ cta.href=WA; cta.target="_blank"; cta.rel="noopener";
+ panel.appendChild(cta);
+
+ var btn=el("button","faq-btn"); btn.type="button";
+ btn.setAttribute("aria-label",t.open);
+ btn.appendChild(el("span","faq-ava",null,"A"));
+ btn.appendChild(el("span",null,null,t.open));
+ btn.appendChild(el("span","faq-dot",null,"1"));
+
+ wrap.appendChild(panel); wrap.appendChild(btn);
+ document.body.appendChild(wrap);
+
+ function setOpen(open){
+  panel.style.display=open?"block":"none";
+  if(wrap.classList)wrap.classList.toggle("uni-open",open);
+  if(open){var dot=document.getElementById("faq-dot");if(dot&&dot.remove)dot.remove();}
+ }
+ function toggle(){setOpen(panel.style.display!=="block");}
+ btn.addEventListener("click",toggle);
+ closeBtn.addEventListener("click",function(){setOpen(false);});
+ document.addEventListener("anna:toggle",toggle);
+ document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&panel.style.display==="block")setOpen(false);
+ });
+
+ /* side-rail Anna buttons (qdwholesale #anna-btn, qdlash .anna-btn).
+    uni-rail's .u-anna is deliberately NOT hooked: it already toggles
+    #faq-panel itself, hooking it would double-toggle. */
+ if(document.querySelectorAll){
+  var railBtns=document.querySelectorAll(".anna-btn,#anna-btn");
+  for(var i=0;i<railBtns.length;i++){
+   (function(b){
+    if(b===btn||(b.dataset&&b.dataset.annaAiBound))return;
+    if(b.dataset)b.dataset.annaAiBound="1";
+    b.onclick=null; /* kill legacy panel toggle (qdwholesale/qdlash) */
+    b.addEventListener("click",toggle);
+   })(railBtns[i]);
+  }
+ }
+
+ function show(txt){
+  ans.style.display="block"; ans.textContent="…";
+  setTimeout(function(){ans.textContent=txt;},350);
+ }
+ t.q.forEach(function(q,i){
+  var b=el("button",null,"faq-q",q); b.type="button";
+  b.addEventListener("click",function(){show(t.a[i]);});
+  qs.appendChild(b);
+ });
+ function ask(){
+  var v=(input.value||"").trim(); if(!v)return;
+  show(answerFor(host,lang,v)); input.value="";
+ }
+ send.addEventListener("click",ask);
+ input.addEventListener("keydown",function(e){if(e.key==="Enter")ask();});
+
+ if(typeof window!=="undefined"){
+  window.AnnaAI={toggle:toggle,open:function(){setOpen(true);},
+   close:function(){setOpen(false);},site:host,
+   answer:function(text){return answerFor(host,lang,text);}};
+ }
+}
+
+if(typeof document!=="undefined"&&typeof location!=="undefined"){
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);
+ else build();
+}
+if(typeof module!=="undefined"&&module.exports){
+ module.exports={SITE:SITE,answerFor:answerFor,siteFor:siteFor,texts:texts};
+}
+})();
