@@ -703,3 +703,54 @@ function build(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
 })();
+
+/* rail-pos2-20261229b: leader position spec. Desktop: right side,
+   middle slightly below center, vertical. Mobile: bottom bar with
+   WhatsApp+Inquiry (Korean: Kakao+Inquiry), Anna circle above-left
+   of the bar, back-to-top above-right. Korean pages: Kakao replaces
+   WhatsApp. Applies to #uni-rail and .side-rail. */
+(function(){
+function fix(){
+ var rail=document.getElementById("uni-rail")||document.querySelector(".side-rail");
+ if(!rail||rail.dataset.pos2)return; rail.dataset.pos2="1";
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ var isKo=(lang==="ko")||/(^|\/)ko(\/|$)/.test(location.pathname);
+ if(isKo){var wa=rail.querySelector(".u-wa,.side-btn.wa");if(wa)wa.remove();}
+ var css=
+ "#uni-rail,.side-rail{right:16px!important;left:auto!important;top:58%!important;bottom:auto!important;transform:translateY(-50%)!important;flex-direction:column!important}"
+ +"@media(max-width:640px){"
+ +"body{padding-bottom:84px!important}"
+ +"#uni-rail,.side-rail{left:0!important;right:0!important;top:auto!important;bottom:0!important;transform:none!important;flex-direction:row!important;gap:10px!important;padding:10px 12px calc(10px + env(safe-area-inset-bottom))!important;background:rgba(255,255,255,.97)!important;box-shadow:0 -6px 24px rgba(0,0,0,.18)!important;align-items:stretch!important}"
+ +"#uni-rail .u-wa,#uni-rail .u-kakao,#uni-rail .u-inq,.side-rail .side-btn.wa,.side-rail .side-btn.kakao,.side-rail .side-btn.quote{flex:1 1 0!important;width:auto!important;max-width:none!important;min-width:0!important;height:52px!important;min-height:52px!important;max-height:52px!important;border-radius:26px!important;flex-direction:row!important;gap:8px!important}"
+ +"#uni-rail .u-wa .u-lb,#uni-rail .u-kakao .u-lb,#uni-rail .u-inq .u-lb{font-size:14px!important}"
+ +"#uni-rail svg{width:22px!important;height:22px!important}"
+ +".side-rail .side-btn .ic{width:auto!important;height:auto!important;flex:none!important}"
+ +".side-rail .side-btn .ic svg{width:22px!important;height:22px!important}"
+ +".side-rail .side-btn.wa .lb,.side-rail .side-btn.kakao .lb,.side-rail .side-btn.quote .lb{display:block!important;position:static!important;opacity:1!important;transform:none!important;background:none!important;box-shadow:none!important;color:inherit!important;font-size:14px!important;padding:0!important;white-space:nowrap!important}"
+ +"#uni-rail .u-anna,.side-rail .side-btn.anna-btn{position:fixed!important;left:12px!important;right:auto!important;bottom:84px!important;width:52px!important;height:52px!important;min-width:52px!important;max-width:52px!important;flex:none!important;border-radius:50%!important;z-index:9999!important}"
+ +"#uni-rail .u-top,.side-rail .side-btn.top-btn{position:fixed!important;right:12px!important;left:auto!important;bottom:84px!important;width:52px!important;height:52px!important;min-width:52px!important;max-width:52px!important;flex:none!important;border-radius:50%!important;z-index:9999!important}"
+ +".side-rail .side-btn.anna-btn .lb,.side-rail .side-btn.top-btn .lb{display:none!important}"
+ +"#cm-chat.uni-open{bottom:148px!important;right:12px!important}"
+ +"#faq-assistant.uni-open{bottom:148px!important;right:12px!important}"
+ +"#anna-panel{bottom:148px!important;right:12px!important}"
+ +"}";
+ var st=document.createElement("style");st.id="rail-pos2-css";st.textContent=css;document.head.appendChild(st);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+})();
+/* rail-ja-line-20261229b: Japanese pages WhatsApp slot -> LINE */
+(function(){
+function fix(){
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ var isJa=(lang==="ja")||/(^|\/)ja(\/|$)/.test(location.pathname);
+ if(!isJa)return;
+ var rail=document.getElementById("uni-rail")||document.querySelector(".side-rail");
+ if(!rail||rail.dataset.jaline)return; rail.dataset.jaline="1";
+ var wa=rail.querySelector(".u-wa,.side-btn.wa"); if(!wa)return;
+ wa.setAttribute("href","https://line.me/ti/p/SuaUD-_WUW");
+ wa.setAttribute("aria-label","LINE"); wa.setAttribute("title","LINE");
+ wa.style.background="#06c755"; wa.style.color="#fff";
+ var lb=wa.querySelector(".u-lb,.lb"); if(lb)lb.textContent="LINE";
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+})();
