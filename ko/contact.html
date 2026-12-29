@@ -156,7 +156,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
             <div class="contact-form">
                 <h3 style="color:var(--secondary-color);margin-bottom:8px">문의 보내기</h3>
                 <p style="color:var(--text-light);font-size:14px;margin-bottom:22px">제품, 크기, 재질, 수량을 알려주세요. 24시간 이내에 답변드립니다.</p>
-                <section class="cm-quote-check" data-cm-batch1><h2>더 빠르고 정확한 견적을 위해 다음을 포함해 주세요:</h2><ul><li>모델 번호 또는 내경×외경×폭</li><li>수량 구간</li><li>용도 / 장비</li><li>목표 시장</li></ul><p class="cm-qn">아직 정하지 못한 항목이 있나요? 가진 정보를 먼저 보내 주세요. 나머지는 문의 시 확인해 드립니다.</p></section><form id="enquiryForm" method="post" action="https://formspree.io/f/xzeearno" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/ko/contact.html">
+                <section class="cm-quote-check" data-cm-batch1><h2>더 빠르고 정확한 견적을 위해 다음을 포함해 주세요:</h2><ul><li>모델 번호 또는 내경×외경×폭</li><li>수량 구간</li><li>용도 / 장비</li><li>목표 시장</li></ul><p class="cm-qn">아직 정하지 못한 항목이 있나요? 가진 정보를 먼저 보내 주세요. 나머지는 문의 시 확인해 드립니다.</p></section><form id="enquiryForm" method="post" action="https://www.cmwuzi.com/api/inquiry" data-external-form="pending-confirmation" data-notify-email="zzq@huosidun.com.cn"><input type="hidden" name="source" value="轴承询盘 · https://huosidun.com.cn/ko/contact.html">
 <input type="hidden" name="_subject" value="轴承询盘 · huosidun.com.cn">
                         <input type="hidden" name="action" value="huosidun_lead">
                         <input type="hidden" name="form_source" value="contact_en">
@@ -221,7 +221,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <div class="sub-bar-in">
 <h2>구독하기</h2>
 <p class="sub-lede">새로운 베어링 라인업, 구매 가이드, 도매 소식을 월 1–2회 받아보세요. 스팸은 없습니다.</p>
-<form class="sub-form" action="https://formspree.io/f/moewqqke" method="POST">
+<form class="sub-form" action="https://www.cmwuzi.com/api/inquiry" method="POST">
 <input type="email" name="email" dir="ltr" placeholder="이메일 주소" required aria-label="Email address">
 <input type="text" name="name" placeholder="이름 / 회사 (선택)" aria-label="Name or company (optional)">
 <input type="hidden" name="source_site" value="huosidun">
@@ -327,7 +327,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'applicatio
 })();
 </script>
 <script src="../en/assets/js/site-filter.js"></script>
-<script src="../en/assets/js/main.js?v=20261219c" defer></script>
+<script src="../en/assets/js/main.js?v=20261229u" defer></script>
 
 <style>
 .cm-chat{position:fixed;right:24px;bottom:260px;z-index:10000;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
@@ -402,7 +402,7 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
   var err = root.querySelector(".cm-chat-err");
   done.hidden = true; err.hidden = true;
   if (!msg.value.trim()) { msg.focus(); return; }
-  fetch("https://formspree.io/f/xzeearno", {
+  fetch("https://www.cmwuzi.com/api/inquiry", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({ message: msg.value, contact: ct.value, _subject: "轴承询盘·网站聊天", source: "轴承询盘 · " + location.origin, page: location.href })

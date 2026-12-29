@@ -602,3 +602,104 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     });
   }catch(e){}
 })();
+
+/* uni-rail-20261229: unified right floating rail, same size/order on
+   jishto.cn / qizhonggj.cn / huosidun.com.cn / cmgloves.cn.
+   Order top->bottom: WhatsApp, [KakaoTalk on Korean pages], Inquiry,
+   Anna AI, Back to top. 56px desktop / 52px mobile, gap 12px.
+   Reuses existing WA link, cm-chat inquiry panel, Anna faq panel and
+   Kakao QR popup where present; hides the old float-rail/floatbar/
+   float-btns, the left Anna pill and the separate cm-chat button.
+   Do not remove: generators clone pages that load this site.js/main.js. */
+(function(){
+function build(){
+ if(document.getElementById("uni-rail"))return;
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ var isKo=(lang==="ko")||/(^|\/)ko(\/|$)/.test(location.pathname);
+ var L={
+  en:{inq:"Inquiry",anna:"Anna AI",top:"Back to top",kakao:"KakaoTalk"},
+  zh:{inq:"询价",anna:"Anna AI",top:"回到顶部",kakao:"KakaoTalk"},
+  ko:{inq:"문의",anna:"Anna AI",top:"맨 위로",kakao:"KakaoTalk"},
+  ja:{inq:"見積もり",anna:"Anna AI",top:"トップへ",kakao:"KakaoTalk"}};
+ var t=L[lang]||L.en;
+ var host=location.hostname.replace(/^www\./,"");
+ var qr="https://cmgloves.cn/assets/kakaotalk-qr-480.webp"; /* binary QR cannot go through github push-files; same-company glove site hosts cmAnna QR */
+ var css="#uni-rail{position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;flex-direction:column;gap:12px;align-items:center}"
+ +"#uni-rail a,#uni-rail button{width:56px;height:56px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:0;cursor:pointer;text-decoration:none;font-family:inherit;box-shadow:0 8px 24px rgba(0,0,0,.28),0 0 0 2px rgba(255,255,255,.85);padding:0}"
+ +"#uni-rail svg{width:24px;height:24px;display:block;flex:none}"
+ +"#uni-rail .u-lb{font-size:9px;font-weight:700;line-height:1;letter-spacing:.02em}"
+ +"#uni-rail .u-wa{background:#25d366;color:#fff}"
+ +"#uni-rail .u-kakao{background:#fee500;color:#3a1d1d}"
+ +"#uni-rail .u-inq{background:#0e4d7a;color:#fff}"
+ +"#uni-rail .u-anna{background:#123a66;color:#ffd166}"
+ +"#uni-rail .u-anna .u-a{font-size:20px;font-weight:900;line-height:1}"
+ +"#uni-rail .u-top{background:#17191c;color:#fff;font-size:22px;line-height:1}"
+ +".float-rail,.floatbar,.float-btns,.kakao-fab,#faq-btn{display:none!important}"
+ +"#cm-chat .cm-chat-btn{display:none!important}"
+ +"#cm-chat.uni-open{display:block!important;position:fixed;right:84px;bottom:16px;left:auto;z-index:10001}"
+ +"#faq-assistant.uni-open{left:auto!important;right:84px!important;bottom:16px!important;z-index:10001!important}"
+ +"#faq-assistant.uni-open #faq-panel{margin-bottom:0}"
+ +"#uni-kakao-pop{position:fixed;inset:0;z-index:10002;display:none;align-items:center;justify-content:center;background:rgba(15,42,74,.55);padding:20px}"
+ +"#uni-kakao-pop.open{display:flex}"
+ +"#uni-kakao-pop .uni-k-card{position:relative;background:#fff;border-radius:16px;padding:28px 26px 22px;text-align:center;max-width:320px;width:100%;box-shadow:0 18px 50px rgba(0,0,0,.3);color:#222}"
+ +"#uni-kakao-pop img{width:220px;max-width:100%;height:auto;display:block;margin:0 auto 12px}"
+ +"#uni-kakao-pop .uni-k-close{position:absolute;top:6px;right:10px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#666;padding:8px}"
+ +"@media(max-width:640px){#uni-rail{right:10px;bottom:12px;gap:10px}#uni-rail a,#uni-rail button{width:52px;height:52px}"
+ +"#cm-chat.uni-open{right:72px;bottom:12px}#faq-assistant.uni-open{right:72px!important;bottom:12px!important}}";
+ var st=document.createElement("style");st.id="uni-rail-css";st.textContent=css;document.head.appendChild(st);
+ var waHref="https://wa.me/8618300232331";
+ var oldWa=document.querySelector(".float-rail a.wa,.floatbar a.fb-wa,.float-btns a.whatsapp-btn");
+ if(oldWa&&oldWa.getAttribute("href"))waHref=oldWa.getAttribute("href");
+ var waSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>';
+ var kakaoSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 5.9 2 10.6c0 2.7 1.4 5.1 3.6 6.6-.1 1-.6 2.5-1.4 3.4 0 0 2.6.1 4.8-1.3.9.3 1.9.4 3 .4 5.5 0 10-3.9 10-8.6S17.5 2 12 2z" fill="currentColor"/></svg>';
+ var inqSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>';
+ var rail=document.createElement("div");rail.id="uni-rail";rail.setAttribute("aria-label","Quick actions");
+ var html='<a class="u-wa" href="'+waHref+'" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">'+waSvg+'<span class="u-lb">WhatsApp</span></a>';
+ if(isKo)html+='<button type="button" class="u-kakao" aria-label="'+t.kakao+' cmAnna" title="'+t.kakao+' cmAnna">'+kakaoSvg+'<span class="u-lb">Kakao</span></button>';
+ html+='<button type="button" class="u-inq" aria-label="'+t.inq+'" title="'+t.inq+'">'+inqSvg+'<span class="u-lb">'+t.inq+'</span></button>'
+ +'<button type="button" class="u-anna" aria-label="'+t.anna+'" title="'+t.anna+'"><span class="u-a">A</span><span class="u-lb">Anna AI</span></button>'
+ +'<button type="button" class="u-top" aria-label="'+t.top+'" title="'+t.top+'">&#8593;</button>';
+ rail.innerHTML=html;
+ document.body.appendChild(rail);
+ rail.querySelector(".u-top").addEventListener("click",function(){window.scrollTo({top:0,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});});
+ rail.querySelector(".u-anna").addEventListener("click",function(){
+  var wrap=document.getElementById("faq-assistant"),panel=document.getElementById("faq-panel");
+  if(!wrap||!panel)return;
+  var open=panel.style.display!=="block";
+  wrap.classList.toggle("uni-open",open);
+  panel.style.display=open?"block":"none";
+  var dot=document.getElementById("faq-dot");if(dot&&open)dot.remove();
+ });
+ rail.querySelector(".u-inq").addEventListener("click",function(){
+  var chat=document.getElementById("cm-chat");
+  if(chat){
+   var panel=chat.querySelector(".cm-chat-panel");
+   if(panel){var show=panel.hidden;panel.hidden=!show;chat.classList.toggle("uni-open",show);return;}
+  }
+  var q=document.getElementById("quote");
+  if(q){q.scrollIntoView({behavior:"smooth"});return;}
+  var fb=document.querySelector(".floatbar a.fb-quote");
+  var href=fb?fb.getAttribute("href"):null;
+  if(href&&href.charAt(0)!=="#"){location.href=href;return;}
+  var seg=location.pathname.split("/")[1];
+  var prefix=(["en","ja","zh"].indexOf(seg)>=0)?"/"+seg:"";
+  location.href=prefix+"/contact";
+ });
+ var kb=rail.querySelector(".u-kakao");
+ if(kb)kb.addEventListener("click",function(){
+  var pop=document.getElementById("kakao-pop");
+  if(pop){pop.classList.add("open");document.body.style.overflow="hidden";return;}
+  var p=document.getElementById("uni-kakao-pop");
+  if(!p){
+   p=document.createElement("div");p.id="uni-kakao-pop";p.setAttribute("role","dialog");p.setAttribute("aria-label","KakaoTalk");
+   p.innerHTML='<div class="uni-k-card"><button type="button" class="uni-k-close" aria-label="Close">&#10005;</button>'
+    +'<img src="'+qr+'" alt="KakaoTalk QR" width="220" height="220" loading="lazy">'
+    +'<div><b>KakaoTalk</b><br><span>cmAnna (Anna Li)</span><br><small>QR 코드를 스캔하세요</small></div></div>';
+   document.body.appendChild(p);
+   p.addEventListener("click",function(e){if(e.target===p||e.target.classList.contains("uni-k-close")){p.classList.remove("open");document.body.style.overflow="";}});
+  }
+  p.classList.add("open");document.body.style.overflow="hidden";
+ });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",build);else build();
+})();
