@@ -754,3 +754,32 @@ function fix(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
 })();
+
+/* rail-fix3-20261229c: Japanese LINE button uses LINE glyph icon
+   (not WhatsApp icon); mobile quote label smaller so long English
+   text is not truncated (eyelash site). */
+(function(){
+function fix(){
+ var rail=document.getElementById("uni-rail")||document.querySelector(".side-rail");
+ if(!rail||rail.dataset.fix3)return; rail.dataset.fix3="1";
+ var css="@media(max-width:640px){"
+ +".side-rail .side-btn.quote .lb,#uni-rail .u-inq .u-lb{font-size:12.5px!important;line-height:1.15!important;text-align:center!important;overflow-wrap:break-word!important}"
+ +"}";
+ var st=document.createElement("style");st.id="rail-fix3-css";st.textContent=css;document.head.appendChild(st);
+ var q=rail.querySelector(".side-btn.quote .lb,.u-inq .u-lb");
+ if(q&&q.textContent.trim()==="Get a wholesale quote")q.textContent="Get a Quote";
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ var isJa=(lang==="ja")||/(^|\/)ja(\/|$)/.test(location.pathname);
+ if(!isJa)return;
+ var wa=rail.querySelector(".u-wa,.side-btn.wa"); if(!wa)return;
+ var lineSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.3 3 10.4c0 3.7 3.2 6.7 7.6 7.3.3.1.7.2.8.5.1.2.1.6 0 .8l-.3 1.9c-.1.3-.2 1 .9.6 1-.5 5.7-3.4 7.8-5.8 1.4-1.6 2.2-3.3 2.2-5.3C22 6.3 17.5 3 12 3z" fill="#fff"/><text x="12" y="12.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="5.2" font-weight="900" letter-spacing=".2" fill="#06c755">LINE</text></svg>';
+ var ic=wa.querySelector(".ic");
+ if(ic)ic.innerHTML=lineSvg;
+ else{var svg=wa.querySelector("svg");if(svg)svg.outerHTML=lineSvg;}
+ wa.setAttribute("href","https://line.me/ti/p/SuaUD-_WUW");
+ wa.setAttribute("aria-label","LINE"); wa.setAttribute("title","LINE");
+ wa.style.background="#06c755"; wa.style.color="#fff";
+ var lb=wa.querySelector(".u-lb,.lb"); if(lb)lb.textContent="LINE";
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+})();
