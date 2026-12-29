@@ -413,7 +413,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <div class="sub-bar-in">
 <h2>Подписаться</h2>
 <p class="sub-lede">Получайте новые линейки подшипников, руководства по выбору и оптовые новости — один-два раза в месяц, без спама.</p>
-<form class="sub-form" action="https://formspree.io/f/moewqqke" method="POST">
+<form class="sub-form" action="https://www.cmwuzi.com/api/inquiry" method="POST">
 <input type="email" name="email" dir="ltr" placeholder="Ваш адрес электронной почты" required aria-label="Email address">
 <input type="text" name="name" placeholder="Имя / Компания (необязательно)" aria-label="Name or company (optional)">
 <input type="hidden" name="source_site" value="huosidun">
@@ -511,7 +511,7 @@ fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'applicatio
 })();
 </script>
 <script src="../en/assets/js/site-filter.js"></script>
-<script src="../en/assets/js/main.js?v=20261219c" defer></script>
+<script src="../en/assets/js/main.js?v=20261229v" defer></script>
 
 <style>
 .cm-chat{position:fixed;right:24px;bottom:260px;z-index:10000;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
@@ -586,7 +586,7 @@ root.querySelector(".cm-chat-send").addEventListener("click", function () {
   var err = root.querySelector(".cm-chat-err");
   done.hidden = true; err.hidden = true;
   if (!msg.value.trim()) { msg.focus(); return; }
-  fetch("https://formspree.io/f/xzeearno", {
+  fetch("https://www.cmwuzi.com/api/inquiry", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({ message: msg.value, contact: ct.value, _subject: "轴承询盘·网站聊天", source: "轴承询盘 · " + location.origin, page: location.href })
