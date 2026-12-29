@@ -783,3 +783,39 @@ function fix(){
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
 })();
+
+/* rail-icon4-20261229d: leader chose A envelope inquiry icon.
+   WhatsApp official glyph, KakaoTalk official-style (brown bubble +
+   TALK on yellow), LINE official glyph, inquiry = envelope,
+   back-to-top arrow bolder. Applies to #uni-rail and .side-rail. */
+(function(){
+function setIcon(el,svg){
+ if(!el)return;
+ var ic=el.querySelector(".ic");
+ if(ic){ic.innerHTML=svg;return;}
+ var old=el.querySelector("svg");
+ if(old){old.outerHTML=svg;return;}
+ el.insertAdjacentHTML("afterbegin",svg);
+}
+function fix(){
+ var rail=document.getElementById("uni-rail")||document.querySelector(".side-rail");
+ if(!rail||rail.dataset.icon4)return; rail.dataset.icon4="1";
+ var lang=(document.documentElement.lang||"en").toLowerCase().slice(0,2);
+ var isJa=(lang==="ja")||/(^|\/)ja(\/|$)/.test(location.pathname);
+ var waSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>';
+ var kakaoSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5C6.6 2.5 2.2 6.1 2.2 10.5c0 2.8 1.9 5.3 4.7 6.7l-1.2 4.3 4.7-3.1c.5.1 1 .1 1.6.1 5.4 0 9.8-3.6 9.8-8S17.4 2.5 12 2.5z" fill="#3a1d1d"/><text x="12" y="12.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="4.6" font-weight="900" letter-spacing=".1" fill="#fee500">TALK</text></svg>';
+ var lineSvg='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.3 3 10.4c0 3.7 3.2 6.7 7.6 7.3.3.1.7.2.8.5.1.2.1.6 0 .8l-.3 1.9c-.1.3-.2 1 .9.6 1-.5 5.7-3.4 7.8-5.8 1.4-1.6 2.2-3.3 2.2-5.3C22 6.3 17.5 3 12 3z" fill="#fff"/><text x="12" y="12.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="5.2" font-weight="900" letter-spacing=".2" fill="#06c755">LINE</text></svg>';
+ var envSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="currentColor" stroke="none" opacity=".18"/><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>';
+ var topSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5"/><path d="M5 11l7-7 7 7"/></svg>';
+ var wa=rail.querySelector(".u-wa,.side-btn.wa");
+ if(wa&&!isJa)setIcon(wa,waSvg);
+ if(wa&&isJa){setIcon(wa,lineSvg);wa.style.background="#06c755";wa.style.color="#fff";}
+ var kakao=rail.querySelector(".u-kakao,.side-btn.kakao");
+ if(kakao){setIcon(kakao,kakaoSvg);kakao.style.background="#fee500";kakao.style.color="#3a1d1d";}
+ setIcon(rail.querySelector(".u-inq,.side-btn.quote"),envSvg);
+ var top=rail.querySelector(".u-top,.side-btn.top-btn");
+ if(top){for(var i=top.childNodes.length-1;i>=0;i--){if(top.childNodes[i].nodeType===3)top.removeChild(top.childNodes[i]);}setIcon(top,topSvg);
+  var t=top.querySelector("svg");if(t){t.style.width="26px";t.style.height="26px";}}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+})();
