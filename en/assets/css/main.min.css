@@ -19,3 +19,52 @@ p,li,td,th{overflow-wrap:break-word}
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
  #faq-assistant{bottom:calc(76px + env(safe-area-inset-bottom))!important}
 }
+
+/* PILL20261230 Kevin/GOFAIR/dondon: one light space, product inset smaller,
+   big whitespace, pill radius, adaptive long-language text. Do not revert. */
+html,body{overflow-x:clip}
+body{font-size:clamp(15px,1vw+12px,17px)}
+h1{font-size:clamp(28px,4.2vw,52px)!important;line-height:1.12;overflow-wrap:anywhere}
+h2{font-size:clamp(22px,2.6vw,34px);line-height:1.2;overflow-wrap:anywhere}
+h3{overflow-wrap:anywhere}
+:lang(ru) h1,:lang(es) h1,:lang(pt) h1,:lang(fr) h1,:lang(vi) h1{font-size:clamp(25px,3.4vw,42px)!important}
+:lang(ar) h1,:lang(fa) h1,:lang(ur) h1{line-height:1.35}
+.main-header{background:rgba(255,255,255,.97)!important;box-shadow:0 1px 0 #e3ebf5}
+.main-nav .container{padding-top:10px;padding-bottom:10px;gap:14px}
+.logo{color:#0b2a4a!important;white-space:nowrap;font-size:clamp(15px,1.6vw,21px)}
+.logo a{color:#0b2a4a!important}
+.nav-menu{gap:6px!important;margin-left:0!important;flex-wrap:wrap;justify-content:center}
+.nav-menu li a{padding:8px 14px!important;border-radius:999px}
+.nav-menu li.active a,.nav-menu li a:hover{background:#e8f1fc;color:#0b4f9e}
+.lang-btn,.search input{border-radius:999px!important}
+.hero-section{background:linear-gradient(115deg,#f4f9ff 0%,#e7f1fd 55%,#d9ebfd 100%)!important;color:#0b2a4a!important;padding:56px 0 64px!important;min-height:0!important}
+.hero-content{align-items:center!important;gap:48px!important}
+.hero-kicker{border:0!important;background:#fff;border-radius:999px;padding:8px 18px!important;display:inline-block;color:#0b4f9e!important;letter-spacing:.08em;font-size:12px!important;box-shadow:0 4px 18px rgba(11,79,158,.10)}
+.hero-text h1{color:#0b2a4a!important}
+.hero-sub{color:#45617f!important;font-size:clamp(15px,1.4vw,19px)}
+.hero-btn,.btn,.btn-primary,button[type=submit],.hero-btns a{border-radius:999px!important}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+.hero-btns .hero-btn[style]{border-color:#0b4f9e!important;color:#0b4f9e!important;background:#fff!important}
+.hero-queue{position:relative;flex:0 1 46%!important;background:#fff;border-radius:32px;padding:26px;box-shadow:0 24px 60px rgba(11,79,158,.16);min-width:280px}
+.hero-queue img{width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:24px;background:#fff}
+.ht-hot{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:6px;background:rgba(11,42,74,.88);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;cursor:help}
+.ht-hot::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffb020;box-shadow:0 0 0 4px rgba(255,176,32,.35)}
+.ht-hot-d{left:12%;top:16%}.ht-hot-D{right:10%;top:12%}.ht-hot-B{right:14%;bottom:12%}
+.product-card,.news-card,.card,.category-card,.feature-card,.faq-item,details,.form-box,.quote-box,.contact-card{border-radius:24px!important}
+.product-card img,.news-card img,.card img{border-radius:18px}
+input,select{border-radius:999px!important}
+textarea{border-radius:24px!important}
+details{padding:14px 20px}
+footer{background:#0f2c4c!important}
+footer .container{gap:28px}
+.top-info-bar,.top-bar,.wholesale-banner{display:none!important}
+@media(max-width:860px){.hero-content{flex-direction:column;align-items:stretch!important;gap:26px!important}.hero-queue{flex:none!important;width:100%}.hero-section{padding:34px 0 42px!important}.nav-menu{justify-content:flex-start}}
+/* PILL20261230 fix: nav dark on white, hero single inset image not 3-grid */
+.nav-menu li a{color:#23405e!important}
+.nav-menu li.active a{color:#0b4f9e!important}
+.hero-queue{display:block}
+.hero-queue img{display:none!important}
+.hero-queue img:first-of-type{display:block!important;width:100%}
+.main-header .nav-menu li>a,.main-header .nav-menu li a{color:#23405e!important;border-bottom:0!important}
+.main-header .nav-menu li.active>a{color:#0b4f9e!important;background:#e8f1fc}
+.ht-hot-C{left:14%;bottom:12%}
