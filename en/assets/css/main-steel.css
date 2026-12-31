@@ -149,3 +149,17 @@ h1,h2,h3,p,li{overflow-wrap:break-word}
  .site-footer .footer-content{grid-template-columns:1fr;gap:26px}
  .site-footer .footer-section h3{font-size:16px}
 }
+
+/* MILES-RIGHTBOTTOM-20261231: full-bleed hero, text top-left, product right-bottom, top space.
+   Do not revert; catalogue-download.js pill + 4 deep-groove hotspots kept. */
+.hero-section{background:linear-gradient(90deg,rgba(5,16,30,.94) 0%,rgba(5,16,30,.72) 38%,rgba(5,16,30,.18) 68%,rgba(5,16,30,.05) 100%),linear-gradient(180deg,rgba(5,16,30,.55) 0%,rgba(5,16,30,0) 32%,rgba(5,16,30,0) 70%,rgba(5,16,30,.45) 100%),url(/en/assets/img/photo/factory-warehouse.webp) 86% 94%/cover no-repeat #14181c!important;color:#fff!important;padding:96px 0 64px!important;min-height:740px!important;display:flex}
+.hero-content{align-items:stretch!important;gap:48px!important;width:100%}
+.hero-text{align-self:flex-start;flex:0 1 54%;max-width:640px;text-align:left}
+.hero-section h1,.hero-section .hero-sub{text-shadow:0 2px 16px rgba(0,0,0,.45)}
+.hero-queue{align-self:flex-end;flex:0 1 400px!important;margin-inline-start:auto;padding:18px;border-radius:28px}
+.hero-queue img{max-height:260px}
+.hero-btns a.hero-btn.catalogue-download[style]{background:#c96a1b!important;border:2px solid #c96a1b!important;color:#fff!important}
+[dir=rtl] .hero-section{background:linear-gradient(270deg,rgba(5,16,30,.94) 0%,rgba(5,16,30,.72) 38%,rgba(5,16,30,.18) 68%,rgba(5,16,30,.05) 100%),linear-gradient(180deg,rgba(5,16,30,.55) 0%,rgba(5,16,30,0) 32%,rgba(5,16,30,0) 70%,rgba(5,16,30,.45) 100%),url(/en/assets/img/photo/factory-warehouse.webp) 14% 94%/cover no-repeat #14181c!important}
+[dir=rtl] .hero-text{text-align:right}
+@media(max-width:860px){.hero-section{padding:64px 0 48px!important;min-height:0!important;background-position:0 0,0 0,80% 100%!important}.hero-content{flex-direction:column;align-items:stretch!important;gap:34px!important}.hero-text{flex:none;max-width:100%}.hero-queue{align-self:flex-end;flex:none!important;width:min(100%,430px);margin-inline-start:auto}[dir=rtl] .hero-section{background-position:0 0,0 0,20% 100%!important}}
+/* /MILES-RIGHTBOTTOM-20261231 */
