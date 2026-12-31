@@ -68,3 +68,39 @@ footer .container{gap:28px}
 .main-header .nav-menu li>a,.main-header .nav-menu li a{color:#23405e!important;border-bottom:0!important}
 .main-header .nav-menu li.active>a{color:#0b4f9e!important;background:#e8f1fc}
 .ht-hot-C{left:14%;bottom:12%}
+
+/* ===== 20261231 STEEL-COPPER bearing identity (graphite + copper, precision machinery) ===== */
+:root{--primary-color:#b9541e!important;--primary-dark:#8f3f12!important;--secondary-color:#23272b!important;--accent-color:#d97a2b!important;--bg-light:#f3efe9!important;--border-color:#e2d9cc!important;--ink:#26221d!important;--text-dark:#26221d!important;--text-light:#6f675c!important;--steel:#9a8f7d!important}
+html,body{overflow-x:clip}
+body{background:#f7f4ef!important;color:#26221d}
+.top-info-bar{display:none!important}
+header,.site-header,.header,.main-header{background:#f7f4ef!important;border-bottom:2px solid #b9541e!important}
+.main-header a,.main-header .nav-link{color:#26221d!important}
+.main-header .logo-text,.main-header .brand{color:#26221d!important}
+.hero-section{background:repeating-linear-gradient(115deg,rgba(217,122,43,.06) 0 2px,transparent 2px 28px),radial-gradient(900px 420px at 88% -10%,rgba(217,122,43,.34),transparent 62%),linear-gradient(120deg,#1d2023 0%,#2b2f33 52%,#453a30 100%)!important;color:#fff!important}
+.hero-section h1,.hero-section .hero-sub{color:#fff!important}
+.hero-kicker{color:#f0b27a!important;letter-spacing:.14em;text-transform:uppercase}
+.hero-btn,.btn-primary{background:#b9541e!important;border-color:#b9541e!important;color:#fff!important;border-radius:999px!important}
+.hero-btn:hover,.btn-primary:hover{background:#8f3f12!important}
+a{color:#a34a18}
+.section-title h2,.section-title p{color:#26221d}
+.products-section,.news-section{background:#f7f4ef!important}
+.product-card,.news-card,.certificate-card,.card,[class*="-card"]{border-radius:18px!important;overflow:hidden!important;background:#fff;box-shadow:0 10px 30px rgba(38,34,29,.10)!important;border:1px solid #e8e0d2}
+.product-image,.news-image{overflow:hidden!important;border-radius:18px 18px 0 0}
+.product-image img,.news-image img,.product-card img,.news-card img{width:100%!important;height:100%!important;object-fit:cover!important;display:block}
+.product-info,.news-content,.certificate-card{padding:20px!important}
+footer,.footer,.site-footer{background:#1d2023!important;color:#e8e0d2!important}
+footer a,.footer a{color:#f0b27a}
+input,select,textarea{border-radius:999px!important}
+textarea{border-radius:18px!important}
+button,[class*="btn"]{border-radius:999px!important}
+img{max-width:100%}
+h1,h2,h3,p,li{overflow-wrap:break-word}
+[dir="rtl"] .product-info,[dir="rtl"] .news-content{text-align:right}
+@media(max-width:760px){.product-info,.news-content,.certificate-card{padding:16px!important}.hero-section{padding:36px 0 44px!important}}
+/* 20261231 fix2 */
+.ht-query{background:#23272b!important;color:#f3efe9!important}
+.ht-query h2,.ht-query p{color:#f3efe9!important}
+.ht-query a{color:#f0b27a!important}
+.hero-kicker{background:rgba(255,255,255,.10)!important;border:1px solid rgba(240,178,122,.45)}
+.hero-btns a:last-child{background:transparent!important;border:2px solid #f0b27a!important;color:#fff!important}
