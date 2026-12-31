@@ -104,3 +104,48 @@ h1,h2,h3,p,li{overflow-wrap:break-word}
 .ht-query a{color:#f0b27a!important}
 .hero-kicker{background:rgba(255,255,255,.10)!important;border:1px solid rgba(240,178,122,.45)}
 .hero-btns a:last-child{background:transparent!important;border:2px solid #f0b27a!important;color:#fff!important}
+
+/* ===== header-fix-20261231: one-row header + footer all languages
+   (ten-site standard). Long-language nav/footer shrink (clamp), search
+   flexes then hides on narrow desktop, lang pill fixed nowrap, logo never
+   squeezed on desktop, RTL via logical margins. Do not revert; generators
+   must keep this block + ?v=20261231hdr. ===== */
+@media(min-width:1025px){
+ .main-header .main-nav .container{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,1.2vw,20px);min-height:66px;padding-top:8px;padding-bottom:8px;box-sizing:border-box}
+ .main-header .logo{flex:none;white-space:nowrap;font-size:clamp(15px,1.35vw,21px)}
+ .main-header .nav-menu{display:flex;flex-wrap:nowrap!important;align-items:center;min-width:0;margin-left:0!important;margin-right:0;margin-inline-start:auto;gap:clamp(2px,.5vw,8px)!important}
+ .main-header .nav-menu li{flex:none}
+ .main-header .nav-menu li a{white-space:nowrap;padding:8px clamp(6px,.7vw,14px)!important;font-size:clamp(12.5px,.95vw,15px)}
+ .main-header .nav-menu li.search{flex:0 1 160px;min-width:64px}
+ .main-header .search input{width:100%!important;min-width:0;box-sizing:border-box}
+ .main-header .lang-switch{flex:none;margin-left:0;padding-inline-start:12px}
+ .main-header .lang-btn{white-space:nowrap;padding:0 clamp(9px,.9vw,14px);font-size:clamp(12.5px,.95vw,14px)}
+}
+@media(min-width:1025px) and (max-width:1400px){
+ .main-header .nav-menu li.search{flex-basis:120px}
+}
+@media(min-width:1025px) and (max-width:1240px){
+ .main-header .nav-menu li.search{display:none}
+}
+@media(max-width:1024px){
+ .main-header .main-nav .container{flex-wrap:nowrap!important;min-height:60px;gap:8px}
+ .main-header .logo{flex:0 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(15px,4.4vw,19px)}
+ .main-header .mobile-header-controls{flex:none;margin-left:0;margin-right:0;margin-inline-start:auto}
+ .main-header .lang-btn{white-space:nowrap;padding:0 10px;font-size:13px;max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+ .main-header .nav-menu li.search{width:auto}
+}
+/* footer: wider brand/category columns, fluid type, no squeezed wrapping */
+.site-footer .footer-content{display:grid;grid-template-columns:1.35fr .75fr 1.25fr 1fr;gap:clamp(20px,3vw,44px)}
+.site-footer .footer-section{min-width:0}
+.site-footer .footer-section h3{font-size:clamp(15px,1.25vw,18px);line-height:1.35;margin-bottom:14px;overflow-wrap:break-word}
+.site-footer .footer-section p,.site-footer .footer-section a{font-size:clamp(13px,.95vw,14.5px);line-height:1.55}
+.site-footer .footer-section>a{display:block;padding:3px 0;overflow-wrap:break-word}
+.site-footer .footer-contact-inline{gap:8px}
+.site-footer .footer-contact-inline .contact-line{overflow-wrap:anywhere}
+@media(max-width:1024px){
+ .site-footer .footer-content{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:640px){
+ .site-footer .footer-content{grid-template-columns:1fr;gap:26px}
+ .site-footer .footer-section h3{font-size:16px}
+}
