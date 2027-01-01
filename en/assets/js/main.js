@@ -814,7 +814,7 @@ function fix(){
  if(kakao){setIcon(kakao,kakaoSvg);kakao.style.background="#fee500";kakao.style.color="#3a1d1d";}
  setIcon(rail.querySelector(".u-inq,.side-btn.quote"),envSvg);
  var top=rail.querySelector(".u-top,.side-btn.top-btn");
- if(top){for(var i=top.childNodes.length-1;i>=0;i--){if(top.childNodes[i].nodeType===3)top.removeChild(top.childNodes[i]);}setIcon(top,topSvg);
+ if(top){for(var i=top.childNodes.length-1;i>=0;i--){if(top.childNodes[i].nodeType===3)top.removeChild(top.childNodes[i]);}setIcon(top,topSvg);top.querySelectorAll(".u-lb,.lb").forEach(function(n){if(n.textContent.indexOf("\u2191")>-1)n.remove();});/*20261230fix single arrow*/
   var t=top.querySelector("svg");if(t){t.style.width="26px";t.style.height="26px";}}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
@@ -1325,4 +1325,51 @@ function fix(){
  paint(); setTimeout(paint,600); setTimeout(paint,1800);
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+})();
+
+/* zh-wechat-20270101: leader spec Chinese pages right rail = WeChat, not WhatsApp.
+   ko=Kakao / ja=LINE / others=WhatsApp handled by rail-pos2 + jaline. Do not remove. */
+(function(){
+ var lang=(document.documentElement.lang||"").toLowerCase().slice(0,2);
+ var isZh=(lang==="zh")||/(^|\/)zh(\/|$)/.test(location.pathname);
+ if(!isZh)return;
+ var NUM="18300232331";
+ var wxSvg='<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8.5 3C4.9 3 2 5.6 2 8.8c0 1.8 1 3.4 2.5 4.4L4 15.5l2.6-1.3c.6.2 1.2.3 1.9.3.2 0 .4 0 .6 0-.1-.4-.2-.9-.2-1.3 0-3 2.9-5.4 6.4-5.4h.7C15.3 5 12.2 3 8.5 3zm-2.3 4.2a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zm4.6 0a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zM22 13.2c0-2.7-2.5-4.9-5.5-4.9S11 10.5 11 13.2s2.5 4.9 5.5 4.9c.6 0 1.1-.1 1.6-.2l2.2 1.1-.5-1.9c1.3-.9 2.2-2.3 2.2-3.9zm-7.3-1.1a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5zm3.6 0a.75.75 0 1 1 0 1.5.75.75 0 0 1 0-1.5z"/></svg>';
+ function pop(){
+  var p=document.getElementById("zh-wechat-pop");
+  if(!p){p=document.createElement("div");p.id="zh-wechat-pop";p.setAttribute("role","dialog");p.setAttribute("aria-label","微信咨询");
+   p.style.cssText="position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:20px";
+   p.innerHTML='<div style="background:#fff;color:#17191c;border-radius:16px;padding:26px 30px;text-align:center;max-width:320px;width:100%;box-shadow:0 18px 50px rgba(0,0,0,.3)">'
+    +'<div style="font-size:19px;font-weight:800;margin-bottom:6px">微信咨询</div>'
+    +'<div style="font-size:14px;color:#555;margin-bottom:14px">微信同号，添加好友请备注产品</div>'
+    +'<div style="font-size:24px;font-weight:800;letter-spacing:.04em;color:#07c160;margin-bottom:16px">'+NUM+'</div>'
+    +'<button type="button" id="zh-wx-copy" style="background:#07c160;color:#fff;border:0;border-radius:999px;padding:10px 26px;font-size:15px;font-weight:700;cursor:pointer;margin-right:8px">复制号码</button>'
+    +'<button type="button" id="zh-wx-close" style="background:#eee;color:#333;border:0;border-radius:999px;padding:10px 22px;font-size:15px;cursor:pointer">关闭</button></div>';
+   document.body.appendChild(p);
+   p.addEventListener("click",function(e){if(e.target===p||e.target.id==="zh-wx-close"){p.style.display="none";}});
+   p.querySelector("#zh-wx-copy").addEventListener("click",function(){var b=this;
+    function done(){b.textContent="已复制";}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(NUM).then(done,done);}else{done();}});
+  }
+  p.style.display="flex";
+ }
+ function fix(){
+  var rail=document.getElementById("uni-rail")||document.querySelector(".side-rail");
+  if(!rail)return;
+  var wa=rail.querySelector(".u-wa,.side-btn.wa");
+  if(!wa||wa.dataset.zhwx)return;
+  wa.dataset.zhwx="1";
+  wa.setAttribute("href","javascript:void(0)");
+  wa.removeAttribute("target");
+  wa.setAttribute("aria-label","微信咨询");wa.setAttribute("title","微信咨询");
+  wa.style.background="#07c160";wa.style.color="#fff";
+  var ic=wa.querySelector(".ic");
+  if(ic){ic.innerHTML=wxSvg;}
+  else{var svg=wa.querySelector("svg");if(svg)svg.outerHTML=wxSvg;else wa.insertAdjacentHTML("afterbegin",wxSvg);}
+  var lb=wa.querySelector(".u-lb,.lb");
+  if(lb)lb.textContent="微信";else wa.insertAdjacentHTML("beforeend",'<span class="u-lb">微信</span>');
+  wa.addEventListener("click",function(e){e.preventDefault();pop();});
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",fix);else fix();
+ setTimeout(fix,600);setTimeout(fix,1800);
 })();
