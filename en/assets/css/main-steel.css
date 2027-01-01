@@ -188,3 +188,17 @@ h1,h2,h3,p,li{overflow-wrap:break-word}
 [dir=rtl] .rb-cluster{margin:-110px auto 0 -22px;transform-origin:bottom left}
 }
 /* /RBV6-20270101 */
+/* RBV7-20270101: leader-approved narrow hero 780->620 desktop; Model Search peeks
+   into 1440x900 first screen. Mobile untouched. */
+@media(min-width:861px){
+.hero-section{min-height:620px!important}
+.hero-content{padding:46px 76px 40px!important}
+.hero-section h1{font-size:clamp(38px,4vw,58px)!important;margin:16px 0 16px!important}
+.hero-section .hero-sub{font-size:19px!important}
+.hero-btns{margin-top:20px!important}
+.rb-cluster{transform:scale(.84);transform-origin:bottom right;bottom:8px!important}
+[dir=rtl] .rb-cluster{transform-origin:bottom left}
+.hero-section::after{height:80px!important}
+}
+/* /RBV7-20270101 */
+
