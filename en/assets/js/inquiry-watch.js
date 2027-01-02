@@ -9,7 +9,7 @@
   function isInquiryForm(form) {
     if (!form) return false;
     var action = (form.getAttribute("action") || "").toLowerCase();
-    if (action.indexOf("formspree.io") !== -1) return true;
+    if (action.indexOf("www.cmwuzi.com/api/inquiry") !== -1) return true;
     if (action.indexOf("/api/quote") !== -1) return true;
     if (form.querySelector("textarea[name=\"message\"], input[name=\"message\"]") &&
         form.querySelector("input[name=\"email\"], input[name=\"_replyto\"]")) return true;
