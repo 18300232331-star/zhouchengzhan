@@ -168,7 +168,7 @@ var HT_ADS_CONV_LABEL = ''; /* e.g. AbC-D_efGHIjklm */
 <form id="dg-form" method="post" action="https://www.cmwuzi.com/api/inquiry">
 <input type="hidden" name="source" value="Bearing deep-groove selection · https://huosidun.com.cn/ru/deep-groove-ball-bearings">
 <input type="hidden" name="_subject" value="Deep groove bearing inquiry (ru)">
-<input type="hidden" name="message" id="dg-message">
+<input type="hidden" name="message" id="dg-message"><input type="hidden" name="remark" id="dg-remark"><input type="hidden" name="action" value="huosidun_lead"><input type="hidden" name="form_source" value="product_quote"><input type="hidden" name="model" id="dg-model-hidden" value="6205-2RS">
 <input type="text" name="ht_website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <div class="dg-fields">
 <label>Модель / размер<input id="dg-model" value="6205-2RS (25 × 52 × 15 mm)"></label>
@@ -192,13 +192,14 @@ document.querySelectorAll('[data-dg-img]').forEach(function(btn){btn.addEventLis
 var form=document.getElementById('dg-form');
 form.addEventListener('submit',function(e){e.preventDefault();
 var msg=['Model: '+document.getElementById('dg-model').value,'Quantity: '+document.getElementById('dg-qty').value,'Country: '+document.getElementById('dg-country').value,'Application: '+document.getElementById('dg-app').value,'Notes: '+document.getElementById('dg-notes').value].join('\n');
-document.getElementById('dg-message').value=msg;
+document.getElementById('dg-message').value=msg;document.getElementById('dg-remark').value=msg;document.getElementById('dg-model-hidden').value=document.getElementById('dg-model').value;
 var st=document.getElementById('dg-status');
 fetch('https://www.cmwuzi.com/api/inquiry',{method:'POST',body:new FormData(form)}).then(function(r){if(!r.ok)throw new Error(r.status);st.textContent="Спасибо! Запрос отправлен. Ответим в рабочее время.";form.reset();document.getElementById('dg-model').value='6205-2RS (25 × 52 × 15 mm)';}).catch(function(){st.textContent="Не удалось отправить. Напишите на sales@huosidun.com.cn.";});
 });
 })();
 </script>
 <!-- DGSEL-20270102 END -->
+
 <section class="product-detail-section" style="padding:60px 0">
     <div class="container"><div style="margin-bottom:24px"><p class="cm-guide-note">Точные обозначения моделей подтверждаются по вашему чертежу или образцу — пришлите номер модели или три размера (внутренний диаметр, наружный диаметр, ширину) через форму запроса.</p></div>
         <div class="product-detail-layout">
